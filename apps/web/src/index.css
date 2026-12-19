@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * OSI 디자인 토큰 (Claude Design 캔버스 "디자인 시스템 · Foundations").
+ * 방향은 Control Plane: 어두운 관제 레일(사이드바) 위에 밝은 작업 면, 액센트는 시그널 라임 하나.
+ * shadcn 컴포넌트가 쓰는 변수 이름은 그대로 두고 값만 이 팔레트로 맞춘다.
+ */
+@layer base {
+  :root {
+    --background: 220 15.8% 96.3%; /* Ground #F4F5F7 */
+    --foreground: 216 21.7% 9%; /* Ink #12161C */
+    --card: 0 0% 100%;
+    --card-foreground: 216 21.7% 9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 216 21.7% 9%;
+    --primary: 216 21.7% 9%; /* 기본 버튼은 Ink */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 216 15.2% 93.5%; /* #ECEEF1 */
+    --secondary-foreground: 216 21.7% 9%;
+    --muted: 210 16.7% 97.6%; /* #F8F9FA 표 머리 */
+    --muted-foreground: 219.1 10.9% 41.4%; /* Muted #5E6675 · 캡션 최소값 */
+    --accent: 216 15.2% 93.5%;
+    --accent-foreground: 216 21.7% 9%;
+    --destructive: 4.2 76.5% 40%; /* Danger #B42318 */
+    --destructive-foreground: 0 0% 100%;
+    --border: 217.5 16.7% 90.6%; /* Line #E3E6EB */
+    --input: 216.9 16% 84.1%; /* #D0D5DD */
+    --ring: 224.3 76.3% 48%; /* Info #1D4ED8 */
+    --radius: 0.5rem; /* 컨트롤 8 */
+  }
+
+  .dark {
+    --background: 217.5 22.2% 7.1%; /* Console #0E1116 */
+    --foreground: 214.3 17.9% 92.4%; /* #E8EBEF */
+    --card: 218.2 19.3% 11.2%; /* #171B22 */
+    --card-foreground: 214.3 17.9% 92.4%;
+    --popover: 218.2 19.3% 11.2%;
+    --popover-foreground: 214.3 17.9% 92.4%;
+    --primary: 214.3 17.9% 92.4%;
+    --primary-foreground: 216 21.7% 9%;
+    --secondary: 216 20% 14.7%; /* #1E242D */
+    --secondary-foreground: 214.3 17.9% 92.4%;
+    --muted: 216 20% 14.7%;
+    --muted-foreground: 216 14.1% 72.2%; /* #AEB6C2 */
+    --accent: 216 20% 14.7%;
+    --accent-foreground: 214.3 17.9% 92.4%;
+    --destructive: 4.2 76.5% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217.5 17.4% 18%; /* #262C36 */
+    --input: 217.5 17.4% 18%;
+    --ring: 224.3 76.3% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-background font-sans text-sm text-foreground;
+    line-height: 1.5;
+    /* 한국어는 낱말(어절) 단위로 줄을 바꾼다. 긴 ID·경로는 넘칠 때만 끊는다 */
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+  :focus-visible {
+    outline: 2px solid #1d4ed8;
+    outline-offset: 2px;
+  }
+  /* 어두운 면(관제 레일·다크 모드) 위에서는 파란 링이 2.8:1 이라 라임으로 (14:1) */
+  .dark :focus-visible,
+  .on-console :focus-visible {
+    outline-color: #c5f24a;
+  }
+  /* 검색창 지우기(×)는 브라우저 기본 파란 그림이라 숨긴다 (지우기는 키보드·선택으로 된다) */
+  input[type='search']::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+
+/*
+ * 다크 모드의 상태 색. 상태 토큰(success·warning·danger·info·policy·neutral)은 밝은 면 값이라
+ * 어두운 면에서는 연한 배경이 번쩍이고 글자 대비가 모자란다 (danger 글자 2.6:1). 같은 유틸리티를 다크에서만 바꾼다.
+ */
+@layer utilities {
+  .dark .text-success { color: #6fd49a; }
+  .dark .text-warning { color: #f5c58a; }
+  .dark .text-danger { color: #f2a097; }
+  .dark .text-info { color: #9db8ff; }
+  .dark .text-policy { color: #c3a6ff; }
+  .dark .text-neutral { color: #aeb6c2; }
+  .dark .bg-success-bg { background-color: rgb(21 122 60 / 0.22); }
+  .dark .bg-warning-bg { background-color: rgb(167 90 6 / 0.24); }
+  .dark .bg-danger-bg { background-color: rgb(180 35 24 / 0.24); }
+  .dark .bg-info-bg { background-color: rgb(29 78 216 / 0.24); }
+  .dark .bg-policy-bg { background-color: rgb(98 51 199 / 0.26); }
+  .dark .bg-neutral-bg { background-color: rgb(174 182 194 / 0.14); }
+  /* 투명도를 붙인 쓰임(속성 비교 칸, 정책 결과 줄)도 밝은 면 값이 그대로 남지 않게 */
+  .dark .bg-success-bg\/60 { background-color: rgb(21 122 60 / 0.16); }
+  .dark .bg-danger-bg\/60 { background-color: rgb(180 35 24 / 0.18); }
+  .dark .bg-warning-bg\/40 { background-color: rgb(167 90 6 / 0.14); }
+  .dark .bg-policy-bg\/40 { background-color: rgb(98 51 199 / 0.16); }
+}
+
+@layer utilities {
+  /* 수치·ID 는 고정폭 숫자 */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}

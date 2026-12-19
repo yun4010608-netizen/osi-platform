@@ -1,0 +1,21 @@
+# kind 에서만: Run 의 S3 backend(moto)는 클러스터 안 사설 주소라 base 정책이 막는다. moto 포트만 연다.
+# (운영은 VPC 엔드포인트 대역을 이런 식으로 연다 — overlays/eks)
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: run-pods-to-moto
+  namespace: osi-runs
+spec:
+  podSelector: {}
+  policyTypes: ["Egress"]
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: osi-deps
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: moto
+      ports:
+        - protocol: TCP
+          port: 5000

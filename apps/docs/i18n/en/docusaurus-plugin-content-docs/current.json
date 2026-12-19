@@ -1,0 +1,62 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.start.doc.OSI Platform 소개": {
+    "message": "About OSI Platform",
+    "description": "The label for the doc item 'OSI Platform 소개' in sidebar 'start', linking to the doc start/index"
+  },
+  "sidebar.start.doc.로컬에서 띄우기": {
+    "message": "Run it locally",
+    "description": "The label for the doc item '로컬에서 띄우기' in sidebar 'start', linking to the doc start/local"
+  },
+  "sidebar.start.doc.쿠버네티스에 배포": {
+    "message": "Deploy to Kubernetes",
+    "description": "The label for the doc item '쿠버네티스에 배포' in sidebar 'start', linking to the doc deployment-k8s"
+  },
+  "sidebar.guide.doc.로컬과 운영(AWS)": {
+    "message": "Local vs. production (AWS)",
+    "description": "The label for the doc item '로컬과 운영(AWS)' in sidebar 'guide', linking to the doc environments"
+  },
+  "sidebar.guide.doc.무중단으로 갱신하기": {
+    "message": "Updating without downtime",
+    "description": "The label for the doc item '무중단으로 갱신하기' in sidebar 'guide', linking to the doc guide/updates"
+  },
+  "sidebar.guide.doc.DB 스키마 마이그레이션": {
+    "message": "Database migrations",
+    "description": "The label for the doc item 'DB 스키마 마이그레이션' in sidebar 'guide', linking to the doc database-migrations"
+  },
+  "sidebar.reference.link.Helm 차트 값": {
+    "message": "Helm chart values",
+    "description": "The label for link 'Helm 차트 값' in sidebar 'reference', linking to 'https://github.com/yun4010608-netizen/osi-platform/blob/main/deploy/helm/osi-platform/README.md'"
+  },
+  "sidebar.reference.link.예시 정책 (Rego)": {
+    "message": "Sample policies (Rego)",
+    "description": "The label for link '예시 정책 (Rego)' in sidebar 'reference', linking to 'https://github.com/yun4010608-netizen/osi-platform/tree/main/policies'"
+  },
+  "sidebar.reference.link.보안 정책": {
+    "message": "Security policy",
+    "description": "The label for link '보안 정책' in sidebar 'reference', linking to 'https://github.com/yun4010608-netizen/osi-platform/blob/main/SECURITY.md'"
+  },
+  "sidebar.reference.doc.의존성 라이선스": {
+    "message": "Dependency licenses",
+    "description": "The label for the doc item '의존성 라이선스' in sidebar 'reference', linking to the doc licenses"
+  },
+  "sidebar.design.doc.다른 OpenTofu 플랫폼과 비교": {
+    "message": "Comparison with other OpenTofu platforms",
+    "description": "The label for the doc item '다른 OpenTofu 플랫폼과 비교' in sidebar 'design', linking to the doc comparison"
+  },
+  "sidebar.design.doc.도구를 고른 근거": {
+    "message": "Why each tool",
+    "description": "The label for the doc item '도구를 고른 근거' in sidebar 'design', linking to the doc tool-choices"
+  },
+  "sidebar.design.doc.Run 의 상태·잠금 접근 범위": {
+    "message": "Run state/lock access scope",
+    "description": "The label for the doc item 'Run 의 상태·잠금 접근 범위' in sidebar 'design', linking to the doc state-lock-access"
+  },
+  "sidebar.guide.doc.준비 중인 문서": {
+    "message": "Planned pages",
+    "description": "The label for the doc item 준비 중인 문서 in sidebar guide, linking to the doc guide/planned"
+  }
+}

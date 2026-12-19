@@ -1,0 +1,312 @@
+[
+ [
+  201,
+  {
+   "id": "<pol>",
+   "organization_id": "0-parity-default",
+   "name": "policy-<tag>",
+   "description": "",
+   "rego": "package osi\ndeny[msg] { false; msg := \"x\" }",
+   "enforcement_level": "mandatory",
+   "scope": "organization",
+   "enabled": true,
+   "created_by": "alice",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<pol>",
+   "organization_id": "0-parity-default",
+   "name": "p2-<tag>",
+   "description": "",
+   "rego": "package osi\ndeny[msg] { false; msg := \"x\" }",
+   "enforcement_level": "mandatory",
+   "scope": "organization",
+   "enabled": true,
+   "created_by": "admin",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "rego_parse_error: unexpected token",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  502,
+  {
+   "error": {
+    "code": "BAD_GATEWAY",
+    "message": "정책 검증 서비스 오류",
+    "status": 502,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "name"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "description"
+      ],
+      "msg": "String should have at most 1000 characters",
+      "type": "string_too_long"
+     },
+     {
+      "loc": [
+       "body",
+       "rego"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "enforcement_level"
+      ],
+      "msg": "String should match pattern '^(mandatory|advisory)$'",
+      "type": "string_pattern_mismatch"
+     },
+     {
+      "loc": [
+       "body",
+       "scope"
+      ],
+      "msg": "String should match pattern '^(organization|project)$'",
+      "type": "string_pattern_mismatch"
+     },
+     {
+      "loc": [
+       "body",
+       "enabled"
+      ],
+      "msg": "Input should be a valid boolean, unable to interpret input",
+      "type": "bool_parsing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "name"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "rego"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<pol>",
+   "organization_id": "0-parity-default",
+   "name": "policy-<tag>",
+   "description": "",
+   "rego": "package osi\ndeny[msg] { false; msg := \"x\" }",
+   "enforcement_level": "mandatory",
+   "scope": "organization",
+   "enabled": true,
+   "created_by": "alice",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "rego_parse_error: unexpected token",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<pol>",
+   "organization_id": "0-parity-default",
+   "name": "policy-<tag>",
+   "description": "바꿈",
+   "rego": "package osi\ndeny[msg] { false; msg := \"x\" }",
+   "enforcement_level": "mandatory",
+   "scope": "organization",
+   "enabled": false,
+   "created_by": "alice",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "정책을 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "project_id": "p-<tag>",
+     "project_name": "p-<tag>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "project_id": "p-<tag>",
+     "project_name": "p-<tag>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "정책을 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "정책을 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  {
+   "id": "<pol>",
+   "organization_id": "0-parity-default",
+   "name": "p2-<tag>",
+   "description": "",
+   "rego": "package osi\ndeny[msg] { false; msg := \"x\" }",
+   "enforcement_level": "mandatory",
+   "scope": "organization",
+   "enabled": true,
+   "created_by": "admin",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  }
+ ]
+]

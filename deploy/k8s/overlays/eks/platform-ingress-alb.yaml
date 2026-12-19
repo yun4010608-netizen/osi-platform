@@ -1,0 +1,19 @@
+# 서버·웹 Pod 에는 ALB(퍼블릭 서브넷, 자리표시 대역)에서 오는 것만 받는다.
+# 서버는 X-Forwarded-* 를 믿으므로(OSI_FORWARDED_ALLOW_IPS) 그 헤더를 넣을 수 있는 곳이 ALB 하나여야 한다.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: platform-ingress
+  namespace: osi-platform
+spec:
+  podSelector: {}
+  policyTypes: ["Ingress"]
+  ingress:
+    - from:
+        - ipBlock:
+            cidr: 10.0.0.0/22
+      ports:
+        - protocol: TCP
+          port: 8000
+        - protocol: TCP
+          port: 3000

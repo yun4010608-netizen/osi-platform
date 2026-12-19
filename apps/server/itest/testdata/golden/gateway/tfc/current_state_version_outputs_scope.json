@@ -1,0 +1,184 @@
+[
+ [
+  [
+   200,
+   {
+    "data": [
+     {
+      "id": "wsout-ws-1-b",
+      "type": "state-version-outputs",
+      "attributes": {
+       "name": "b",
+       "sensitive": false
+      }
+     },
+     {
+      "id": "wsout-ws-1-a",
+      "type": "state-version-outputs",
+      "attributes": {
+       "name": "a",
+       "sensitive": false
+      }
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "GET",
+    "path": "/api/v1/state/ws-1",
+    "query": "",
+    "body": "",
+    "headers": {
+     "authorization": "Bearer <api-token>"
+    }
+   }
+  ]
+ ],
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "token does not have access to workspace \"ws-1\""
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   200,
+   {
+    "data": [
+     {
+      "id": "wsout-ws-1-b",
+      "type": "state-version-outputs",
+      "attributes": {
+       "name": "b",
+       "sensitive": false
+      }
+     },
+     {
+      "id": "wsout-ws-1-a",
+      "type": "state-version-outputs",
+      "attributes": {
+       "name": "a",
+       "sensitive": false
+      }
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/ws-1",
+    "query": "",
+    "body": "",
+    "headers": {
+     "authorization": "Bearer <api-token>"
+    }
+   },
+   {
+    "method": "GET",
+    "path": "/api/v1/state/ws-1",
+    "query": "",
+    "body": "",
+    "headers": {
+     "authorization": "Bearer <api-token>"
+    }
+   }
+  ]
+ ],
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "token does not have access to project \"p1\""
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/ws-1",
+    "query": "",
+    "body": "",
+    "headers": {
+     "authorization": "Bearer <api-token>"
+    }
+   }
+  ]
+ ],
+ [
+  [
+   401,
+   {
+    "detail": "인증 토큰이 필요합니다."
+   },
+   {
+    "content-type": "application/json",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ]
+]

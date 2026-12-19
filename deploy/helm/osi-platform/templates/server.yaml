@@ -1,0 +1,160 @@
+{{- $sel := dict "root" . "component" "server" -}}
+# 서버: osi serve 하나가 gateway(8000)와 내부 서비스를 모두 띄운다. 여러 대가 같은 MySQL·Redis·RabbitMQ 를 쓴다.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "osi.fullname" . }}-server
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "osi.commonLabels" . | nindent 4 }}
+    {{- include "osi.selectorLabels" $sel | nindent 4 }}
+spec:
+  replicas: {{ .Values.server.replicas }}
+  revisionHistoryLimit: 5
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      # 새 Pod 가 ready 가 된 뒤에 옛 Pod 를 내린다 (교체 중에도 ready 가 replicas 이상)
+      maxUnavailable: 0
+      maxSurge: 1
+  selector:
+    matchLabels:
+      {{- include "osi.selectorLabels" $sel | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "osi.commonLabels" . | nindent 8 }}
+        {{- include "osi.selectorLabels" $sel | nindent 8 }}
+      annotations:
+        # 설정이 바뀌면 Pod 를 다시 만든다 (envFrom 은 바뀐 ConfigMap 을 다시 읽지 않는다)
+        checksum/config: {{ include "osi.config" . | sha256sum }}
+        {{- with .Values.server.podAnnotations }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+    spec:
+      serviceAccountName: {{ include "osi.serviceAccountName" . }}
+      # Service 이름으로 만드는 환경 변수(OSI_SERVER_PORT=tcp://… 등)가 OSI_ 설정과 섞이지 않게 한다
+      enableServiceLinks: false
+      terminationGracePeriodSeconds: {{ .Values.server.terminationGracePeriodSeconds }}
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      {{- if .Values.server.topologySpread }}
+      topologySpreadConstraints:
+        {{- include "osi.topologySpread" $sel | nindent 8 }}
+      {{- end }}
+      {{- with .Values.server.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.server.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.server.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      containers:
+        - name: server
+          image: {{ include "osi.serverImage" . | quote }}
+          imagePullPolicy: {{ .Values.image.server.pullPolicy }}
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: {{ include "osi.fullname" . }}-config
+            - secretRef:
+                name: {{ include "osi.secretName" . }}
+          {{- with .Values.server.extraEnv }}
+          env:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          # 기본 타임아웃(1초)은 짧다: 노드가 바쁠 때 /health 가 1초를 넘는 일이 있어 ready 에서 빠졌다 (kind 에서 확인).
+          startupProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 36
+          readinessProbe:
+            # 드레인 중에는 503 이라 Service·로드 밸런서에서 빠진다
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 3
+          livenessProbe:
+            # /health 로 하면 드레인 중(503)에 kubelet 이 죽인다. 프로세스가 포트를 열고 있는지만 본다.
+            tcpSocket:
+              port: http
+            periodSeconds: 20
+            failureThreshold: 3
+          lifecycle:
+            preStop:
+              sleep: # 이미지(distroless)에 sleep 명령이 없다: 쿠버네티스 sleep 동작
+                seconds: {{ .Values.server.preStopSleepSeconds }}
+          resources:
+            {{- toYaml .Values.server.resources | nindent 12 }}
+          securityContext:
+            {{- include "osi.containerSecurity" . | nindent 12 }}
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+            {{- with .Values.server.extraVolumeMounts }}
+            {{- toYaml . | nindent 12 }}
+            {{- end }}
+      volumes:
+        - name: tmp
+          emptyDir:
+            sizeLimit: 1Gi
+        {{- with .Values.server.extraVolumes }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "osi.fullname" . }}-server
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "osi.labels" . | nindent 4 }}
+  {{- with .Values.server.service.annotations }}
+  annotations:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
+spec:
+  type: {{ .Values.server.service.type }}
+  selector:
+    {{- include "osi.selectorLabels" $sel | nindent 4 }}
+  ports:
+    - name: http
+      port: {{ .Values.server.service.port }}
+      targetPort: http
+{{- if .Values.server.podDisruptionBudget.enabled }}
+---
+# 노드 드레인·업그레이드 때 한 대는 남긴다
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: {{ include "osi.fullname" . }}-server
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "osi.labels" . | nindent 4 }}
+spec:
+  minAvailable: {{ .Values.server.podDisruptionBudget.minAvailable }}
+  selector:
+    matchLabels:
+      {{- include "osi.selectorLabels" $sel | nindent 6 }}
+{{- end }}

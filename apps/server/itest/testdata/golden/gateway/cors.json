@@ -1,0 +1,161 @@
+[
+ [
+  200,
+  "OK",
+  {
+   "content-type": "text/plain; charset=utf-8",
+   "access-control-allow-origin": "http://localhost:3000",
+   "access-control-allow-credentials": "true",
+   "access-control-allow-methods": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, QUERY",
+   "access-control-allow-headers": "authorization, x-csrf-token",
+   "access-control-max-age": "600",
+   "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers, Access-Control-Request-Private-Network"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "status": "ok",
+   "service": "api-gateway",
+   "services": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "access-control-allow-origin": "http://localhost:3000",
+   "access-control-allow-credentials": "true",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/org/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "origin": "http://localhost:3000",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "administrator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "5000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "access-control-allow-origin": "http://localhost:3000",
+   "access-control-allow-credentials": "true",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  400,
+  "Disallowed CORS origin",
+  {
+   "content-type": "text/plain; charset=utf-8",
+   "access-control-allow-credentials": "true",
+   "access-control-allow-methods": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, QUERY",
+   "access-control-allow-headers": "authorization, x-csrf-token",
+   "access-control-max-age": "600",
+   "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers, Access-Control-Request-Private-Network"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "status": "ok",
+   "service": "api-gateway",
+   "services": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "access-control-allow-credentials": "true",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/org/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "origin": "https://evil.example",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "administrator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "5000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "access-control-allow-credentials": "true",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  400,
+  "Disallowed CORS method",
+  {
+   "content-type": "text/plain; charset=utf-8",
+   "access-control-allow-origin": "http://localhost:3000",
+   "access-control-allow-credentials": "true",
+   "access-control-allow-methods": "DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT, QUERY",
+   "access-control-max-age": "600",
+   "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers, Access-Control-Request-Private-Network"
+  },
+  0
+ ],
+ [
+  405,
+  {
+   "detail": "Method Not Allowed"
+  },
+  {
+   "content-type": "application/json",
+   "allow": "GET",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ]
+]

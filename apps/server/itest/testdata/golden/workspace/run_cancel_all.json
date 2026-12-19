@@ -1,0 +1,35 @@
+[
+ [
+  200,
+  {
+   "detail": "실행 중/대기 중 Run을 모두 취소했습니다.",
+   "cancelled_count": 4,
+   "cleaned_pods": 2,
+   "purged_messages": 0,
+   "reset_active": 0
+  },
+  "",
+  false
+ ],
+ [
+  [
+   "completed"
+  ],
+  [
+   "cancelled"
+  ],
+  [
+   "cancelled"
+  ],
+  [
+   "cancelled"
+  ],
+  [
+   "cancelled"
+  ]
+ ],
+ [
+  false,
+  0
+ ]
+]

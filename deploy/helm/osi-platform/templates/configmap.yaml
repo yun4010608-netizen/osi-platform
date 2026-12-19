@@ -1,0 +1,10 @@
+# 서버 설정 (비밀이 아닌 것만). 비밀값은 secrets.existingSecret.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "osi.fullname" . }}-config
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "osi.labels" . | nindent 4 }}
+data:
+  {{- include "osi.config" . | nindent 2 }}

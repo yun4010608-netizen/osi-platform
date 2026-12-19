@@ -1,0 +1,1070 @@
+[
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/auth/settings",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/auth/google",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/auth/saml",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/admin/auth/google",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/admin/auth/saml",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/auth/saml/service-provider",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/auth/saml/test",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/auth/local",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/auth/email-whitelist",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/auth/session-timeout",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/users",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/users/invite",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/users/{username}/role",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/users/{username}/deactivate",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/users/{username}/activate",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/admin/users/{username}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/users/{username}/otp",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/users/{username}/otp/reset",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/admin/users/{username}/otp",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/users/{username}/otp/disable",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/users/{username}/otp/enable",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/teams",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/teams/{team_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/teams",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/teams/{team_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/admin/teams/{team_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/teams/{team_id}/members",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/admin/teams/{team_id}/members/{username}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/teams/{team_id}/members/{username}/role",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/backend-settings",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/backend-settings",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/backend-settings/test-s3",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/backend-settings/test-dynamodb",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/backend-settings/test-aws-auth",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/vcs-providers/manifest/prepare",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/vcs-providers/manifest/callback",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/vcs-providers",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/vcs-providers",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/vcs-providers/{provider_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/vcs-providers/{provider_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/admin/vcs-providers/{provider_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/vcs-providers/{provider_id}/test-connection",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/vcs-providers/{provider_id}/repos",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/policies",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/admin/policies",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/policies/{policy_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/policies/{policy_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/admin/policies/{policy_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/admin/policies/{policy_id}/projects",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/admin/policies/{policy_id}/projects",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/auth/providers",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/auth/google/login",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/auth/google/callback",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/auth/saml/login",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/saml/login",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/saml/acs",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/auth/saml/metadata",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/saml/metadata",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/token/refresh",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/logout",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/login",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/change-password",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/auth/me",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/auth/cli/authorize",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/cli/authorize",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/cli/token",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/otp/setup",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/otp/verify",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/auth/otp/validate",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/health",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/locks/{workspace_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/locks/{workspace_id}/force-unlock",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/migration/validate-key",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/migration/jobs",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/migration/jobs/{job_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/migration/jobs/{job_id}/report",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/migration/projects",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/migration/projects/{project_id}/workspaces",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/migration/workspaces",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/migration/projects/match",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/migration/jobs/{job_id}/rollback",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/.well-known/openid-configuration",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/.well-known/openid-configuration",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/.well-known/jwks.json",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/.well-known/jwks.json",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/oidc/config",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PATCH",
+  "path": "/api/v1/oidc/config",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/oidc/rotate-keys",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/org",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/org",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/org/members",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/org/members/invite",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/org/members/{user_id}/role",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/org/members/{user_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/org/runtime-settings",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/org/runtime-settings",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/projects",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PATCH",
+  "path": "/api/v1/projects/{project_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/projects/{project_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/workspaces",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/variables",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/projects/{project_id}/variables",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PATCH",
+  "path": "/api/v1/projects/{project_id}/variables/{variable_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/projects/{project_id}/variables/{variable_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/team-access",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/projects/{project_id}/team-access",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/team-access/effective",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/team-access/{team_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/projects/{project_id}/team-access/{team_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/projects/{project_id}/team-access/{team_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/user-access",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/projects/{project_id}/user-access",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/user-access/{username}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PATCH",
+  "path": "/api/v1/projects/{project_id}/user-access/{username}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/projects/{project_id}/user-access/{username}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/effective-policies",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/projects/{project_id}/policies",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/projects/{project_id}/policies",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/projects/{project_id}/policies/{policy_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/runs",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/runs",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/runs/{run_id}/debug-plan",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/runs/queue/status",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/runs/queue/active",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/runs/queue/cancel-all",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/runs/{run_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/runs/{run_id}/cancel",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/runs/{run_id}/approve",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/runs/{run_id}/approvals",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/runs/{run_id}/discard",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/runs/{run_id}/logs",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/runs/{run_id}/logs/stream",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/secrets",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/secrets",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/secrets/{secret_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/secrets/{secret_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/secrets/{secret_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/state/{workspace_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/state/{workspace_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/state/{workspace_id}/versions",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/state/{workspace_id}/resources",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/state/{workspace_id}/versions/{version_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/tokens",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/tokens",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/tokens/expired",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/tokens/{token_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "PATCH",
+  "path": "/api/v1/tokens/{token_id}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/.well-known/terraform.json",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/app/settings/tokens",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/workspaces",
+  "body": "WorkspaceCreateBody",
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/workspaces/{workspace_id}",
+  "body": "WorkspaceUpdateBody",
+  "team": true
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/workspaces/{workspace_id}/approval-settings",
+  "body": "ApprovalSettingsBody",
+  "team": true
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/workspaces/{workspace_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/vcs-trigger",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PATCH",
+  "path": "/api/v1/workspaces/{workspace_id}/vcs-trigger",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/permissions",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/variables",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/workspaces/{workspace_id}/variables",
+  "body": "VariableCreateBody",
+  "team": true
+ },
+ {
+  "method": "PATCH",
+  "path": "/api/v1/workspaces/{workspace_id}/variables/{variable_id}",
+  "body": "VariableUpdateBody",
+  "team": true
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/workspaces/{workspace_id}/variables/{variable_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/team-access",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/workspaces/{workspace_id}/team-access",
+  "body": "TeamAccessBody",
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/team-access/{team_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PUT",
+  "path": "/api/v1/workspaces/{workspace_id}/team-access/{team_id}",
+  "body": "TeamAccessBody",
+  "team": true
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/workspaces/{workspace_id}/team-access/{team_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/user-access",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/workspaces/{workspace_id}/user-access",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/user-access/{username}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "PATCH",
+  "path": "/api/v1/workspaces/{workspace_id}/user-access/{username}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/v1/workspaces/{workspace_id}/user-access/{username}",
+  "body": null,
+  "team": false
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/team-access/{team_id}/effective",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/state-versions",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/state-versions/{version_id}",
+  "body": null,
+  "team": true
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/workspaces/{workspace_id}/state-versions/{version_id}/download",
+  "body": null,
+  "team": true
+ }
+]

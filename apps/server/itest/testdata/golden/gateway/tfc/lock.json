@@ -1,0 +1,514 @@
+{
+ "0": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "ws-1",
+      "type": "workspaces",
+      "attributes": {
+       "locked": true,
+       "name": "w1"
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "1": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "ws-1",
+      "type": "workspaces",
+      "attributes": {
+       "locked": true,
+       "name": "ws-1"
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "2": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "workspace is locked by run_7"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "3": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "workspace is locked by alice"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "4": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "m"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "5": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "workspace already locked"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "6": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "held"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "7": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "workspace already locked"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "8": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "workspace already locked"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "9": [
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "10": [
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "11": [
+  [
+   [
+    404,
+    {
+     "errors": [
+      {
+       "status": "404",
+       "title": "workspace not found"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "12": [
+  [
+   [
+    502,
+    {
+     "errors": [
+      {
+       "status": "502",
+       "title": "upstream service unavailable"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ],
+ "13": [
+  [
+   [
+    400,
+    {
+     "errors": [
+      {
+       "status": "400",
+       "title": "b"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "POST",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "",
+     "body": "{\"user_id\": \"u-<tag>\", \"run_id\": \"cli:u-<tag>\", \"operation\": \"cli\"}",
+     "headers": {
+      "authorization": "Bearer <jwt>",
+      "content-type": "application/json"
+     }
+    }
+   ]
+  ]
+ ]
+}

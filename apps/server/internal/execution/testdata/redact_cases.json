@@ -1,0 +1,54 @@
+[
+ {
+  "name": "sensitive_attrs",
+  "stdout": "log\n___PLAN_JSON_START___\n{\"format_version\": \"1.2\", \"configuration\": {\"x\": \"secret\"}, \"prior_state\": {\"s\": 1}, \"planned_values\": {}, \"variables\": {\"pw\": {\"value\": \"hunter2\"}}, \"resource_changes\": [{\"address\": \"aws_db.a\", \"type\": \"aws_db\", \"change\": {\"actions\": [\"update\"], \"before\": {\"password\": \"old\", \"name\": \"db\", \"tags\": {\"k\": \"v\"}, \"list\": [1, \"s\"]}, \"after\": {\"password\": \"new\", \"name\": \"db2\", \"tags\": {\"k\": \"v2\"}, \"list\": [1, \"t\"], \"extra\": null}, \"before_sensitive\": {\"password\": true, \"tags\": {\"k\": true}, \"list\": [false, true]}, \"after_sensitive\": {\"password\": true, \"tags\": {\"k\": true}, \"list\": [false, true], \"extra\": true}}}], \"resource_drift\": [{\"address\": \"aws_s.b\", \"type\": \"aws_s\", \"change\": {\"actions\": [\"update\"], \"before\": {\"t\": \"a\"}, \"after\": {\"t\": \"a\"}, \"before_sensitive\": {\"t\": true}, \"after_sensitive\": {\"t\": true}}}], \"output_changes\": {\"pw\": {\"actions\": [\"update\"], \"before\": \"a\", \"after\": \"b\", \"before_sensitive\": true, \"after_sensitive\": true}, \"same\": {\"actions\": [\"no-op\"], \"before\": \"x\", \"after\": \"x\", \"before_sensitive\": true, \"after_sensitive\": true}, \"plain\": {\"actions\": [\"create\"], \"before\": null, \"after\": {\"a\": [1, 2.5, true]}, \"after_sensitive\": false}, \"null_after\": {\"actions\": [\"delete\"], \"before\": \"gone\", \"after\": null, \"before_sensitive\": true, \"after_sensitive\": false}}}\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "whole_sensitive_dict",
+  "stdout": "log\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"change\": {\"actions\": [\"update\"], \"before\": {\"a\": 1}, \"after\": {\"a\": 2}, \"before_sensitive\": true, \"after_sensitive\": true}}]}\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "missing_before_after_keys",
+  "stdout": "log\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"change\": {\"actions\": [\"create\"]}}], \"output_changes\": {\"o\": {\"actions\": [\"create\"]}}}\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "short_sensitive_list",
+  "stdout": "log\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"change\": {\"actions\": [\"update\"], \"before\": {\"l\": [1, 2, 3]}, \"after\": {\"l\": [1, 2, 4]}, \"before_sensitive\": {\"l\": [true]}, \"after_sensitive\": {\"l\": [true]}}}]}\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "numbers_equal",
+  "stdout": "log\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"change\": {\"actions\": [\"update\"], \"before\": {\"n\": 1, \"f\": true}, \"after\": {\"n\": 1.0, \"f\": 1}, \"before_sensitive\": {\"n\": true, \"f\": true}, \"after_sensitive\": {\"n\": true, \"f\": true}}}]}\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "non_dict_items",
+  "stdout": "log\n___PLAN_JSON_START___\n{\"resource_changes\": [1, \"x\", {\"change\": \"str\"}, {\"change\": null}], \"resource_drift\": {\"a\": 1}, \"output_changes\": {\"x\": \"y\"}}\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "unicode_and_escapes",
+  "stdout": "log\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"change\": {\"actions\": [\"create\"], \"after\": {\"v\": \"줄 바꿈 \\\"따옴표\\\" \\\\ \\t\", \"big\": 12345678901234567890, \"e\": 1e-07, \"z\": 1e+22}}}]}\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "not_object",
+  "stdout": "log\n___PLAN_JSON_START___\n[1, 2]\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "broken",
+  "stdout": "log\n___PLAN_JSON_START___\n{broken\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "no_end",
+  "stdout": "a\n___PLAN_JSON_START___\n{\"variables\": {}}\n"
+ },
+ {
+  "name": "marker_only_end",
+  "stdout": "x ___PLAN_JSON_END___ y"
+ },
+ {
+  "name": "two_blocks",
+  "stdout": "log\n___PLAN_JSON_START___\n{\"variables\": 1}\n___PLAN_JSON_END___\ntail line\nlog\n___PLAN_JSON_START___\n{\"configuration\": 2}\n___PLAN_JSON_END___\ntail line\n"
+ },
+ {
+  "name": "empty",
+  "stdout": ""
+ }
+]

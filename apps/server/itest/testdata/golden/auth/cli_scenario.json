@@ -1,0 +1,284 @@
+[
+ [
+  "웹으로",
+  302,
+  "",
+  {
+   "url": "http://localhost:3000/settings",
+   "query": [
+    [
+     "tab",
+     "tokens"
+    ]
+   ]
+  },
+  []
+ ],
+ [
+  "쿠키 없음",
+  401,
+  {
+   "detail": "인증이 필요합니다."
+  },
+  null,
+  []
+ ],
+ [
+  "CSRF 헤더 없음",
+  403,
+  {
+   "detail": "CSRF 검증 실패"
+  },
+  null,
+  []
+ ],
+ [
+  "CSRF 다름",
+  403,
+  {
+   "detail": "CSRF 검증 실패"
+  },
+  null,
+  []
+ ],
+ [
+  "code_challenge 없음",
+  400,
+  {
+   "detail": "code_challenge와 redirect_uri는 필수입니다."
+  },
+  null,
+  []
+ ],
+ [
+  "빈 redirect_uri",
+  400,
+  {
+   "detail": "code_challenge와 redirect_uri는 필수입니다."
+  },
+  null,
+  []
+ ],
+ [
+  "루프백 아님",
+  400,
+  {
+   "detail": "redirect_uri는 루프백 주소(http://127.0.0.1, http://localhost, http://[::1])여야 합니다."
+  },
+  null,
+  []
+ ],
+ [
+  "사용자 정보",
+  400,
+  {
+   "detail": "redirect_uri는 루프백 주소(http://127.0.0.1, http://localhost, http://[::1])여야 합니다."
+  },
+  null,
+  []
+ ],
+ [
+  "숫자 아님",
+  400,
+  {
+   "detail": "expiry_days는 0보다 큰 숫자여야 합니다."
+  },
+  null,
+  []
+ ],
+ [
+  "90일 넘음",
+  400,
+  {
+   "detail": "허용 기간 초과: 최대 90일까지 설정 가능합니다"
+  },
+  null,
+  []
+ ],
+ [
+  "0일",
+  400,
+  {
+   "detail": "expiry_days는 0보다 큰 숫자여야 합니다."
+  },
+  null,
+  []
+ ],
+ [
+  "잘못된 refresh",
+  401,
+  {
+   "detail": "유효하지 않은 세션입니다."
+  },
+  null,
+  []
+ ],
+ [
+  "비활성 사용자",
+  401,
+  {
+   "detail": "사용자를 찾을 수 없습니다."
+  },
+  null,
+  []
+ ],
+ [
+  "웹 화면처럼 JSON",
+  400,
+  {
+   "detail": "code_challenge와 redirect_uri는 필수입니다."
+  },
+  null,
+  []
+ ],
+ [
+  "발급",
+  302,
+  "",
+  {
+   "url": "http://127.0.0.1:10000/login",
+   "query": [
+    [
+     "x",
+     "1"
+    ],
+    [
+     "code",
+     "<random>"
+    ]
+   ]
+  },
+  []
+ ],
+ [
+  "Redis 값",
+  "{\"user_id\": \"<alice>\", \"code_challenge\": \"cZ6xqPhEPlyoqM_OWa16D_Ub_lhSE2cFAqqsux6_2mY\", \"redirect_uri\": \"http://127.0.0.1:10000/login?x=1\", \"scope\": \"organization\", \"description\": \"CLI login\\uc73c\\ub85c \\uc0dd\\uc131\\ub428\", \"expiry_days\": 0.04}"
+ ],
+ [
+  "빈 본문",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "code"
+     ],
+     "msg": "Field required",
+     "input": {}
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "code_verifier"
+     ],
+     "msg": "Field required",
+     "input": {}
+    }
+   ]
+  }
+ ],
+ [
+  "빈 값",
+  422,
+  {
+   "detail": [
+    {
+     "type": "string_too_short",
+     "loc": [
+      "body",
+      "code"
+     ],
+     "msg": "String should have at least 1 character",
+     "input": "",
+     "ctx": {
+      "min_length": 1
+     }
+    },
+    {
+     "type": "string_too_short",
+     "loc": [
+      "body",
+      "code_verifier"
+     ],
+     "msg": "String should have at least 1 character",
+     "input": "",
+     "ctx": {
+      "min_length": 1
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "모르는 code",
+  400,
+  {
+   "detail": "유효하지 않은 인증 코드입니다"
+  }
+ ],
+ [
+  "검증자 다름",
+  400,
+  {
+   "detail": "코드 검증에 실패했습니다"
+  }
+ ],
+ [
+  "한 번 쓴 code",
+  400,
+  {
+   "detail": "유효하지 않은 인증 코드입니다"
+  }
+ ],
+ [
+  "다시 발급",
+  302,
+  "",
+  {
+   "url": "http://127.0.0.1:10000/login",
+   "query": [
+    [
+     "x",
+     "1"
+    ],
+    [
+     "code",
+     "<random>"
+    ]
+   ]
+  },
+  []
+ ],
+ [
+  "교환",
+  200,
+  "<api-token>"
+ ],
+ [
+  "만든 토큰",
+  [
+   {
+    "id": "<id1>",
+    "description": "d-<tag>",
+    "scope_type": "organization",
+    "scope_resources": [],
+    "created_at": "<time>",
+    "expires_at": "<time>",
+    "last_used_at": null,
+    "is_active": true
+   }
+  ]
+ ],
+ [
+  "로그아웃한 refresh",
+  401,
+  {
+   "detail": "유효하지 않은 세션입니다."
+  },
+  null,
+  []
+ ]
+]

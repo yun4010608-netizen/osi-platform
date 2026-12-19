@@ -1,0 +1,135 @@
+[
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "operator or administrator role required"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "token does not have access to workspace \"ws-1\""
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "token does not have access to project \"p1\""
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/ws-1",
+    "query": "",
+    "body": "",
+    "headers": {
+     "authorization": "Bearer <api-token>"
+    }
+   }
+  ]
+ ],
+ [
+  [
+   200,
+   {
+    "data": {
+     "id": "cv-<id>",
+     "type": "configuration-versions",
+     "attributes": {
+      "upload-url": "https://gateway.example/api/v2/configuration-versions/cv-<id>/upload?ts=<ts>&sig=<sig>",
+      "status": "pending",
+      "auto-queue-runs": true,
+      "speculative": false
+     }
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/ws-1",
+    "query": "",
+    "body": "",
+    "headers": {
+     "authorization": "Bearer <api-token>"
+    }
+   },
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/ws-1",
+    "query": "",
+    "body": "",
+    "headers": {
+     "authorization": "Bearer <api-token>"
+    }
+   }
+  ]
+ ]
+]

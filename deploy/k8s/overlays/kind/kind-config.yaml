@@ -1,0 +1,9 @@
+# 검증용 kind 클러스터: 노드 2대에 서버·웹을 흩어 놓고 한 대를 드레인해 본다.
+# 호스트 포트는 열지 않는다 (접속은 kubectl port-forward, 127.0.0.1 에만 열린다).
+#   kind create cluster --name osi-verify --config deploy/k8s/overlays/kind/kind-config.yaml
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  - role: control-plane
+  - role: worker
+  - role: worker

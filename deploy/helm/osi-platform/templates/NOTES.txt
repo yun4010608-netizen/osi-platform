@@ -1,0 +1,10 @@
+OSI Platform {{ .Chart.AppVersion }} 을 {{ .Release.Namespace }} 에 설치했습니다.
+
+서버 {{ .Values.server.replicas }}대, Run 네임스페이스 {{ .Values.runs.namespace }}.
+
+상태 확인:
+  kubectl -n {{ .Release.Namespace }} rollout status deploy/{{ include "osi.fullname" . }}-server
+  kubectl -n {{ .Release.Namespace }} port-forward svc/{{ include "osi.fullname" . }}-server 8000:8000 && curl localhost:8000/health
+
+첫 관리자는 직접 만듭니다 (기본 계정은 없습니다):
+  kubectl -n {{ .Release.Namespace }} exec -it deploy/{{ include "osi.fullname" . }}-server -- osi admin create --username <이름> --email <메일>

@@ -1,0 +1,1370 @@
+{
+ "0": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "queued",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "1": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "queued",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "2": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "pending",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "3": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "pending",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "4": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "planning",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "5": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "applying",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "6": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "planned",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": true
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "7": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "planned",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": true
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "8": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "planned_and_finished",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "9": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "applied",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "10": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "errored",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "11": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "errored",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "12": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "canceled",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "13": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "canceled",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "14": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "weird",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "15": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "weird",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "16": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": null,
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "17": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": null,
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "18": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "planned_and_finished",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "19": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "applied",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "20": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run-5",
+      "type": "runs",
+      "attributes": {
+       "status": "planning",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run-5",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "21": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run-None",
+      "type": "runs",
+      "attributes": {
+       "status": "planning",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "ws-1",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run-None",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "22": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "planning",
+       "created-at": "2026-01-01T00:00:00Z",
+       "message": "m",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": null,
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "23": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "run_1",
+      "type": "runs",
+      "attributes": {
+       "status": "",
+       "created-at": "1970-01-01T00:00:00Z",
+       "message": "",
+       "actions": {
+        "is-confirmable": false
+       }
+      },
+      "relationships": {
+       "workspace": {
+        "data": {
+         "id": "",
+         "type": "workspaces"
+        }
+       },
+       "plan": {
+        "data": {
+         "id": "plan-run_1",
+         "type": "plans"
+        }
+       }
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ]
+}

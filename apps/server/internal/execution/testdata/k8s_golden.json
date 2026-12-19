@@ -1,0 +1,412 @@
+{
+ "manifests": {
+  "vcs_token": {
+   "job": {
+    "apiVersion": "batch/v1",
+    "kind": "Job",
+    "metadata": {
+     "labels": {
+      "app": "osi-platform",
+      "component": "execution-engine",
+      "run-id": "run_ABC_1",
+      "workspace-id": "ws1",
+      "osi-installation": "inst1"
+     },
+     "name": "osi-run-run-abc-1",
+     "namespace": "osi-runs"
+    },
+    "spec": {
+     "activeDeadlineSeconds": 3600,
+     "backoffLimit": 0,
+     "template": {
+      "metadata": {
+       "annotations": {
+        "karpenter.sh/do-not-disrupt": "true"
+       },
+       "labels": {
+        "app": "osi-platform",
+        "component": "execution-engine",
+        "run-id": "run_ABC_1",
+        "workspace-id": "ws1",
+        "osi-installation": "inst1"
+       }
+      },
+      "spec": {
+       "automountServiceAccountToken": false,
+       "containers": [
+        {
+         "command": [
+          "sh",
+          "-c",
+          "tofu plan"
+         ],
+         "env": [
+          {
+           "name": "HOME",
+           "value": "/tmp"
+          },
+          {
+           "name": "TMPDIR",
+           "value": "/tmp"
+          },
+          {
+           "name": "GIT_CONFIG_COUNT",
+           "value": "1"
+          },
+          {
+           "name": "GIT_CONFIG_KEY_0",
+           "value": "safe.directory"
+          },
+          {
+           "name": "GIT_CONFIG_VALUE_0",
+           "value": "/workspace"
+          }
+         ],
+         "envFrom": [
+          {
+           "secretRef": {
+            "name": "osi-run-run-abc-1-env"
+           }
+          }
+         ],
+         "image": "ghcr.io/opentofu/opentofu:1.13.1",
+         "name": "opentofu",
+         "resources": {
+          "limits": {
+           "cpu": "1.5",
+           "memory": "4096Mi"
+          },
+          "requests": {
+           "cpu": "1",
+           "memory": "512Mi"
+          }
+         },
+         "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "capabilities": {
+           "drop": [
+            "ALL"
+           ]
+          },
+          "readOnlyRootFilesystem": true
+         },
+         "volumeMounts": [
+          {
+           "mountPath": "/workspace",
+           "name": "workspace",
+           "readOnly": false
+          },
+          {
+           "mountPath": "/tmp",
+           "name": "tmp",
+           "readOnly": false
+          }
+         ],
+         "workingDir": "/workspace/aws/ops"
+        }
+       ],
+       "enableServiceLinks": false,
+       "initContainers": [
+        {
+         "command": [
+          "sh",
+          "-c",
+          "set -eu\nurl=\"$GIT_URL\"\nif [ -n \"${GIT_TOKEN:-}\" ]; then\n  url=\"https://x-access-token:${GIT_TOKEN}@${GIT_URL#https://}\"\nfi\ngit clone --depth 1 --single-branch --branch \"$GIT_BRANCH\" -- \"$url\" /workspace\ngit -C /workspace remote set-url origin \"$GIT_URL\"\nif [ -n \"${GIT_TOKEN:-}\" ]; then\n  git -C /workspace -c \"url.https://x-access-token:${GIT_TOKEN}@github.com/.insteadOf=https://github.com/\"     submodule update --init --recursive\nelse\n  git -C /workspace submodule update --init --recursive\nfi\n"
+         ],
+         "env": [
+          {
+           "name": "GIT_URL",
+           "value": "https://github.com/acme/infra.git"
+          },
+          {
+           "name": "GIT_BRANCH",
+           "value": "dev"
+          },
+          {
+           "name": "GIT_TERMINAL_PROMPT",
+           "value": "0"
+          },
+          {
+           "name": "GIT_CONFIG_COUNT",
+           "value": "1"
+          },
+          {
+           "name": "GIT_CONFIG_KEY_0",
+           "value": "safe.directory"
+          },
+          {
+           "name": "GIT_CONFIG_VALUE_0",
+           "value": "/workspace"
+          },
+          {
+           "name": "GIT_TOKEN",
+           "valueFrom": {
+            "secretKeyRef": {
+             "key": "OSI_VCS_TOKEN",
+             "name": "osi-run-run-abc-1-env"
+            }
+           }
+          },
+          {
+           "name": "HOME",
+           "value": "/tmp"
+          },
+          {
+           "name": "TMPDIR",
+           "value": "/tmp"
+          }
+         ],
+         "image": "alpine/git:test",
+         "name": "git-clone",
+         "resources": {
+          "limits": {
+           "cpu": "500m",
+           "memory": "512Mi"
+          },
+          "requests": {
+           "cpu": "100m",
+           "memory": "128Mi"
+          }
+         },
+         "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "capabilities": {
+           "drop": [
+            "ALL"
+           ]
+          },
+          "readOnlyRootFilesystem": true
+         },
+         "volumeMounts": [
+          {
+           "mountPath": "/workspace",
+           "name": "workspace",
+           "readOnly": false
+          },
+          {
+           "mountPath": "/tmp",
+           "name": "tmp",
+           "readOnly": false
+          }
+         ]
+        }
+       ],
+       "restartPolicy": "Never",
+       "securityContext": {
+        "fsGroup": 65532,
+        "runAsGroup": 65532,
+        "runAsNonRoot": true,
+        "runAsUser": 65532,
+        "seccompProfile": {
+         "type": "RuntimeDefault"
+        }
+       },
+       "terminationGracePeriodSeconds": 60,
+       "volumes": [
+        {
+         "emptyDir": {},
+         "name": "workspace"
+        },
+        {
+         "emptyDir": {},
+         "name": "tmp"
+        }
+       ]
+      }
+     },
+     "ttlSecondsAfterFinished": 120
+    }
+   },
+   "secret": {
+    "apiVersion": "v1",
+    "kind": "Secret",
+    "metadata": {
+     "labels": {
+      "app": "osi-platform",
+      "component": "execution-engine",
+      "run-id": "run_ABC_1",
+      "workspace-id": "ws1",
+      "osi-installation": "inst1"
+     },
+     "name": "osi-run-run-abc-1-env",
+     "namespace": "osi-runs"
+    },
+    "stringData": {
+     "AWS_ACCESS_KEY_ID": "AKIA",
+     "TF_VAR_x": "1",
+     "OSI_VCS_TOKEN": "ghp_x"
+    },
+    "type": "Opaque"
+   }
+  },
+  "no_vcs": {
+   "job": {
+    "apiVersion": "batch/v1",
+    "kind": "Job",
+    "metadata": {
+     "labels": {
+      "app": "osi-platform",
+      "component": "execution-engine",
+      "run-id": "run-x",
+      "workspace-id": "unknown"
+     },
+     "name": "osi-run-run-x",
+     "namespace": "osi-runs"
+    },
+    "spec": {
+     "activeDeadlineSeconds": 7200,
+     "backoffLimit": 0,
+     "template": {
+      "metadata": {
+       "annotations": {
+        "karpenter.sh/do-not-disrupt": "true"
+       },
+       "labels": {
+        "app": "osi-platform",
+        "component": "execution-engine",
+        "run-id": "run-x",
+        "workspace-id": "unknown"
+       }
+      },
+      "spec": {
+       "automountServiceAccountToken": false,
+       "containers": [
+        {
+         "command": [
+          "sh",
+          "-c",
+          "tofu apply"
+         ],
+         "env": [
+          {
+           "name": "HOME",
+           "value": "/tmp"
+          },
+          {
+           "name": "TMPDIR",
+           "value": "/tmp"
+          },
+          {
+           "name": "GIT_CONFIG_COUNT",
+           "value": "1"
+          },
+          {
+           "name": "GIT_CONFIG_KEY_0",
+           "value": "safe.directory"
+          },
+          {
+           "name": "GIT_CONFIG_VALUE_0",
+           "value": "/workspace"
+          }
+         ],
+         "envFrom": [
+          {
+           "secretRef": {
+            "name": "osi-run-run-x-env"
+           }
+          }
+         ],
+         "image": "ghcr.io/opentofu/opentofu:latest",
+         "name": "opentofu",
+         "resources": {
+          "limits": {
+           "cpu": "2",
+           "memory": "4096Mi"
+          },
+          "requests": {
+           "cpu": "1",
+           "memory": "512Mi"
+          }
+         },
+         "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "capabilities": {
+           "drop": [
+            "ALL"
+           ]
+          },
+          "readOnlyRootFilesystem": true
+         },
+         "volumeMounts": [
+          {
+           "mountPath": "/workspace",
+           "name": "workspace",
+           "readOnly": false
+          },
+          {
+           "mountPath": "/tmp",
+           "name": "tmp",
+           "readOnly": false
+          }
+         ],
+         "workingDir": "/workspace"
+        }
+       ],
+       "enableServiceLinks": false,
+       "restartPolicy": "Never",
+       "securityContext": {
+        "fsGroup": 65532,
+        "runAsGroup": 65532,
+        "runAsNonRoot": true,
+        "runAsUser": 65532,
+        "seccompProfile": {
+         "type": "RuntimeDefault"
+        }
+       },
+       "terminationGracePeriodSeconds": 60,
+       "volumes": [
+        {
+         "emptyDir": {},
+         "name": "workspace"
+        },
+        {
+         "emptyDir": {},
+         "name": "tmp"
+        }
+       ]
+      }
+     },
+     "ttlSecondsAfterFinished": 120
+    }
+   },
+   "secret": {
+    "apiVersion": "v1",
+    "kind": "Secret",
+    "metadata": {
+     "labels": {
+      "app": "osi-platform",
+      "component": "execution-engine",
+      "run-id": "run-x",
+      "workspace-id": "unknown"
+     },
+     "name": "osi-run-run-x-env",
+     "namespace": "osi-runs"
+    },
+    "stringData": {
+     "OSI_VCS_TOKEN": "already"
+    },
+    "type": "Opaque"
+   }
+  }
+ },
+ "wrap": {
+  "basic": {
+   "command": [
+    "sh",
+    "-c",
+    "IFS= read -r AWS_SESSION_TOKEN && export AWS_SESSION_TOKEN && IFS= read -r A_1 && export A_1 && IFS= read -r B && export B && exec \"$@\"",
+    "osi-exec",
+    "sh",
+    "-c",
+    "tofu apply tfplan"
+   ],
+   "stdin": "t=+/\nx y\n2\n"
+  },
+  "bad_name": {
+   "error": "환경 변수 이름이 올바르지 않습니다: '1A'"
+  },
+  "newline": {
+   "error": "환경 변수 값에 줄바꿈을 넣을 수 없습니다: A"
+  }
+ }
+}

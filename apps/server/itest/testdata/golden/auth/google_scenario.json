@@ -1,0 +1,428 @@
+[
+ [
+  "꺼짐",
+  404,
+  {
+   "detail": "Google OAuth가 활성화되지 않았습니다."
+  },
+  null,
+  []
+ ],
+ [
+  "꺼짐",
+  404,
+  {
+   "detail": "Google OAuth가 활성화되지 않았습니다."
+  },
+  null,
+  []
+ ],
+ [
+  "login",
+  200,
+  [
+   "authorization_url",
+   "state"
+  ],
+  "http://127.0.0.1:18006/google/auth",
+  [
+   [
+    "client_id",
+    "parity-client"
+   ],
+   [
+    "redirect_uri",
+    "http://localhost:8000/api/v1/auth/google/callback"
+   ],
+   [
+    "response_type",
+    "code"
+   ],
+   [
+    "scope",
+    "openid email profile"
+   ],
+   [
+    "state",
+    "<state>"
+   ],
+   [
+    "access_type",
+    "offline"
+   ],
+   [
+    "prompt",
+    "consent"
+   ]
+  ]
+ ],
+ [
+  "state 없음",
+  403,
+  {
+   "detail": "인증 요청이 유효하지 않습니다"
+  },
+  null,
+  []
+ ],
+ [
+  "모르는 state",
+  403,
+  {
+   "detail": "인증 요청이 유효하지 않습니다"
+  },
+  null,
+  []
+ ],
+ [
+  "code 없음",
+  400,
+  {
+   "detail": "인증 코드가 없습니다."
+  },
+  null,
+  []
+ ],
+ [
+  "같은 state 다시",
+  403,
+  {
+   "detail": "인증 요청이 유효하지 않습니다"
+  },
+  null,
+  []
+ ],
+ [
+  "토큰 교환 400",
+  502,
+  {
+   "detail": "Google 토큰 교환 실패: 400"
+  },
+  null,
+  []
+ ],
+ [
+  "access_token 없음",
+  502,
+  {
+   "detail": "Google 토큰 교환에 실패했습니다."
+  },
+  null,
+  []
+ ],
+ [
+  "사용자 정보 401",
+  502,
+  {
+   "detail": "Google 사용자 정보 조회에 실패했습니다."
+  },
+  null,
+  []
+ ],
+ [
+  "허용 안 된 도메인",
+  403,
+  {
+   "detail": "도메인 'other.example'은(는) 허용되지 않습니다."
+  },
+  null,
+  []
+ ],
+ [
+  "화이트리스트",
+  403,
+  {
+   "detail": "허용되지 않은 이메일입니다. 관리자에게 문의하세요"
+  },
+  null,
+  []
+ ],
+ [
+  "OTP 없음 → 토큰",
+  302,
+  "",
+  {
+   "url": "http://localhost:3000/auth/callback",
+   "query": [
+    [
+     "access_token",
+     {
+      "<jwt>": {
+       "header": {
+        "alg": "HS256",
+        "typ": "JWT"
+       },
+       "claims": {
+        "sub": "alice-<tag>@example.com",
+        "email": "alice-<tag>@example.com",
+        "name": "Alice Google <tag>",
+        "roles": [
+         "operator"
+        ],
+        "teams": [
+         "<id1>",
+         "<id2>"
+        ],
+        "admin_teams": [
+         "<id2>"
+        ],
+        "provider": "google",
+        "type": "access",
+        "jti": "<jti>",
+        "iat": "<iat>",
+        "exp": "<iat+1800>"
+       }
+      }
+     }
+    ],
+    [
+     "expires_in",
+     "1800"
+    ]
+   ]
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "DB",
+  [
+   "Alice Google <tag>",
+   "local"
+  ]
+ ],
+ [
+  "OTP 확인됨",
+  302,
+  "",
+  {
+   "url": "http://localhost:3000/auth/callback",
+   "query": [
+    [
+     "otp_required",
+     "true"
+    ],
+    [
+     "otp_setup_required",
+     "false"
+    ],
+    [
+     "otp_token",
+     {
+      "<jwt>": {
+       "header": {
+        "alg": "HS256",
+        "typ": "JWT"
+       },
+       "claims": {
+        "sub": "bob-<tag>@example.com",
+        "email": "bob-<tag>@example.com",
+        "name": "bob <tag>",
+        "roles": [
+         "viewer"
+        ],
+        "provider": "google",
+        "type": "otp_pending",
+        "jti": "<jti>",
+        "iat": "<iat>",
+        "exp": "<iat+300>"
+       }
+      }
+     }
+    ]
+   ]
+  },
+  []
+ ],
+ [
+  "OTP 설정 전",
+  302,
+  "",
+  {
+   "url": "http://localhost:3000/auth/callback",
+   "query": [
+    [
+     "otp_required",
+     "true"
+    ],
+    [
+     "otp_setup_required",
+     "true"
+    ],
+    [
+     "otp_token",
+     {
+      "<jwt>": {
+       "header": {
+        "alg": "HS256",
+        "typ": "JWT"
+       },
+       "claims": {
+        "sub": "carol-<tag>@example.com",
+        "email": "carol-<tag>@example.com",
+        "name": "carol <tag>",
+        "roles": [
+         "viewer"
+        ],
+        "provider": "google",
+        "type": "otp_pending",
+        "jti": "<jti>",
+        "iat": "<iat>",
+        "exp": "<iat+300>"
+       }
+      }
+     }
+    ]
+   ]
+  },
+  []
+ ],
+ [
+  "Google 뒤 OTP",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "bob-<tag>@example.com",
+      "email": "bob-<tag>@example.com",
+      "name": "bob <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "teams": [
+       "<id1>"
+      ],
+      "admin_teams": [
+       "<id1>"
+      ],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "bob-<tag>"
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800,
+   "must_change_password": false,
+   "user": {
+    "username": "bob-<tag>",
+    "name": "bob <tag>",
+    "email": "bob-<tag>@example.com",
+    "role": "viewer"
+   }
+  },
+  null,
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "Google 이 받은 토큰 교환",
+  [
+   {
+    "content_type": "application/x-www-form-urlencoded",
+    "client_id": "parity-client",
+    "client_secret": "parity-google-secret",
+    "redirect_uri": "http://localhost:8000/api/v1/auth/google/callback",
+    "grant_type": "authorization_code"
+   },
+   {
+    "content_type": "application/x-www-form-urlencoded",
+    "client_id": "parity-client",
+    "client_secret": "parity-google-secret",
+    "redirect_uri": "http://localhost:8000/api/v1/auth/google/callback",
+    "grant_type": "authorization_code"
+   },
+   {
+    "content_type": "application/x-www-form-urlencoded",
+    "client_id": "parity-client",
+    "client_secret": "parity-google-secret",
+    "redirect_uri": "http://localhost:8000/api/v1/auth/google/callback",
+    "grant_type": "authorization_code"
+   },
+   {
+    "content_type": "application/x-www-form-urlencoded",
+    "client_id": "parity-client",
+    "client_secret": "parity-google-secret",
+    "redirect_uri": "http://localhost:8000/api/v1/auth/google/callback",
+    "grant_type": "authorization_code"
+   },
+   {
+    "content_type": "application/x-www-form-urlencoded",
+    "client_id": "parity-client",
+    "client_secret": "parity-google-secret",
+    "redirect_uri": "http://localhost:8000/api/v1/auth/google/callback",
+    "grant_type": "authorization_code"
+   },
+   {
+    "content_type": "application/x-www-form-urlencoded",
+    "client_id": "parity-client",
+    "client_secret": "parity-google-secret",
+    "redirect_uri": "http://localhost:8000/api/v1/auth/google/callback",
+    "grant_type": "authorization_code"
+   },
+   {
+    "content_type": "application/x-www-form-urlencoded",
+    "client_id": "parity-client",
+    "client_secret": "parity-google-secret",
+    "redirect_uri": "http://localhost:8000/api/v1/auth/google/callback",
+    "grant_type": "authorization_code"
+   },
+   {
+    "content_type": "application/x-www-form-urlencoded",
+    "client_id": "parity-client",
+    "client_secret": "parity-google-secret",
+    "redirect_uri": "http://localhost:8000/api/v1/auth/google/callback",
+    "grant_type": "authorization_code"
+   }
+  ],
+  [
+   "bad",
+   "noat",
+   "uifail"
+  ]
+ ]
+]

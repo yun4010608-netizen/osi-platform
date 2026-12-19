@@ -1,0 +1,89 @@
+[
+ [
+  200,
+  {
+   "max_concurrent_runs": 7,
+   "container_cpu_request": 0.5,
+   "container_cpu_limit": 1.5,
+   "container_memory_request_mb": 512,
+   "container_memory_limit_mb": 4096,
+   "execution_timeout_seconds": 7200
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "max_concurrent_runs": 10,
+   "container_cpu_request": 0.5,
+   "container_cpu_limit": 1.5,
+   "container_memory_request_mb": 512,
+   "container_memory_limit_mb": 4096,
+   "execution_timeout_seconds": 7200
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "max_concurrent_runs"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer",
+      "type": "int_parsing"
+     },
+     {
+      "loc": [
+       "body",
+       "container_cpu_request"
+      ],
+      "msg": "Input should be a valid number",
+      "type": "float_type"
+     },
+     {
+      "loc": [
+       "body",
+       "container_cpu_limit"
+      ],
+      "msg": "Input should be a valid number, unable to parse string as a number",
+      "type": "float_parsing"
+     },
+     {
+      "loc": [
+       "body",
+       "execution_timeout_seconds"
+      ],
+      "msg": "Input should be a valid integer, got a number with a fractional part",
+      "type": "int_from_float"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "max_concurrent_runs": 10,
+   "container_cpu_request": 0.5,
+   "container_cpu_limit": 1.5,
+   "container_memory_request_mb": 512,
+   "container_memory_limit_mb": 4096,
+   "execution_timeout_seconds": 7200
+  },
+  "",
+  false
+ ]
+]

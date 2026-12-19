@@ -1,0 +1,189 @@
+{
+ "0": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "ws-1",
+      "type": "workspaces",
+      "attributes": {
+       "locked": false,
+       "name": "w1"
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "DELETE",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "run_id=cli%3Au-<tag>&user_id=u-<tag>",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "1": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "workspace is locked by run_7"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "DELETE",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "run_id=cli%3Au-<tag>&user_id=u-<tag>",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "2": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "held"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "DELETE",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "run_id=cli%3Au-<tag>&user_id=u-<tag>",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "3": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "workspace is locked by someone else"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "DELETE",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "run_id=cli%3Au-<tag>&user_id=u-<tag>",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "4": [
+  [
+   [
+    404,
+    {
+     "errors": [
+      {
+       "status": "404",
+       "title": "workspace not found"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "DELETE",
+     "path": "/api/v1/locks/ws-1/lock",
+     "query": "run_id=cli%3Au-<tag>&user_id=u-<tag>",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ]
+}

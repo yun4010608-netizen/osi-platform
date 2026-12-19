@@ -1,0 +1,265 @@
+{
+ "commands": [
+  {
+   "name": "plan",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "plan"
+   }
+  },
+  {
+   "name": "plan_targets",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "plan",
+    "target_resources": [
+     "aws_instance.web",
+     "module.vpc.aws_subnet.a"
+    ]
+   }
+  },
+  {
+   "name": "destroy_plan",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "destroy_plan"
+   }
+  },
+  {
+   "name": "destroy_plan_targets",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "destroy_plan",
+    "target_resources": [
+     "aws_instance.web",
+     "module.vpc.aws_subnet.a"
+    ]
+   }
+  },
+  {
+   "name": "apply",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "apply"
+   }
+  },
+  {
+   "name": "apply_targets",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "apply",
+    "target_resources": [
+     "aws_instance.web",
+     "module.vpc.aws_subnet.a"
+    ]
+   }
+  },
+  {
+   "name": "destroy",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "destroy"
+   }
+  },
+  {
+   "name": "destroy_targets",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "destroy",
+    "target_resources": [
+     "aws_instance.web",
+     "module.vpc.aws_subnet.a"
+    ]
+   }
+  },
+  {
+   "name": "refresh",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "refresh"
+   }
+  },
+  {
+   "name": "refresh_targets",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "refresh",
+    "target_resources": [
+     "aws_instance.web",
+     "module.vpc.aws_subnet.a"
+    ]
+   }
+  },
+  {
+   "name": "lockfile_endpoint",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "plan",
+    "use_lockfile": true,
+    "dynamodb_table": "locks",
+    "s3_endpoint_url": "http://moto:5000"
+   }
+  },
+  {
+   "name": "dynamodb_endpoint",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "plan",
+    "dynamodb_table": "locks",
+    "s3_endpoint_url": "http://moto:5000"
+   }
+  },
+  {
+   "name": "dynamodb_only",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "apply",
+    "dynamodb_table": "locks"
+   }
+  },
+  {
+   "name": "assume_role_token",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "plan",
+    "backend_assume_role_arn": "arn:aws:iam::123456789012:role/osi-state",
+    "vcs_token": "ghp_x"
+   }
+  },
+  {
+   "name": "quotes",
+   "args": {
+    "operation": "plan",
+    "workspace_name": "it's",
+    "s3_bucket": "b'; touch /tmp/pwned; '",
+    "s3_region": "r\"x",
+    "organization_name": "o $(id) `x`",
+    "backend_assume_role_arn": "a'b"
+   }
+  },
+  {
+   "name": "unicode",
+   "args": {
+    "operation": "destroy",
+    "workspace_name": "워크스페이스",
+    "s3_bucket": "b",
+    "s3_region": "r",
+    "organization_name": "조직 ☃  ",
+    "s3_endpoint_url": "http://예.com"
+   }
+  },
+  {
+   "name": "empty_targets",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "destroy_plan",
+    "target_resources": []
+   }
+  },
+  {
+   "name": "bad_target_newline",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "plan",
+    "target_resources": [
+     "aws_instance.a\n"
+    ]
+   }
+  },
+  {
+   "name": "bad_target_injection",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "apply",
+    "target_resources": [
+     "aws_instance.a",
+     "a.b; id"
+    ]
+   }
+  },
+  {
+   "name": "bad_target_quote",
+   "args": {
+    "workspace_name": "ws-1",
+    "s3_bucket": "osi-state",
+    "s3_region": "ap-northeast-2",
+    "organization_name": "acme",
+    "operation": "apply",
+    "target_resources": [
+     "it's.x"
+    ]
+   }
+  }
+ ],
+ "lockfile": [
+  "1.9.1",
+  "1.10.0",
+  "v1.10.0",
+  " latest ",
+  "latest",
+  "",
+  "1.1x",
+  "1",
+  "vv1.10",
+  "1.10.0-beta",
+  "2.0",
+  "0.99",
+  "+1.10",
+  "1_0.1",
+  " 1 . 10",
+  "١.١٠",
+  "1.-10",
+  "1.1_0"
+ ]
+}

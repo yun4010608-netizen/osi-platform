@@ -1,0 +1,426 @@
+column | alembic_version | 001 | version_num | varchar(32) | NO | <null> | utf8mb4_unicode_ci | 
+column | api_tokens | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | api_tokens | 002 | user_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | api_tokens | 003 | description | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | api_tokens | 004 | token_hash | varchar(64) | NO | <null> | utf8mb4_unicode_ci | 
+column | api_tokens | 005 | scope_type | enum('organization','project','workspace','team') | NO | <null> | utf8mb4_unicode_ci | 
+column | api_tokens | 006 | scope_resources | json | YES | <null> | - | 
+column | api_tokens | 007 | created_at | datetime | NO | <null> | - | 
+column | api_tokens | 008 | expires_at | datetime | NO | <null> | - | 
+column | api_tokens | 009 | last_used_at | datetime | YES | <null> | - | 
+column | api_tokens | 010 | is_active | tinyint(1) | NO | <null> | - | 
+column | api_tokens | 011 | revoked_at | datetime | YES | <null> | - | 
+column | approvals | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | approvals | 002 | run_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | approvals | 003 | approver_id | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | approvals | 004 | approver_email | varchar(320) | NO | <null> | utf8mb4_unicode_ci | 
+column | approvals | 005 | status | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | approvals | 006 | comment | text | YES | <null> | utf8mb4_unicode_ci | 
+column | approvals | 007 | created_at | datetime | YES | <null> | - | 
+column | approvals | 008 | responded_at | datetime | YES | <null> | - | 
+column | auth_settings | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_settings | 002 | settings_json | text | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_settings | 003 | updated_at | datetime | YES | <null> | - | 
+column | auth_settings | 004 | updated_by | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | auth_teams | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_teams | 002 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_teams | 003 | description | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | auth_teams | 004 | members | json | YES | <null> | - | 
+column | auth_teams | 005 | created_at | datetime | YES | <null> | - | 
+column | auth_users | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_users | 002 | username | varchar(150) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_users | 003 | email | varchar(320) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_users | 004 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_users | 005 | password_hash | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_users | 006 | role | varchar(50) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_users | 007 | must_change_password | tinyint(1) | YES | <null> | - | 
+column | auth_users | 008 | auth_provider | varchar(50) | NO | <null> | utf8mb4_unicode_ci | 
+column | auth_users | 009 | is_active | tinyint(1) | YES | <null> | - | 
+column | auth_users | 010 | created_at | datetime | YES | <null> | - | 
+column | auth_users | 011 | last_login_at | datetime | YES | <null> | - | 
+column | auth_users | 012 | otp_enabled | tinyint(1) | YES | <null> | - | 
+column | auth_users | 013 | otp_verified | tinyint(1) | YES | <null> | - | 
+column | auth_users | 014 | otp_secret | varchar(64) | YES | <null> | utf8mb4_unicode_ci | 
+column | auth_users | 015 | otp_created_at | datetime | YES | <null> | - | 
+column | auth_users | 016 | otp_last_used_at | datetime | YES | <null> | - | 
+column | auth_users | 017 | otp_failed_attempts | int | YES | <null> | - | 
+column | backend_configs | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | backend_configs | 002 | workspace_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | backend_configs | 003 | profile_name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | backend_configs | 004 | s3_bucket | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | backend_configs | 005 | s3_region | varchar(50) | NO | <null> | utf8mb4_unicode_ci | 
+column | backend_configs | 006 | s3_prefix | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | backend_configs | 007 | dynamodb_table | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | backend_configs | 008 | created_at | datetime | YES | <null> | - | 
+column | backend_configs | 009 | updated_at | datetime | YES | <null> | - | 
+column | global_backend_settings | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 002 | s3_bucket | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 003 | s3_region | varchar(50) | NO | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 004 | s3_endpoint_url | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 005 | kms_key_id | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 006 | dynamodb_table | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 007 | dynamodb_region | varchar(50) | NO | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 008 | auth_mode | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 009 | aws_profile | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 010 | oidc_role_arn | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 011 | oidc_issuer_url | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 012 | assume_role_arn | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | global_backend_settings | 013 | state_retention_days | int | NO | <null> | - | 
+column | global_backend_settings | 014 | auto_cleanup_enabled | tinyint(1) | NO | <null> | - | 
+column | global_backend_settings | 015 | updated_at | datetime | YES | <null> | - | 
+column | global_backend_settings | 016 | updated_by | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | migration_jobs | 001 | id | varchar(64) | NO | <null> | utf8mb4_unicode_ci | 
+column | migration_jobs | 002 | tfc_organization | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | migration_jobs | 003 | status | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | migration_jobs | 004 | created_at | datetime | NO | <null> | - | 
+column | migration_jobs | 005 | updated_at | datetime | YES | <null> | - | 
+column | migration_jobs | 006 | data | longtext | NO | <null> | utf8mb4_unicode_ci | 
+column | oidc_keys | 001 | key_id | varchar(64) | NO | <null> | utf8mb4_unicode_ci | 
+column | oidc_keys | 002 | public_key_pem | varchar(2048) | NO | <null> | utf8mb4_unicode_ci | 
+column | oidc_keys | 003 | encrypted_private_key | blob | NO | <null> | - | 
+column | oidc_keys | 004 | encryption_iv | tinyblob | NO | <null> | - | 
+column | oidc_keys | 005 | encryption_tag | tinyblob | NO | <null> | - | 
+column | oidc_keys | 006 | algorithm | varchar(16) | NO | <null> | utf8mb4_unicode_ci | 
+column | oidc_keys | 007 | key_size | varchar(8) | NO | <null> | utf8mb4_unicode_ci | 
+column | oidc_keys | 008 | is_active | tinyint(1) | NO | <null> | - | 
+column | oidc_keys | 009 | is_current | tinyint(1) | NO | <null> | - | 
+column | oidc_keys | 010 | is_previous | tinyint(1) | NO | <null> | - | 
+column | oidc_keys | 011 | previous_expires_at | datetime | YES | <null> | - | 
+column | oidc_keys | 012 | created_at | datetime | NO | <null> | - | 
+column | oidc_keys | 013 | rotated_at | datetime | YES | <null> | - | 
+column | org_memberships | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | org_memberships | 002 | organization_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | org_memberships | 003 | user_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | org_memberships | 004 | org_role | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | org_memberships | 005 | created_at | datetime | YES | <null> | - | 
+column | organizations | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | organizations | 002 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | organizations | 003 | slug | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | organizations | 004 | default_terraform_version | varchar(50) | YES | <null> | utf8mb4_unicode_ci | 
+column | organizations | 005 | cost_estimation_enabled | tinyint(1) | YES | <null> | - | 
+column | organizations | 006 | created_at | datetime | YES | <null> | - | 
+column | organizations | 007 | max_concurrent_runs | int | NO | <null> | - | 
+column | organizations | 008 | container_cpu_limit | float | NO | <null> | - | 
+column | organizations | 009 | container_memory_limit_mb | int | NO | <null> | - | 
+column | organizations | 010 | container_cpu_request | float | NO | <null> | - | 
+column | organizations | 011 | container_memory_request_mb | int | NO | <null> | - | 
+column | organizations | 012 | execution_timeout_seconds | int | NO | <null> | - | 
+column | organizations | 013 | pending_name | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | platform_settings | 001 | name | varchar(64) | NO | <null> | utf8mb4_unicode_ci | 
+column | platform_settings | 002 | value | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | platform_settings | 003 | created_at | datetime | NO | <null> | - | 
+column | policies | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | policies | 002 | organization_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | policies | 003 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | policies | 004 | description | varchar(1000) | NO | <null> | utf8mb4_unicode_ci | 
+column | policies | 005 | rego | text | NO | <null> | utf8mb4_unicode_ci | 
+column | policies | 006 | enforcement_level | varchar(16) | NO | <null> | utf8mb4_unicode_ci | 
+column | policies | 007 | scope | varchar(16) | NO | <null> | utf8mb4_unicode_ci | 
+column | policies | 008 | enabled | tinyint(1) | NO | <null> | - | 
+column | policies | 009 | created_by | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | policies | 010 | created_at | datetime | YES | <null> | - | 
+column | policies | 011 | updated_at | datetime | YES | <null> | - | 
+column | project_access | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_access | 002 | project_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_access | 003 | team_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_access | 004 | access_level | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_access | 005 | created_at | datetime | YES | <null> | - | 
+column | project_access | 006 | updated_at | datetime | YES | <null> | - | 
+column | project_policy | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_policy | 002 | project_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_policy | 003 | policy_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_policy | 004 | created_at | datetime | YES | <null> | - | 
+column | project_user_permission | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_user_permission | 002 | project_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_user_permission | 003 | username | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_user_permission | 004 | permission_level | varchar(10) | NO | <null> | utf8mb4_unicode_ci | 
+column | project_user_permission | 005 | created_at | datetime | YES | <null> | - | 
+column | project_user_permission | 006 | updated_at | datetime | YES | <null> | - | 
+column | projects | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | projects | 002 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | projects | 003 | organization_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | projects | 004 | default_role_arn | varchar(2048) | YES | <null> | utf8mb4_unicode_ci | 
+column | projects | 005 | owner | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | projects | 006 | tags | json | YES | <null> | - | 
+column | projects | 007 | created_at | datetime | YES | <null> | - | 
+column | projects | 008 | updated_at | datetime | YES | <null> | - | 
+column | projects | 009 | deleted_at | datetime | YES | <null> | - | 
+column | projects | 010 | active_unique_key | varchar(1) | YES | <null> | utf8mb4_unicode_ci | 
+column | run_logs | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | run_logs | 002 | run_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | run_logs | 003 | timestamp | datetime | NO | <null> | - | 
+column | run_logs | 004 | level | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | run_logs | 005 | message | text | NO | <null> | utf8mb4_unicode_ci | 
+column | run_logs | 006 | extra | json | YES | <null> | - | 
+column | runs | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | runs | 002 | workspace_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | runs | 003 | operation | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | runs | 004 | target_resources | json | YES | <null> | - | 
+column | runs | 005 | status | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | runs | 006 | triggered_by | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | runs | 007 | message | text | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 008 | is_speculative | tinyint(1) | NO | <null> | - | 
+column | runs | 009 | vcs_metadata | json | YES | <null> | - | 
+column | runs | 010 | user_id | varchar(64) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 011 | organization_id | varchar(64) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 012 | project_id | varchar(64) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 013 | queue_position | int | NO | <null> | - | 
+column | runs | 014 | container_id | varchar(128) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 015 | plan_run_id | varchar(64) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 016 | auto_apply | varchar(5) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 017 | priority | int | NO | <null> | - | 
+column | runs | 018 | started_at | datetime | YES | <null> | - | 
+column | runs | 019 | completed_at | datetime | YES | <null> | - | 
+column | runs | 020 | duration_seconds | int | YES | <null> | - | 
+column | runs | 021 | output | text | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 022 | plan_output | text | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 023 | apply_output | text | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 024 | error_message | text | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 025 | resources_to_add | int | YES | <null> | - | 
+column | runs | 026 | resources_to_change | int | YES | <null> | - | 
+column | runs | 027 | resources_to_destroy | int | YES | <null> | - | 
+column | runs | 028 | plan_ai_summary | text | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 029 | plan_ai_summary_status | varchar(16) | NO | <null> | utf8mb4_unicode_ci | 
+column | runs | 030 | plan_ai_summary_model | varchar(128) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 031 | plan_ai_summary_generated_at | datetime | YES | <null> | - | 
+column | runs | 032 | policy_status | varchar(16) | NO | <null> | utf8mb4_unicode_ci | 
+column | runs | 033 | policy_result | text | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 034 | estimated_monthly_cost | decimal(12,2) | YES | <null> | - | 
+column | runs | 035 | cost_delta | decimal(12,2) | YES | <null> | - | 
+column | runs | 036 | approval_status | varchar(20) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 037 | state_version_id | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 038 | lock_id | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | runs | 039 | created_by | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | runs | 040 | created_at | datetime | YES | <null> | - | 
+column | runs | 041 | plan_finished_at | datetime | YES | <null> | - | 
+column | runs | 042 | apply_started_at | datetime | YES | <null> | - | 
+column | secret_metadata | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | secret_metadata | 002 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | secret_metadata | 003 | scope | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | secret_metadata | 004 | scope_id | varchar(64) | NO | <null> | utf8mb4_unicode_ci | 
+column | secret_metadata | 005 | sensitive | tinyint(1) | NO | <null> | - | 
+column | secret_metadata | 006 | description | text | YES | <null> | utf8mb4_unicode_ci | 
+column | secret_metadata | 007 | path | varchar(512) | NO | <null> | utf8mb4_unicode_ci | 
+column | secret_metadata | 008 | created_at | datetime | NO | <null> | - | 
+column | secret_metadata | 009 | updated_at | datetime | NO | <null> | - | 
+column | secret_values | 001 | path | varchar(512) | NO | <null> | utf8mb4_unicode_ci | 
+column | secret_values | 002 | data | text | NO | <null> | utf8mb4_unicode_ci | 
+column | variable_set_assignments | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | variable_set_assignments | 002 | variable_set_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | variable_set_assignments | 003 | workspace_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | variable_set_assignments | 004 | created_at | datetime | YES | <null> | - | 
+column | variable_sets | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | variable_sets | 002 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | variable_sets | 003 | description | text | YES | <null> | utf8mb4_unicode_ci | 
+column | variable_sets | 004 | organization_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | variable_sets | 005 | created_at | datetime | YES | <null> | - | 
+column | variable_sets | 006 | updated_at | datetime | YES | <null> | - | 
+column | variables | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | variables | 002 | key | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | variables | 003 | value | text | YES | <null> | utf8mb4_unicode_ci | 
+column | variables | 004 | category | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | variables | 005 | variable_type | varchar(20) | YES | <null> | utf8mb4_unicode_ci | 
+column | variables | 006 | sensitive | tinyint(1) | YES | <null> | - | 
+column | variables | 007 | scope | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | variables | 008 | scope_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | variables | 009 | project_id | varchar(36) | YES | <null> | utf8mb4_unicode_ci | 
+column | variables | 010 | created_at | datetime | YES | <null> | - | 
+column | variables | 011 | updated_at | datetime | YES | <null> | - | 
+column | vcs_providers | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | vcs_providers | 002 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | vcs_providers | 003 | provider_type | varchar(50) | NO | <null> | utf8mb4_unicode_ci | 
+column | vcs_providers | 004 | app_id | int | NO | <null> | - | 
+column | vcs_providers | 005 | app_name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | vcs_providers | 006 | private_key_pem | text | NO | <null> | utf8mb4_unicode_ci | 
+column | vcs_providers | 007 | webhook_secret | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | vcs_providers | 008 | client_id | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | vcs_providers | 009 | client_secret | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | vcs_providers | 010 | installation_id | int | YES | <null> | - | 
+column | vcs_providers | 011 | created_at | datetime | YES | <null> | - | 
+column | vcs_providers | 012 | updated_at | datetime | YES | <null> | - | 
+column | vcs_providers | 013 | created_by | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | webhook_events | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | webhook_events | 002 | delivery_id | varchar(100) | NO | <null> | utf8mb4_unicode_ci | 
+column | webhook_events | 003 | event_type | varchar(50) | NO | <null> | utf8mb4_unicode_ci | 
+column | webhook_events | 004 | status | varchar(20) | NO | <null> | utf8mb4_unicode_ci | 
+column | webhook_events | 005 | payload | json | NO | <null> | - | 
+column | webhook_events | 006 | result | json | YES | <null> | - | 
+column | webhook_events | 007 | error_message | text | YES | <null> | utf8mb4_unicode_ci | 
+column | webhook_events | 008 | retry_count | int | NO | <null> | - | 
+column | webhook_events | 009 | max_retries | int | NO | <null> | - | 
+column | webhook_events | 010 | created_at | datetime | YES | <null> | - | 
+column | webhook_events | 011 | processed_at | datetime | YES | <null> | - | 
+column | workspace_access | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspace_access | 002 | workspace_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspace_access | 003 | team_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspace_access | 004 | permissions | json | YES | <null> | - | 
+column | workspace_access | 005 | created_at | datetime | YES | <null> | - | 
+column | workspace_access | 006 | updated_at | datetime | YES | <null> | - | 
+column | workspace_user_permission | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspace_user_permission | 002 | workspace_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspace_user_permission | 003 | username | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspace_user_permission | 004 | permission_level | varchar(10) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspace_user_permission | 005 | created_at | datetime | YES | <null> | - | 
+column | workspace_user_permission | 006 | updated_at | datetime | YES | <null> | - | 
+column | workspaces | 001 | id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 002 | name | varchar(255) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 003 | description | varchar(1000) | YES | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 004 | vcs_provider_id | varchar(36) | YES | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 005 | vcs_repo_url | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 006 | vcs_branch | varchar(255) | YES | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 007 | opentofu_version | varchar(50) | YES | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 008 | working_directory | varchar(500) | YES | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 009 | tags | json | YES | <null> | - | 
+column | workspaces | 010 | project_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 011 | organization_id | varchar(36) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 012 | oidc_role_arn | varchar(2048) | YES | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 013 | trigger_type | varchar(10) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 014 | trigger_enabled | tinyint(1) | NO | <null> | - | 
+column | workspaces | 015 | file_trigger_enabled | tinyint(1) | NO | <null> | - | 
+column | workspaces | 016 | file_trigger_patterns | json | NO | <null> | - | 
+column | workspaces | 017 | pr_trigger_enabled | tinyint(1) | NO | <null> | - | 
+column | workspaces | 018 | auto_apply_mode | varchar(10) | NO | <null> | utf8mb4_unicode_ci | 
+column | workspaces | 019 | include_submodules | tinyint(1) | NO | <null> | - | 
+column | workspaces | 020 | approval_required | tinyint(1) | NO | <null> | - | 
+column | workspaces | 021 | required_approvals | int | NO | <null> | - | 
+column | workspaces | 022 | plan_ai_summary_enabled | tinyint(1) | NO | <null> | - | 
+column | workspaces | 023 | created_at | datetime | YES | <null> | - | 
+column | workspaces | 024 | updated_at | datetime | YES | <null> | - | 
+column | workspaces | 025 | deleted_at | datetime | YES | <null> | - | 
+column | workspaces | 026 | active_unique_key | varchar(1) | YES | <null> | utf8mb4_unicode_ci | 
+fk | api_tokens | api_tokens_ibfk_1 | user_id | auth_users | id | NO ACTION | NO ACTION
+fk | approvals | approvals_ibfk_1 | run_id | runs | id | NO ACTION | NO ACTION
+fk | backend_configs | backend_configs_ibfk_1 | workspace_id | workspaces | id | NO ACTION | NO ACTION
+fk | org_memberships | org_memberships_ibfk_1 | organization_id | organizations | id | NO ACTION | NO ACTION
+fk | project_access | project_access_ibfk_1 | project_id | projects | id | NO ACTION | NO ACTION
+fk | project_policy | project_policy_ibfk_1 | policy_id | policies | id | NO ACTION | NO ACTION
+fk | project_policy | project_policy_ibfk_2 | project_id | projects | id | NO ACTION | NO ACTION
+fk | project_user_permission | project_user_permission_ibfk_1 | project_id | projects | id | NO ACTION | NO ACTION
+fk | run_logs | run_logs_ibfk_1 | run_id | runs | id | NO ACTION | NO ACTION
+fk | runs | runs_ibfk_1 | workspace_id | workspaces | id | NO ACTION | NO ACTION
+fk | variable_set_assignments | variable_set_assignments_ibfk_1 | variable_set_id | variable_sets | id | NO ACTION | NO ACTION
+fk | variable_set_assignments | variable_set_assignments_ibfk_2 | workspace_id | workspaces | id | NO ACTION | NO ACTION
+fk | variables | variables_ibfk_1 | project_id | projects | id | NO ACTION | NO ACTION
+fk | workspace_access | workspace_access_ibfk_1 | workspace_id | workspaces | id | NO ACTION | NO ACTION
+fk | workspace_user_permission | workspace_user_permission_ibfk_1 | workspace_id | workspaces | id | NO ACTION | NO ACTION
+fk | workspaces | workspaces_ibfk_1 | project_id | projects | id | NO ACTION | NO ACTION
+index | alembic_version | PRIMARY | 0 | 1 | version_num
+index | api_tokens | PRIMARY | 0 | 1 | id
+index | api_tokens | ix_api_tokens_token_hash | 0 | 1 | token_hash
+index | api_tokens | ix_api_tokens_user_id | 1 | 1 | user_id
+index | approvals | PRIMARY | 0 | 1 | id
+index | approvals | ix_approvals_approver_id | 1 | 1 | approver_id
+index | approvals | ix_approvals_run_id | 1 | 1 | run_id
+index | approvals | uq_approvals_run_approver | 0 | 1 | run_id
+index | approvals | uq_approvals_run_approver | 0 | 2 | approver_id
+index | auth_settings | PRIMARY | 0 | 1 | id
+index | auth_teams | PRIMARY | 0 | 1 | id
+index | auth_teams | name | 0 | 1 | name
+index | auth_users | PRIMARY | 0 | 1 | id
+index | auth_users | ix_auth_users_email | 0 | 1 | email
+index | auth_users | ix_auth_users_username | 0 | 1 | username
+index | backend_configs | PRIMARY | 0 | 1 | id
+index | backend_configs | ix_backend_configs_workspace_id | 0 | 1 | workspace_id
+index | global_backend_settings | PRIMARY | 0 | 1 | id
+index | migration_jobs | PRIMARY | 0 | 1 | id
+index | migration_jobs | ix_migration_jobs_created_at | 1 | 1 | created_at
+index | oidc_keys | PRIMARY | 0 | 1 | key_id
+index | org_memberships | PRIMARY | 0 | 1 | id
+index | org_memberships | ix_org_memberships_organization_id | 1 | 1 | organization_id
+index | org_memberships | ix_org_memberships_user_id | 1 | 1 | user_id
+index | org_memberships | uq_org_user | 0 | 1 | organization_id
+index | org_memberships | uq_org_user | 0 | 2 | user_id
+index | organizations | PRIMARY | 0 | 1 | id
+index | organizations | ix_organizations_slug | 0 | 1 | slug
+index | platform_settings | PRIMARY | 0 | 1 | name
+index | policies | PRIMARY | 0 | 1 | id
+index | policies | ix_policies_organization_id | 1 | 1 | organization_id
+index | project_access | PRIMARY | 0 | 1 | id
+index | project_access | ix_project_access_project_id | 1 | 1 | project_id
+index | project_access | ix_project_access_team_id | 1 | 1 | team_id
+index | project_access | uq_project_team | 0 | 1 | project_id
+index | project_access | uq_project_team | 0 | 2 | team_id
+index | project_policy | PRIMARY | 0 | 1 | id
+index | project_policy | ix_project_policy_policy_id | 1 | 1 | policy_id
+index | project_policy | ix_project_policy_project_id | 1 | 1 | project_id
+index | project_policy | uq_project_policy | 0 | 1 | project_id
+index | project_policy | uq_project_policy | 0 | 2 | policy_id
+index | project_user_permission | PRIMARY | 0 | 1 | id
+index | project_user_permission | ix_project_user_permission_project_id | 1 | 1 | project_id
+index | project_user_permission | ix_project_user_permission_username | 1 | 1 | username
+index | project_user_permission | uq_project_user | 0 | 1 | project_id
+index | project_user_permission | uq_project_user | 0 | 2 | username
+index | projects | PRIMARY | 0 | 1 | id
+index | projects | ix_projects_organization_id | 1 | 1 | organization_id
+index | projects | uq_project_name_org | 0 | 1 | name
+index | projects | uq_project_name_org | 0 | 2 | organization_id
+index | projects | uq_project_name_org | 0 | 3 | active_unique_key
+index | run_logs | PRIMARY | 0 | 1 | id
+index | run_logs | ix_run_logs_run_id | 1 | 1 | run_id
+index | runs | PRIMARY | 0 | 1 | id
+index | runs | ix_runs_created_by | 1 | 1 | created_by
+index | runs | ix_runs_workspace_id | 1 | 1 | workspace_id
+index | secret_metadata | PRIMARY | 0 | 1 | id
+index | secret_metadata | ix_secret_metadata_scope | 1 | 1 | scope
+index | secret_metadata | ix_secret_metadata_scope_id | 1 | 1 | scope_id
+index | secret_metadata | path | 0 | 1 | path
+index | secret_values | PRIMARY | 0 | 1 | path
+index | variable_set_assignments | PRIMARY | 0 | 1 | id
+index | variable_set_assignments | ix_variable_set_assignments_variable_set_id | 1 | 1 | variable_set_id
+index | variable_set_assignments | ix_variable_set_assignments_workspace_id | 1 | 1 | workspace_id
+index | variable_sets | PRIMARY | 0 | 1 | id
+index | variable_sets | ix_variable_sets_organization_id | 1 | 1 | organization_id
+index | variables | PRIMARY | 0 | 1 | id
+index | variables | ix_variables_project_id | 1 | 1 | project_id
+index | variables | ix_variables_scope_id | 1 | 1 | scope_id
+index | vcs_providers | PRIMARY | 0 | 1 | id
+index | vcs_providers | name | 0 | 1 | name
+index | webhook_events | PRIMARY | 0 | 1 | id
+index | webhook_events | ix_webhook_events_delivery_id | 0 | 1 | delivery_id
+index | webhook_events | ix_webhook_events_status | 1 | 1 | status
+index | workspace_access | PRIMARY | 0 | 1 | id
+index | workspace_access | ix_workspace_access_team_id | 1 | 1 | team_id
+index | workspace_access | ix_workspace_access_workspace_id | 1 | 1 | workspace_id
+index | workspace_access | uq_workspace_team | 0 | 1 | workspace_id
+index | workspace_access | uq_workspace_team | 0 | 2 | team_id
+index | workspace_user_permission | PRIMARY | 0 | 1 | id
+index | workspace_user_permission | ix_workspace_user_permission_username | 1 | 1 | username
+index | workspace_user_permission | ix_workspace_user_permission_workspace_id | 1 | 1 | workspace_id
+index | workspace_user_permission | uq_workspace_user | 0 | 1 | workspace_id
+index | workspace_user_permission | uq_workspace_user | 0 | 2 | username
+index | workspaces | PRIMARY | 0 | 1 | id
+index | workspaces | ix_workspaces_organization_id | 1 | 1 | organization_id
+index | workspaces | ix_workspaces_project_id | 1 | 1 | project_id
+index | workspaces | uq_workspace_name_org | 0 | 1 | name
+index | workspaces | uq_workspace_name_org | 0 | 2 | organization_id
+index | workspaces | uq_workspace_name_org | 0 | 3 | active_unique_key
+table | alembic_version | InnoDB | utf8mb4_unicode_ci
+table | api_tokens | InnoDB | utf8mb4_unicode_ci
+table | approvals | InnoDB | utf8mb4_unicode_ci
+table | auth_settings | InnoDB | utf8mb4_unicode_ci
+table | auth_teams | InnoDB | utf8mb4_unicode_ci
+table | auth_users | InnoDB | utf8mb4_unicode_ci
+table | backend_configs | InnoDB | utf8mb4_unicode_ci
+table | global_backend_settings | InnoDB | utf8mb4_unicode_ci
+table | migration_jobs | InnoDB | utf8mb4_unicode_ci
+table | oidc_keys | InnoDB | utf8mb4_unicode_ci
+table | org_memberships | InnoDB | utf8mb4_unicode_ci
+table | organizations | InnoDB | utf8mb4_unicode_ci
+table | platform_settings | InnoDB | utf8mb4_unicode_ci
+table | policies | InnoDB | utf8mb4_unicode_ci
+table | project_access | InnoDB | utf8mb4_unicode_ci
+table | project_policy | InnoDB | utf8mb4_unicode_ci
+table | project_user_permission | InnoDB | utf8mb4_unicode_ci
+table | projects | InnoDB | utf8mb4_unicode_ci
+table | run_logs | InnoDB | utf8mb4_unicode_ci
+table | runs | InnoDB | utf8mb4_unicode_ci
+table | secret_metadata | InnoDB | utf8mb4_unicode_ci
+table | secret_values | InnoDB | utf8mb4_unicode_ci
+table | variable_set_assignments | InnoDB | utf8mb4_unicode_ci
+table | variable_sets | InnoDB | utf8mb4_unicode_ci
+table | variables | InnoDB | utf8mb4_unicode_ci
+table | vcs_providers | InnoDB | utf8mb4_unicode_ci
+table | webhook_events | InnoDB | utf8mb4_unicode_ci
+table | workspace_access | InnoDB | utf8mb4_unicode_ci
+table | workspace_user_permission | InnoDB | utf8mb4_unicode_ci
+table | workspaces | InnoDB | utf8mb4_unicode_ci

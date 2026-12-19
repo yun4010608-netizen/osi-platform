@@ -1,0 +1,328 @@
+[
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "status"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "status"
+      ],
+      "msg": "String should match pattern '^(queued|running|completed|failed|cancelled|needs_confirmation|applying)$'",
+      "type": "string_pattern_mismatch"
+     },
+     {
+      "loc": [
+       "body",
+       "resources_to_add"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer",
+      "type": "int_parsing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "r-<tag>",
+   "workspace_id": "W-<tag>",
+   "workspace_name": null,
+   "operation": "plan",
+   "status": "running",
+   "triggered_by": "api",
+   "started_at": "<time>",
+   "plan_finished_at": null,
+   "apply_started_at": null,
+   "completed_at": null,
+   "duration_seconds": null,
+   "plan_output": null,
+   "apply_output": null,
+   "error_message": null,
+   "plan_ai_summary": null,
+   "plan_ai_summary_status": "none",
+   "plan_ai_summary_model": null,
+   "plan_ai_summary_generated_at": null,
+   "policy_status": "none",
+   "policy_result": null,
+   "resources_to_add": 0,
+   "resources_to_change": 0,
+   "resources_to_destroy": 0,
+   "estimated_monthly_cost": null,
+   "cost_delta": null,
+   "approval_status": "pending",
+   "state_version_id": null,
+   "lock_id": null,
+   "vcs_metadata": null,
+   "created_by": "system",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "r-<tag>",
+   "workspace_id": "W-<tag>",
+   "workspace_name": null,
+   "operation": "plan",
+   "status": "needs_confirmation",
+   "triggered_by": "api",
+   "started_at": "<time>",
+   "plan_finished_at": "<time>",
+   "apply_started_at": null,
+   "completed_at": null,
+   "duration_seconds": null,
+   "plan_output": "tofu plan\n___PLAN_JSON_START___\n{\"format_version\":\"1.2\",\"resource_changes\":[{\"address\":\"aws_db.a\",\"change\":{\"actions\":[\"create\"],\"after\":{\"password\":\"(sensitive value)\",\"name\":\"db\"},\"after_sensitive\":{\"password\":true},\"before\":null}}],\"output_changes\":{\"pw\":{\"after\":\"(sensitive value)\",\"after_sensitive\":true,\"before\":null}}}\n___PLAN_JSON_END___\nPlan: 1 to add, 0 to change, 0 to destroy.",
+   "apply_output": null,
+   "error_message": null,
+   "plan_ai_summary": null,
+   "plan_ai_summary_status": "none",
+   "plan_ai_summary_model": null,
+   "plan_ai_summary_generated_at": null,
+   "policy_status": "none",
+   "policy_result": null,
+   "resources_to_add": 1,
+   "resources_to_change": 0,
+   "resources_to_destroy": 0,
+   "estimated_monthly_cost": null,
+   "cost_delta": null,
+   "approval_status": "pending",
+   "state_version_id": null,
+   "lock_id": null,
+   "vcs_metadata": null,
+   "created_by": "system",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "r-<tag>",
+   "workspace_id": "W-<tag>",
+   "workspace_name": null,
+   "operation": "plan",
+   "status": "applying",
+   "triggered_by": "api",
+   "started_at": "<time>",
+   "plan_finished_at": "<time>",
+   "apply_started_at": "<time>",
+   "completed_at": null,
+   "duration_seconds": null,
+   "plan_output": "tofu plan\n___PLAN_JSON_START___\n{\"format_version\":\"1.2\",\"resource_changes\":[{\"address\":\"aws_db.a\",\"change\":{\"actions\":[\"create\"],\"after\":{\"password\":\"(sensitive value)\",\"name\":\"db\"},\"after_sensitive\":{\"password\":true},\"before\":null}}],\"output_changes\":{\"pw\":{\"after\":\"(sensitive value)\",\"after_sensitive\":true,\"before\":null}}}\n___PLAN_JSON_END___\nPlan: 1 to add, 0 to change, 0 to destroy.",
+   "apply_output": null,
+   "error_message": null,
+   "plan_ai_summary": null,
+   "plan_ai_summary_status": "none",
+   "plan_ai_summary_model": null,
+   "plan_ai_summary_generated_at": null,
+   "policy_status": "none",
+   "policy_result": null,
+   "resources_to_add": 1,
+   "resources_to_change": 0,
+   "resources_to_destroy": 0,
+   "estimated_monthly_cost": null,
+   "cost_delta": null,
+   "approval_status": "pending",
+   "state_version_id": null,
+   "lock_id": null,
+   "vcs_metadata": null,
+   "created_by": "system",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "r-<tag>",
+   "workspace_id": "W-<tag>",
+   "workspace_name": null,
+   "operation": "plan",
+   "status": "completed",
+   "triggered_by": "api",
+   "started_at": "<time>",
+   "plan_finished_at": "<time>",
+   "apply_started_at": "<time>",
+   "completed_at": "<time>",
+   "duration_seconds": "<dur>",
+   "plan_output": "tofu plan\n___PLAN_JSON_START___\n{\"format_version\":\"1.2\",\"resource_changes\":[{\"address\":\"aws_db.a\",\"change\":{\"actions\":[\"create\"],\"after\":{\"password\":\"(sensitive value)\",\"name\":\"db\"},\"after_sensitive\":{\"password\":true},\"before\":null}}],\"output_changes\":{\"pw\":{\"after\":\"(sensitive value)\",\"after_sensitive\":true,\"before\":null}}}\n___PLAN_JSON_END___\nPlan: 1 to add, 0 to change, 0 to destroy.",
+   "apply_output": "Apply complete!",
+   "error_message": null,
+   "plan_ai_summary": null,
+   "plan_ai_summary_status": "none",
+   "plan_ai_summary_model": null,
+   "plan_ai_summary_generated_at": null,
+   "policy_status": "none",
+   "policy_result": null,
+   "resources_to_add": 1,
+   "resources_to_change": 2,
+   "resources_to_destroy": 3,
+   "estimated_monthly_cost": null,
+   "cost_delta": null,
+   "approval_status": "pending",
+   "state_version_id": null,
+   "lock_id": null,
+   "vcs_metadata": null,
+   "created_by": "system",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "r-<tag>",
+   "workspace_id": "W-<tag>",
+   "workspace_name": null,
+   "operation": "plan",
+   "status": "completed",
+   "triggered_by": "api",
+   "started_at": "<time>",
+   "plan_finished_at": "<time>",
+   "apply_started_at": "<time>",
+   "completed_at": "<time>",
+   "duration_seconds": "<dur>",
+   "plan_output": "tofu plan\n___PLAN_JSON_START___\n{\"format_version\":\"1.2\",\"resource_changes\":[{\"address\":\"aws_db.a\",\"change\":{\"actions\":[\"create\"],\"after\":{\"password\":\"(sensitive value)\",\"name\":\"db\"},\"after_sensitive\":{\"password\":true},\"before\":null}}],\"output_changes\":{\"pw\":{\"after\":\"(sensitive value)\",\"after_sensitive\":true,\"before\":null}}}\n___PLAN_JSON_END___\nPlan: 1 to add, 0 to change, 0 to destroy.",
+   "apply_output": "Apply complete!",
+   "error_message": "late note",
+   "plan_ai_summary": null,
+   "plan_ai_summary_status": "none",
+   "plan_ai_summary_model": null,
+   "plan_ai_summary_generated_at": null,
+   "policy_status": "none",
+   "policy_result": null,
+   "resources_to_add": 1,
+   "resources_to_change": 2,
+   "resources_to_destroy": 3,
+   "estimated_monthly_cost": null,
+   "cost_delta": null,
+   "approval_status": "pending",
+   "state_version_id": null,
+   "lock_id": null,
+   "vcs_metadata": null,
+   "created_by": "system",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "Cannot update status of a completed run",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "Cannot update status of a cancelled run",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "o-<tag>",
+   "workspace_id": "W-<tag>",
+   "workspace_name": null,
+   "operation": "plan",
+   "status": "cancelled",
+   "triggered_by": "api",
+   "started_at": null,
+   "plan_finished_at": null,
+   "apply_started_at": null,
+   "completed_at": "<time>",
+   "duration_seconds": null,
+   "plan_output": null,
+   "apply_output": null,
+   "error_message": "x",
+   "plan_ai_summary": null,
+   "plan_ai_summary_status": "none",
+   "plan_ai_summary_model": null,
+   "plan_ai_summary_generated_at": null,
+   "policy_status": "none",
+   "policy_result": null,
+   "resources_to_add": 0,
+   "resources_to_change": 0,
+   "resources_to_destroy": 0,
+   "estimated_monthly_cost": null,
+   "cost_delta": null,
+   "approval_status": "pending",
+   "state_version_id": null,
+   "lock_id": null,
+   "vcs_metadata": null,
+   "created_by": "system",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Run not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ]
+]

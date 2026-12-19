@@ -1,0 +1,366 @@
+[
+ [
+  [
+   500,
+   {
+    "detail": "내부 서버 오류가 발생했습니다."
+   },
+   {
+    "content-type": "application/json"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   500,
+   {
+    "detail": "내부 서버 오류가 발생했습니다."
+   },
+   {
+    "content-type": "application/json"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   500,
+   {
+    "detail": "내부 서버 오류가 발생했습니다."
+   },
+   {
+    "content-type": "application/json"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "state must be a base64-encoded tfstate"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "operator or administrator role required"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "token does not have access to workspace \"ws-1\""
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ]
+]

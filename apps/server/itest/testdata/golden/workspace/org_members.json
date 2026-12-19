@@ -1,0 +1,126 @@
+[
+ [
+  200,
+  {
+   "message": "멤버가 추가되었습니다."
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "이미 조직에 소속된 멤버입니다.",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "해당 이메일의 사용자를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "email"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "org_role"
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "message": "역할이 변경되었습니다."
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "멤버를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  [
+   {
+    "username": "parity-member",
+    "email": "member@example.com",
+    "name": "Parity Member",
+    "org_role": "admin",
+    "user_id": "parity-member"
+   }
+  ],
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "멤버를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ]
+]

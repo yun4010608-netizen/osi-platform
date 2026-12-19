@@ -1,0 +1,829 @@
+[
+ [
+  "GET",
+  "/health",
+  200,
+  {
+   "status": "ok",
+   "service": "state-manager",
+   "services": {}
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>",
+  404,
+  {
+   "detail": "State not found"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/resources",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "resources": [],
+   "total": 0,
+   "resource_count": 0
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/versions",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "versions": [],
+   "total": 0
+  },
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "id": "<v1>",
+   "workspace_id": "<ws>",
+   "run_id": "run-1",
+   "serial": 1,
+   "lineage": "parity-lineage",
+   "size_bytes": 1141,
+   "md5_hash": "81373ca4ad545d6b013998c5b9c7ccf8",
+   "created_at": "<time>",
+   "created_by": "u1",
+   "s3_bucket": "osi-platform-state",
+   "s3_key": "organizations/<org1>/workspaces/<ws>/state.tfstate",
+   "s3_version_id": "<v1>"
+  },
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "id": "<v2>",
+   "workspace_id": "<ws>",
+   "run_id": null,
+   "serial": 2,
+   "lineage": "parity-lineage",
+   "size_bytes": 872,
+   "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+   "created_at": "<time>",
+   "created_by": null,
+   "s3_bucket": "osi-platform-state",
+   "s3_key": "organizations/<org1>/workspaces/<ws>/state.tfstate",
+   "s3_version_id": "<v2>"
+  },
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "id": "<v3>",
+   "workspace_id": "<ws>",
+   "run_id": "",
+   "serial": 2,
+   "lineage": "parity-lineage",
+   "size_bytes": 872,
+   "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+   "created_at": "<time>",
+   "created_by": null,
+   "s3_bucket": "osi-platform-state",
+   "s3_key": "organizations/<org1>/workspaces/<ws>/state.tfstate",
+   "s3_version_id": "<v3>"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "data": "{\n  \"version\": 4,\n  \"terraform_version\": \"1.13.1\",\n  \"serial\": 2,\n  \"lineage\": \"parity-lineage\",\n  \"outputs\": {},\n  \"resources\": [\n    {\n      \"mode\": \"managed\",\n      \"type\": \"aws_s3_bucket\",\n      \"name\": \"a\",\n      \"provider\": \"provider[\\\"registry.opentofu.org/hashicorp/aws\\\"]\",\n      \"instances\": [\n        {\n          \"schema_version\": 0,\n          \"attributes\": {\n            \"bucket\": \"a\",\n            \"tags\": {\n              \"team\": \"y\"\n            },\n            \"count\": 1.0\n          }\n        }\n      ]\n    },\n    {\n      \"mode\": \"managed\",\n      \"type\": \"aws_s3_bucket\",\n      \"name\": \"c\",\n      \"provider\": \"provider[\\\"registry.opentofu.org/hashicorp/aws\\\"]\",\n      \"instances\": [\n        {\n          \"schema_version\": 0,\n          \"attributes\": {\n            \"bucket\": \"c\",\n            \"\\ud55c\\uae00\": \"\\uac12 <&>\"\n          }\n        }\n      ]\n    }\n  ]\n}",
+   "version_id": "<v3>",
+   "serial": 2,
+   "lineage": "parity-lineage",
+   "size_bytes": 872,
+   "created_at": "<time>"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/versions",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "versions": [
+    {
+     "id": "<v3>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 872,
+     "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org1>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v3>"
+    },
+    {
+     "id": "<v2>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 872,
+     "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org1>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v2>"
+    },
+    {
+     "id": "<v1>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 1141,
+     "md5_hash": "81373ca4ad545d6b013998c5b9c7ccf8",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org1>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v1>"
+    }
+   ],
+   "total": 3
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "data": "{\n  \"version\": 4,\n  \"terraform_version\": \"1.13.1\",\n  \"serial\": 1,\n  \"lineage\": \"parity-lineage\",\n  \"outputs\": {},\n  \"resources\": [\n    {\n      \"mode\": \"managed\",\n      \"type\": \"aws_s3_bucket\",\n      \"name\": \"a\",\n      \"provider\": \"provider[\\\"registry.opentofu.org/hashicorp/aws\\\"]\",\n      \"instances\": [\n        {\n          \"schema_version\": 0,\n          \"attributes\": {\n            \"bucket\": \"a\",\n            \"tags\": {\n              \"team\": \"x\"\n            },\n            \"count\": 1\n          }\n        }\n      ]\n    },\n    {\n      \"mode\": \"managed\",\n      \"type\": \"aws_s3_bucket\",\n      \"name\": \"b\",\n      \"provider\": \"provider[\\\"registry.opentofu.org/hashicorp/aws\\\"]\",\n      \"instances\": [\n        {\n          \"schema_version\": 0,\n          \"attributes\": {\n            \"bucket\": \"b\"\n          }\n        }\n      ]\n    },\n    {\n      \"mode\": \"data\",\n      \"type\": \"aws_caller_identity\",\n      \"name\": \"me\",\n      \"provider\": \"provider[\\\"registry.opentofu.org/hashicorp/aws\\\"]\",\n      \"instances\": [\n        {\n          \"schema_version\": 0,\n          \"attributes\": {\n            \"account_id\": \"123\"\n          }\n        }\n      ]\n    }\n  ]\n}",
+   "version_id": "<v1>",
+   "serial": 1,
+   "lineage": "parity-lineage",
+   "size_bytes": 1141,
+   "created_at": "<time>"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>",
+  404,
+  {
+   "detail": "State version not found"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/resources",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "resources": [
+    {
+     "address": "aws_s3_bucket.a",
+     "type": "aws_s3_bucket",
+     "name": "a",
+     "provider": "provider[\"registry.opentofu.org/hashicorp/aws\"]",
+     "attributes": {
+      "bucket": "a",
+      "tags": {
+       "team": "y"
+      },
+      "count": 1.0
+     }
+    },
+    {
+     "address": "aws_s3_bucket.c",
+     "type": "aws_s3_bucket",
+     "name": "c",
+     "provider": "provider[\"registry.opentofu.org/hashicorp/aws\"]",
+     "attributes": {
+      "bucket": "c",
+      "한글": "값 <&>"
+     }
+    }
+   ],
+   "total": 2,
+   "resource_count": 2
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/diff",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "version1_id": "<v1>",
+   "version2_id": "<v2>",
+   "added_resources": [
+    {
+     "resource_address": "aws_s3_bucket.c",
+     "old_value": null,
+     "new_value": {
+      "bucket": "c",
+      "한글": "값 <&>"
+     }
+    }
+   ],
+   "removed_resources": [
+    {
+     "resource_address": "aws_s3_bucket.b",
+     "old_value": {
+      "bucket": "b"
+     },
+     "new_value": null
+    }
+   ],
+   "changed_resources": [
+    {
+     "resource_address": "aws_s3_bucket.a",
+     "old_value": {
+      "bucket": "a",
+      "tags": {
+       "team": "x"
+      },
+      "count": 1
+     },
+     "new_value": {
+      "bucket": "a",
+      "tags": {
+       "team": "y"
+      },
+      "count": 1.0
+     }
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/diff",
+  404,
+  {
+   "detail": "State version not found"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/diff",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "query",
+      "version2"
+     ],
+     "msg": "Field required",
+     "input": null
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "id": "<v4>",
+   "workspace_id": "<ws>",
+   "run_id": null,
+   "serial": null,
+   "lineage": null,
+   "size_bytes": 8,
+   "md5_hash": "83e12cc6068a0f3c5555be0d55fb01bb",
+   "created_at": "<time>",
+   "created_by": null,
+   "s3_bucket": "osi-platform-state",
+   "s3_key": "organizations/<org1>/workspaces/<ws>/state.tfstate",
+   "s3_version_id": "<v4>"
+  },
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/state/<ws>",
+  500,
+  "Internal Server Error",
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "id": "<v5>",
+   "workspace_id": "<ws>",
+   "run_id": null,
+   "serial": 2,
+   "lineage": "parity-lineage",
+   "size_bytes": 872,
+   "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+   "created_at": "<time>",
+   "created_by": null,
+   "s3_bucket": "osi-platform-state",
+   "s3_key": "organizations/<org1>/workspaces/<ws>/state.tfstate",
+   "s3_version_id": "<v5>"
+  },
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/state/<ws>",
+  423,
+  {
+   "detail": "Workspace is locked"
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/state/rename",
+  200,
+  {
+   "detail": "State key renamed successfully"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>",
+  404,
+  {
+   "detail": "State not found"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "data": "{\n  \"version\": 4,\n  \"terraform_version\": \"1.13.1\",\n  \"serial\": 2,\n  \"lineage\": \"parity-lineage\",\n  \"outputs\": {},\n  \"resources\": [\n    {\n      \"mode\": \"managed\",\n      \"type\": \"aws_s3_bucket\",\n      \"name\": \"a\",\n      \"provider\": \"provider[\\\"registry.opentofu.org/hashicorp/aws\\\"]\",\n      \"instances\": [\n        {\n          \"schema_version\": 0,\n          \"attributes\": {\n            \"bucket\": \"a\",\n            \"tags\": {\n              \"team\": \"y\"\n            },\n            \"count\": 1.0\n          }\n        }\n      ]\n    },\n    {\n      \"mode\": \"managed\",\n      \"type\": \"aws_s3_bucket\",\n      \"name\": \"c\",\n      \"provider\": \"provider[\\\"registry.opentofu.org/hashicorp/aws\\\"]\",\n      \"instances\": [\n        {\n          \"schema_version\": 0,\n          \"attributes\": {\n            \"bucket\": \"c\",\n            \"\\ud55c\\uae00\": \"\\uac12 <&>\"\n          }\n        }\n      ]\n    }\n  ]\n}",
+   "version_id": "<v6>",
+   "serial": 2,
+   "lineage": "parity-lineage",
+   "size_bytes": 872,
+   "created_at": "<time>"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/versions",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "versions": [
+    {
+     "id": "<v6>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 872,
+     "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org2>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v6>"
+    },
+    {
+     "id": "<v7>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 8,
+     "md5_hash": "83e12cc6068a0f3c5555be0d55fb01bb",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org2>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v7>"
+    },
+    {
+     "id": "<v8>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 872,
+     "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org2>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v8>"
+    },
+    {
+     "id": "<v9>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 872,
+     "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org2>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v9>"
+    },
+    {
+     "id": "<v10>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 1141,
+     "md5_hash": "81373ca4ad545d6b013998c5b9c7ccf8",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org2>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v10>"
+    }
+   ],
+   "total": 5
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/state/rename-organization",
+  200,
+  {
+   "detail": "Organization state keys renamed successfully"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/versions",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "versions": [
+    {
+     "id": "<v11>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 872,
+     "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org3>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v11>"
+    },
+    {
+     "id": "<v12>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 8,
+     "md5_hash": "83e12cc6068a0f3c5555be0d55fb01bb",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org3>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v12>"
+    },
+    {
+     "id": "<v13>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 872,
+     "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org3>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v13>"
+    },
+    {
+     "id": "<v14>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 872,
+     "md5_hash": "ac6ad9c6189a2aaca9daa84292764812",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org3>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v14>"
+    },
+    {
+     "id": "<v15>",
+     "workspace_id": "<ws>",
+     "run_id": null,
+     "serial": null,
+     "lineage": null,
+     "size_bytes": 1141,
+     "md5_hash": "81373ca4ad545d6b013998c5b9c7ccf8",
+     "created_at": "<time>",
+     "created_by": null,
+     "s3_bucket": "osi-platform-state",
+     "s3_key": "organizations/<org3>/workspaces/<ws>/state.tfstate",
+     "s3_version_id": "<v15>"
+    }
+   ],
+   "total": 5
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/state/rename-organization",
+  502,
+  {
+   "detail": "Workspace Service 비정상 응답: 307"
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/state/<ws>/invalidate",
+  200,
+  {
+   "detail": "Cache invalidated"
+  },
+  null
+ ],
+ [
+  "DELETE",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "detail": "State deleted successfully"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>",
+  404,
+  {
+   "detail": "State not found"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/versions",
+  200,
+  {
+   "workspace_id": "<ws>",
+   "versions": [],
+   "total": 0
+  },
+  null
+ ],
+ [
+  "DELETE",
+  "/api/v1/state/<ws>",
+  200,
+  {
+   "detail": "State deleted successfully"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/missing-<tag>",
+  404,
+  {
+   "detail": "Workspace not found"
+  },
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/state/missing-<tag>",
+  404,
+  {
+   "detail": "Workspace not found"
+  },
+  null
+ ],
+ [
+  "DELETE",
+  "/api/v1/state/missing-<tag>",
+  404,
+  {
+   "detail": "Workspace not found"
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/state/rename",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "old_org_name"
+     ],
+     "msg": "Field required",
+     "input": {
+      "workspace_id": "w"
+     }
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "old_workspace_name"
+     ],
+     "msg": "Field required",
+     "input": {
+      "workspace_id": "w"
+     }
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "new_org_name"
+     ],
+     "msg": "Field required",
+     "input": {
+      "workspace_id": "w"
+     }
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "new_workspace_name"
+     ],
+     "msg": "Field required",
+     "input": {
+      "workspace_id": "w"
+     }
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/state/rename-organization",
+  422,
+  {
+   "detail": [
+    {
+     "type": "list_type",
+     "loc": [
+      "body",
+      "workspaces"
+     ],
+     "msg": "Input should be a valid list",
+     "input": "x"
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/state/rename-organization",
+  422,
+  {
+   "detail": [
+    {
+     "type": "model_attributes_type",
+     "loc": [
+      "body",
+      "workspaces",
+      0
+     ],
+     "msg": "Input should be a valid dictionary or object to extract fields from",
+     "input": 1
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/state/rename-organization",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "new_org_name"
+     ],
+     "msg": "Field required",
+     "input": {
+      "organization_id": "o",
+      "old_org_name": "a",
+      "workspaces": [
+       {
+        "id": "<v16>"
+       },
+       {
+        "name": 3,
+        "id": "<v17>"
+       }
+      ]
+     }
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "workspaces",
+      0,
+      "name"
+     ],
+     "msg": "Field required",
+     "input": {
+      "id": "<v16>"
+     }
+    },
+    {
+     "type": "string_type",
+     "loc": [
+      "body",
+      "workspaces",
+      1,
+      "name"
+     ],
+     "msg": "Input should be a valid string",
+     "input": 3
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/versions/abc",
+  404,
+  {
+   "detail": "Not Found"
+  },
+  null
+ ],
+ [
+  "PATCH",
+  "/api/v1/state/<ws>",
+  405,
+  {
+   "detail": "Method Not Allowed"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/state/<ws>/",
+  307,
+  "",
+  "/api/v1/state/<ws>"
+ ]
+]

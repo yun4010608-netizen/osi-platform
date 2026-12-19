@@ -1,0 +1,1173 @@
+[
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": "c"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   502,
+   {
+    "errors": [
+     {
+      "status": "502",
+      "title": "upstream service unavailable"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   500,
+   {
+    "detail": "내부 서버 오류가 발생했습니다."
+   },
+   {
+    "content-type": "application/json"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   502,
+   {
+    "errors": [
+     {
+      "status": "502",
+      "title": "upstream service error"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   400,
+   {
+    "errors": [
+     {
+      "status": "400",
+      "title": "OIDC 역할 ARN 이 없습니다"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   400,
+   {
+    "errors": [
+     {
+      "status": "400",
+      "title": "d"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   400,
+   {
+    "errors": [
+     {
+      "status": "400",
+      "title": null
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   400,
+   {
+    "errors": [
+     {
+      "status": "400",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   400,
+   {
+    "errors": [
+     {
+      "status": "400",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   400,
+   {
+    "errors": [
+     {
+      "status": "400",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   400,
+   {
+    "errors": [
+     {
+      "status": "400",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   400,
+   {
+    "errors": [
+     {
+      "status": "400",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": "OIDC 역할 ARN 이 없습니다"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": "d"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": null
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": "conflict"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": "conflict"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": "conflict"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": "conflict"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   409,
+   {
+    "errors": [
+     {
+      "status": "409",
+      "title": "conflict"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "OIDC 역할 ARN 이 없습니다"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "d"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": null
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   422,
+   {
+    "errors": [
+     {
+      "status": "422",
+      "title": "bad request"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  [
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "",
+    "body": "{\"workspace_id\": \"ws-1\", \"operation\": \"plan\", \"auto_apply\": false, \"triggered_by\": \"api\", \"user_id\": \"\", \"organization_id\": \"\", \"project_id\": \"\"}",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-subject-user": "u-<tag>",
+     "x-subject-roles": "operator",
+     "x-subject-teams": "",
+     "x-subject-admin-teams": ""
+    }
+   }
+  ]
+ ],
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "operator or administrator role required"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   403,
+   {
+    "errors": [
+     {
+      "status": "403",
+      "title": "token does not have access to workspace \"ws-1\""
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   500,
+   {
+    "detail": "내부 서버 오류가 발생했습니다."
+   },
+   {
+    "content-type": "application/json"
+   },
+   0
+  ],
+  []
+ ]
+]

@@ -1,0 +1,436 @@
+[
+ [
+  "GET",
+  "/health",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"status\":\"ok\",\"service\":\"execution-engine\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_plan_<tag>/logs",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"run_id\":\"run_plan_<tag>\",\"logs\":\"Initializing...\\nPlan: 1 to add, 0 to change, 0 to destroy.\",\"stdout\":\"Initializing...\\nPlan: 1 to add, 0 to change, 0 to destroy.\",\"stderr\":\"\",\"status\":\"completed\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_plan_<tag>/logs/stream",
+  [
+   200,
+   {
+    "content-type": "text/event-stream; charset=utf-8",
+    "cache-control": "no-cache",
+    "x-accel-buffering": "no",
+    "allow": null
+   },
+   "data: Initializing...\n\ndata: Plan: 1 to add, 0 to change, 0 to destroy.\n\nevent: done\ndata: stream_end\n\n"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_failed_<tag>/logs",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"run_id\":\"run_failed_<tag>\",\"logs\":\"out line\\r\\nnext\\n\\n--- 에러 ---\\nboom\\n두 번째\",\"stdout\":\"out line\\r\\nnext\",\"stderr\":\"boom\\n두 번째\",\"status\":\"failed\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_failed_<tag>/logs/stream",
+  [
+   200,
+   {
+    "content-type": "text/event-stream; charset=utf-8",
+    "cache-control": "no-cache",
+    "x-accel-buffering": "no",
+    "allow": null
+   },
+   "data: out\n\ndata: line\n\ndata: next\n\ndata: --- 에러 ---\n\ndata: boom\n\ndata: 두 번째\n\nevent: done\ndata: stream_end\n\n"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_marker_<tag>/logs",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"run_id\":\"run_marker_<tag>\",\"logs\":\"___PLAN_JSON_START___{\\\"a\\\": 1}___PLAN_JSON_END___\",\"stdout\":\"___PLAN_JSON_START___{\\\"a\\\": 1}___PLAN_JSON_END___\",\"stderr\":\"\",\"status\":\"completed\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_marker_<tag>/logs/stream",
+  [
+   200,
+   {
+    "content-type": "text/event-stream; charset=utf-8",
+    "cache-control": "no-cache",
+    "x-accel-buffering": "no",
+    "allow": null
+   },
+   "data: ___PLAN_JSON_START___{\"a\": 1}___PLAN_JSON_END___\n\nevent: done\ndata: stream_end\n\n"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_nulls_<tag>/logs",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"run_id\":\"run_nulls_<tag>\",\"logs\":\"\",\"stdout\":\"\",\"stderr\":\"\",\"status\":\"cancelled\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_nulls_<tag>/logs/stream",
+  [
+   200,
+   {
+    "content-type": "text/event-stream; charset=utf-8",
+    "cache-control": "no-cache",
+    "x-accel-buffering": "no",
+    "allow": null
+   },
+   "event: done\ndata: stream_end\n\n"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_running_<tag>/logs",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"run_id\":\"run_running_<tag>\",\"logs\":\"\\n--- 에러 ---\\nsaved error\",\"stdout\":\"\",\"stderr\":\"saved error\",\"status\":\"running\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_running_<tag>/logs/stream",
+  [
+   200,
+   {
+    "content-type": "text/event-stream; charset=utf-8",
+    "cache-control": "no-cache",
+    "x-accel-buffering": "no",
+    "allow": null
+   },
+   "data: \n\ndata: --- 에러 ---\n\ndata: saved error\n\nevent: done\ndata: stream_end\n\n"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_nope/logs",
+  [
+   404,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"detail\":\"Run을 찾을 수 없습니다: run_nope\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_nope/logs/stream",
+  [
+   404,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"detail\":\"Run을 찾을 수 없습니다: run_nope\"}"
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/runs/run_nope/cleanup",
+  [
+   404,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"detail\":\"Run not found: run_nope\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/x/nope",
+  [
+   404,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"detail\":\"Not Found\"}"
+  ]
+ ],
+ [
+  "DELETE",
+  "/api/v1/runs/run_plan_<tag>/logs",
+  [
+   405,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": "GET"
+   },
+   "{\"detail\":\"Method Not Allowed\"}"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_apply_<tag>/logs/stream",
+  [
+   200,
+   {
+    "content-type": "text/event-stream; charset=utf-8",
+    "cache-control": "no-cache",
+    "x-accel-buffering": "no",
+    "allow": null
+   },
+   "data: apply 1\n\ndata: 한글 2\n\ndata: Apply complete!\n\nevent: done\ndata: stream_end\n\n"
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/runs/run_queued_<tag>/logs/stream",
+  [
+   200,
+   {
+    "content-type": "text/event-stream; charset=utf-8",
+    "cache-control": "no-cache",
+    "x-accel-buffering": "no",
+    "allow": null
+   },
+   "data: \n\ndata: --- 에러 ---\n\ndata: never started\n\nevent: done\ndata: stream_end\n\n"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"valid\":true,\"error\":null}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"valid\":true,\"error\":null}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"valid\":false,\"error\":\"정책 패키지는 반드시 `package osi.policy` 여야 합니다 (위반 규칙 deny 는 data.osi.policy.deny 로 평가됩니다).\"}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"valid\":false,\"error\":\"정책 패키지는 반드시 `package osi.policy` 여야 합니다 (위반 규칙 deny 는 data.osi.policy.deny 로 평가됩니다).\"}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"valid\":false,\"error\":\"Rego 정책이 비어 있습니다.\"}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"valid\":false,\"error\":\"1 error occurred during loading: <policy.rego>:4: rego_parse_error: unexpected eof token\\n\\tdeny contains x if {\\n\\t                   ^\"}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"valid\":false,\"error\":\"1 error occurred: <policy.rego>:3: rego_type_error: undefined function http.send\"}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   200,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"valid\":false,\"error\":\"1 error occurred: <policy.rego>:3: rego_type_error: undefined function opa.runtime\"}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   422,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"detail\":[{\"type\":\"string_type\",\"loc\":[\"body\",\"rego\"],\"msg\":\"Input should be a valid string\",\"input\":5}]}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   422,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"rego\"],\"msg\":\"Field required\",\"input\":{}}]}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   422,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"detail\":[{\"type\":\"json_invalid\",\"loc\":[\"body\",<pos>],\"msg\":\"JSON decode error\",\"input\":{},\"ctx\":{\"error\":\"<error>\"}}]}"
+  ]
+ ],
+ [
+  "POST",
+  "/internal/policy/validate",
+  [
+   422,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": null
+   },
+   "{\"detail\":[{\"type\":\"model_attributes_type\",\"loc\":[\"body\"],\"msg\":\"Input should be a valid dictionary or object to extract fields from\",\"input\":\"{\\\"rego\\\": \\\"package osi.policy\\\"}\"}]}"
+  ]
+ ],
+ [
+  "GET",
+  "/internal/policy/validate",
+  [
+   405,
+   {
+    "content-type": "application/json",
+    "cache-control": null,
+    "x-accel-buffering": null,
+    "allow": "POST"
+   },
+   "{\"detail\":\"Method Not Allowed\"}"
+  ]
+ ]
+]

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Go (CI 가 빌드한 바이너리)
+apps/server/.ci-bin/
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# 환경 / 비밀
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 에디터 / OS
+.DS_Store
+.idea/
+.vscode/
+
+# 로컬 개발 산출물
+deploy/compose/osi.env
+deploy/compose/osi.aws.env
+
+# archify 로 그린 구조도 HTML·검사 기록 (원본 JSON 은 docs/diagrams)
+.archify/
+
+# Claude Code 작업 디렉터리 (병렬 작업용 worktree 등)
+.claude/worktrees/
+
+# impeccable: 결정 기록(surfaces, design.json, critique)만 남기고 캡처·시안·질문 페이지는 남기지 않는다
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/live/
+apps/server/osi

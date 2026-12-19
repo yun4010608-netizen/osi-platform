@@ -1,0 +1,43 @@
+# Run Pod 는 사설 대역에 못 나간다 (base). VPC 인터페이스 엔드포인트(STS 등)를 쓰면 그 주소가 사설 대역이라
+# 엔드포인트 서브넷만 443 으로 연다. S3·DynamoDB 게이트웨이 엔드포인트는 공인 주소 범위라 base 정책으로 된다.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: run-pods
+  namespace: osi-runs
+spec:
+  podSelector: {}
+  policyTypes: ["Ingress", "Egress"]
+  ingress: []
+  egress:
+    - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: kube-system
+          podSelector:
+            matchLabels:
+              k8s-app: kube-dns
+      ports:
+        - protocol: UDP
+          port: 53
+        - protocol: TCP
+          port: 53
+    - to:
+        - ipBlock:
+            cidr: 0.0.0.0/0
+            except:
+              - 10.0.0.0/8
+              - 172.16.0.0/12
+              - 192.168.0.0/16
+              - 100.64.0.0/10
+              - 169.254.0.0/16
+      ports:
+        - protocol: TCP
+          port: 443
+    # VPC 엔드포인트 서브넷 (자리표시)
+    - to:
+        - ipBlock:
+            cidr: 10.0.240.0/24
+      ports:
+        - protocol: TCP
+          port: 443

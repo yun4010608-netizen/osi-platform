@@ -1,0 +1,44 @@
+[
+ {
+  "subject": {
+   "identity": "o",
+   "roles": [
+    "operator"
+   ],
+   "teams": [
+    "t-2",
+    "t-1"
+   ],
+   "admin_teams": [
+    "t-3"
+   ],
+   "auth_type": "jwt"
+  },
+  "resource": {
+   "kind": "workspace",
+   "id": "w"
+  },
+  "action": "plan"
+ },
+ {
+  "subject": {
+   "identity": "o",
+   "roles": [
+    "operator"
+   ],
+   "teams": [
+    "t-2",
+    "t-1"
+   ],
+   "admin_teams": [
+    "t-3"
+   ],
+   "auth_type": "jwt"
+  },
+  "resource": {
+   "kind": "workspace",
+   "id": "w"
+  },
+  "action": "apply"
+ }
+]

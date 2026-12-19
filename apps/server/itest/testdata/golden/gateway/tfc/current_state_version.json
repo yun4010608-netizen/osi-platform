@@ -1,0 +1,467 @@
+{
+ "0": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "sv-ws-1",
+      "type": "state-versions",
+      "attributes": {
+       "serial": 3,
+       "created-at": "2026-01-01T00:00:00",
+       "hosted-state-download-url": "https://gateway.example/api/v2/state-versions/sv-ws-1/download?ts=<ts>&sig=<sig>",
+       "download-url": "https://gateway.example/api/v2/state-versions/sv-ws-1/download?ts=<ts>&sig=<sig>",
+       "status": "finalized",
+       "size": 10
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "1": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "sv-ws-1",
+      "type": "state-versions",
+      "attributes": {
+       "serial": 3,
+       "created-at": "<now>",
+       "hosted-state-download-url": "https://gateway.example/api/v2/state-versions/sv-ws-1/download?ts=<ts>&sig=<sig>",
+       "download-url": "https://gateway.example/api/v2/state-versions/sv-ws-1/download?ts=<ts>&sig=<sig>",
+       "status": "finalized",
+       "size": 0
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "2": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "sv-ws-1",
+      "type": "state-versions",
+      "attributes": {
+       "serial": 0,
+       "created-at": "<now>",
+       "hosted-state-download-url": "https://gateway.example/api/v2/state-versions/sv-ws-1/download?ts=<ts>&sig=<sig>",
+       "download-url": "https://gateway.example/api/v2/state-versions/sv-ws-1/download?ts=<ts>&sig=<sig>",
+       "status": "finalized",
+       "size": 7
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "3": [
+  [
+   [
+    404,
+    {
+     "errors": [
+      {
+       "status": "404",
+       "title": "state version not found"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "4": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": {
+        "message": "x"
+       }
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "5": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "conflict"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "6": [
+  [
+   [
+    400,
+    {
+     "errors": [
+      {
+       "status": "400",
+       "title": "bad"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "7": [
+  [
+   [
+    422,
+    {
+     "errors": [
+      {
+       "status": "422",
+       "title": "bad request"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "8": [
+  [
+   [
+    502,
+    {
+     "errors": [
+      {
+       "status": "502",
+       "title": "upstream service unavailable"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "9": [
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "10": [
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "11": [
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "12": [
+  [
+   [
+    502,
+    {
+     "errors": [
+      {
+       "status": "502",
+       "title": "upstream service error"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ]
+}

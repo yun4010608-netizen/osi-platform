@@ -1,0 +1,37 @@
+# 운영 설정 (비밀이 아닌 것). 점검(osi/security_check.py)이 production 에서 시작을 막는 조건은 docs/environments.md.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: osi-server-config
+  namespace: osi-platform
+data:
+  # RDS (TLS 인증서·호스트 이름 확인)
+  AUTH_MYSQL_HOST: osi-platform.cluster-REPLACE.ap-northeast-2.rds.amazonaws.com
+  WS_MYSQL_HOST: osi-platform.cluster-REPLACE.ap-northeast-2.rds.amazonaws.com
+  EXEC_MYSQL_HOST: osi-platform.cluster-REPLACE.ap-northeast-2.rds.amazonaws.com
+  SECRET_MYSQL_HOST: osi-platform.cluster-REPLACE.ap-northeast-2.rds.amazonaws.com
+  OSI_MYSQL_SSL_MODE: verify_identity
+  OSI_MYSQL_SSL_CA: /etc/osi/rds/global-bundle.pem
+  # Amazon MQ (RabbitMQ, TLS 5671)
+  WS_RABBITMQ_HOST: b-REPLACE.mq.ap-northeast-2.amazonaws.com
+  EXEC_RABBITMQ_HOST: b-REPLACE.mq.ap-northeast-2.amazonaws.com
+  RABBITMQ_HOST: b-REPLACE.mq.ap-northeast-2.amazonaws.com
+  WS_RABBITMQ_PORT: "5671"
+  EXEC_RABBITMQ_PORT: "5671"
+  RABBITMQ_PORT: "5671"
+  WS_RABBITMQ_USE_SSL: "true"
+  EXEC_RABBITMQ_USE_SSL: "true"
+  RABBITMQ_USE_SSL: "true"
+  # 상태·잠금
+  STATE_S3_BUCKET: osi-platform-state-111122223333
+  STATE_S3_REGION: ap-northeast-2
+  LOCK_DYNAMODB_TABLE: osi-platform-locks
+  AWS_DEFAULT_REGION: ap-northeast-2
+  # 공개 주소: OIDC issuer(JWKS 를 공개)·CORS·TFC 로그인 리다이렉트가 쓴다
+  AUTH_OIDC_ISSUER_URL: https://osi.example.com
+  GATEWAY_CORS_ORIGINS: https://osi.example.com
+  # ALB(target-type ip)의 주소는 바뀐다. 지금 uvicorn(0.27)은 CIDR 을 받지 않아 "*" 로 두고,
+  # 서버 Pod 로 들어오는 것을 ALB 서브넷으로만 좁혀(platform-ingress-alb.yaml) X-Forwarded-* 를 넣을 수 있는 곳을 ALB 하나로 한다.
+  OSI_FORWARDED_ALLOW_IPS: "*"
+  # Run 이미지는 ECR 풀스루 캐시로 받는다 (노드가 인터넷 레지스트리에 직접 가지 않게)
+  EXEC_OPENTOFU_IMAGE: 111122223333.dkr.ecr.ap-northeast-2.amazonaws.com/ghcr/opentofu/opentofu

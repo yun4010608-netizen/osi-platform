@@ -1,0 +1,1478 @@
+[
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "team_id"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "access_level"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "team_id"
+      ],
+      "msg": "String should have at most 36 characters",
+      "type": "string_too_long"
+     },
+     {
+      "loc": [
+       "body",
+       "access_level"
+      ],
+      "msg": "String should match pattern '^(admin|write|plan|read)$'",
+      "type": "string_pattern_mismatch"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "<pos>"
+      ],
+      "msg": "JSON decode error",
+      "type": "json_invalid"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "team_id": "team-a",
+   "team_name": null,
+   "access_level": "read",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "Team 'team-a' already has access to this project",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Team 'team-zzz' not found in auth service",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  502,
+  {
+   "error": {
+    "code": "BAD_GATEWAY",
+    "message": "Auth service communication error",
+    "status": 502,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Team admin may only grant access for their own team; cross-team grants are org-admin-only",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Team admin cannot add a team gate to a project their team did not create; this is org-admin-only",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Team admin may only grant access for their own team; cross-team grants are org-admin-only",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "team_id": "team-b",
+   "team_name": null,
+   "access_level": "write",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "team_id": "team-c",
+   "team_name": null,
+   "access_level": "plan",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<id>",
+     "project_id": "P-<tag>",
+     "team_id": "team-a",
+     "team_name": "Alpha",
+     "access_level": "read",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "project_id": "P-<tag>",
+     "team_id": "team-b",
+     "team_name": null,
+     "access_level": "write",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "project_id": "P-<tag>",
+     "team_id": "team-c",
+     "team_name": null,
+     "access_level": "plan",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 3
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "team_id": "team-a",
+   "team_name": "Alpha",
+   "access_level": "read",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Team access assignment not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Team admin may only change access for their own team; cross-team changes are org-admin-only",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "team_id": "team-a",
+   "team_name": null,
+   "access_level": "admin",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "team_id": "team-a",
+   "team_name": null,
+   "access_level": "admin",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Team access assignment not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "access_level"
+      ],
+      "msg": "String should match pattern '^(admin|write|plan|read)$'",
+      "type": "string_pattern_mismatch"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Team admin cannot change a team gate on a project their team did not create; this is org-admin-only",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "team_id": "team-a",
+     "workspace_id": "W1-<tag>",
+     "permissions": [
+      "read",
+      "plan"
+     ],
+     "source": "direct"
+    },
+    {
+     "team_id": "team-a",
+     "workspace_id": "W2-<tag>",
+     "permissions": [
+      "read",
+      "plan",
+      "apply",
+      "admin"
+     ],
+     "source": "inherited"
+    },
+    {
+     "team_id": "team-b",
+     "workspace_id": "W1-<tag>",
+     "permissions": [
+      "read",
+      "plan",
+      "apply"
+     ],
+     "source": "inherited"
+    },
+    {
+     "team_id": "team-b",
+     "workspace_id": "W2-<tag>",
+     "permissions": [
+      "admin",
+      "read"
+     ],
+     "source": "direct"
+    },
+    {
+     "team_id": "team-c",
+     "workspace_id": "W1-<tag>",
+     "permissions": [
+      "read",
+      "plan"
+     ],
+     "source": "inherited"
+    },
+    {
+     "team_id": "team-c",
+     "workspace_id": "W2-<tag>",
+     "permissions": [
+      "read",
+      "plan"
+     ],
+     "source": "inherited"
+    }
+   ],
+   "total": 6
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "team_id": "team-a",
+     "workspace_id": "W1-<tag>",
+     "permissions": [
+      "read",
+      "plan"
+     ],
+     "source": "direct"
+    },
+    {
+     "team_id": "team-a",
+     "workspace_id": "W2-<tag>",
+     "permissions": [
+      "read",
+      "plan",
+      "apply",
+      "admin"
+     ],
+     "source": "inherited"
+    }
+   ],
+   "total": 2
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "team_id": "team-a",
+   "workspace_id": "W1-<tag>",
+   "permissions": [
+    "read",
+    "plan"
+   ],
+   "source": "direct"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "team_id": "team-a",
+   "workspace_id": "W2-<tag>",
+   "permissions": [
+    "read",
+    "plan",
+    "apply",
+    "admin"
+   ],
+   "source": "inherited"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "team_id": "team-zzz",
+   "workspace_id": "W1-<tag>",
+   "permissions": [],
+   "source": "none"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "team_id": "team-b",
+   "workspace_id": "WD-<tag>",
+   "permissions": [
+    "read",
+    "plan",
+    "apply"
+   ],
+   "source": "inherited"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "team_id": "team-a",
+   "workspace_id": "nope-<tag>",
+   "permissions": [],
+   "source": "none"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "wa-W1-<tag>-team-a",
+     "workspace_id": "W1-<tag>",
+     "team_id": "team-a",
+     "permissions": [
+      "read",
+      "plan"
+     ],
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "wa-W1-<tag>-team-a",
+   "workspace_id": "W1-<tag>",
+   "team_id": "team-a",
+   "permissions": [
+    "read",
+    "plan"
+   ],
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace access assignment not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace access assignment not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "permissions"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "team_id"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "permissions",
+       2
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "permissions"
+      ],
+      "msg": "Value error, Invalid permissions: ['owner', \"x'y\", 'a\\\\b']. Allowed values: read, plan, apply, admin",
+      "type": "value_error"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Team does not have project-level access. Project access is required before setting workspace access.",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "workspace_id": "W1-<tag>",
+   "team_id": "team-c",
+   "permissions": [
+    "read",
+    "plan"
+   ],
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "Team 'team-c' already has access to this workspace",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "workspace_id": "W1-<tag>",
+   "team_id": "team-c",
+   "permissions": [
+    "admin"
+   ],
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "workspace_id": "W1-<tag>",
+   "team_id": "team-c",
+   "permissions": [
+    "admin"
+   ],
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace access assignment not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "permissions"
+      ],
+      "msg": "Input should be a valid list",
+      "type": "list_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "username"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "permission_level"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "username"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "permission_level"
+      ],
+      "msg": "String should match pattern '^(read|plan|write|admin)$'",
+      "type": "string_pattern_mismatch"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Only the project owner, a team admin of a team with access to this project, or an org admin may manage per-user permissions",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "username": "u1",
+   "permission_level": "read",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "User 'u1' already has a permission on this project",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "username": "u2",
+   "permission_level": "plan",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Only the project owner, a team admin of a team with access to this project, or an org admin may manage per-user permissions",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<id>",
+     "project_id": "P-<tag>",
+     "username": "u1",
+     "permission_level": "read",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "project_id": "P-<tag>",
+     "username": "u2",
+     "permission_level": "plan",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 2
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "username": "u1",
+   "permission_level": "read",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "User permission not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Only the project owner, a team admin of a team with access to this project, or an org admin may manage per-user permissions",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "username": "u1",
+   "permission_level": "admin",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "username": "u1",
+   "permission_level": "admin",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "User permission not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "permission_level"
+      ],
+      "msg": "String should match pattern '^(read|plan|write|admin)$'",
+      "type": "string_pattern_mismatch"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Only the project owner, a team admin of a team with access to this project, or an org admin may manage per-user permissions",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "User permission not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Only the project owner, a team admin of a team with access to this project, or an org admin may manage per-user permissions",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "workspace_id": "W1-<tag>",
+   "username": "u1",
+   "permission_level": "read",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "User 'u1' already has a permission on this workspace",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Only the project owner, a team admin of a team with access to this project, or an org admin may manage per-user permissions",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<id>",
+     "workspace_id": "W1-<tag>",
+     "username": "u1",
+     "permission_level": "read",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "workspace_id": "W1-<tag>",
+   "username": "u1",
+   "permission_level": "write",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "workspace_id": "W1-<tag>",
+   "username": "u1",
+   "permission_level": "write",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "User permission not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Team admin may only change access for their own team; cross-team changes are org-admin-only",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Team access assignment not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<id>",
+     "workspace_id": "W1-<tag>",
+     "team_id": "team-c",
+     "permissions": [
+      "admin"
+     ],
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "team_id": "team-a",
+   "workspace_id": "WD-<tag>",
+   "permissions": [],
+   "source": "none"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<id>",
+     "project_id": "P-<tag>",
+     "team_id": "team-b",
+     "team_name": null,
+     "access_level": "write",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "project_id": "P-<tag>",
+     "team_id": "team-c",
+     "team_name": null,
+     "access_level": "plan",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 2
+  },
+  "",
+  false
+ ]
+]

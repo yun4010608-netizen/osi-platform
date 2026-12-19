@@ -1,0 +1,44 @@
+# 서버가 Run 을 돌리는 데 필요한 권한만, osi-runs 네임스페이스 안에서만 준다.
+# (클러스터 전체 권한·다른 네임스페이스·노드 접근은 없다)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: osi-run-launcher
+  namespace: osi-runs
+rules:
+  # Run Job 만들기·상태 보기·지우기 (sweeper 는 run-id 라벨로 목록을 본다)
+  - apiGroups: ["batch"]
+    resources: ["jobs"]
+    verbs: ["create", "get", "list", "watch", "delete"]
+  - apiGroups: ["batch"]
+    resources: ["jobs/status"]
+    verbs: ["get"]
+  # Pod 찾기·로그·apply 때 exec (exec 는 웹소켓이라 get, 1.30+ 는 create 도 본다)
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["get", "list", "watch"]
+  - apiGroups: [""]
+    resources: ["pods/log"]
+    verbs: ["get"]
+  - apiGroups: [""]
+    resources: ["pods/exec"]
+    verbs: ["create", "get"]
+  # Run 마다 만드는 환경 Secret (자격 증명·시크릿·변수). owner 를 Job 으로 거는 patch, 남은 것을 찾는 list.
+  # 이 네임스페이스의 Secret 은 서버가 만든 것뿐이다.
+  - apiGroups: [""]
+    resources: ["secrets"]
+    verbs: ["create", "list", "patch", "delete"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: osi-run-launcher
+  namespace: osi-runs
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: osi-run-launcher
+subjects:
+  - kind: ServiceAccount
+    name: osi-server
+    namespace: osi-platform

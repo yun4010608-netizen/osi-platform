@@ -1,0 +1,18 @@
+# OSI Platform k8s 기본 매니페스트 (docs/deployment-k8s.md).
+#   osi-platform: 서버(osi serve, 2대 이상)·웹
+#   osi-runs:     Run Job (사용자 코드를 돌린다. 서버만 만들고 지운다)
+# 환경별 값(이미지·주소·IRSA·Ingress·비밀값)은 overlays/ 에서 정한다. 비밀값은 git 에 두지 않는다.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - namespaces.yaml
+  - server.yaml
+  - db-upgrade-job.yaml
+  - web.yaml
+  - runs-rbac.yaml
+  - network-policies.yaml
+
+labels:
+  - pairs:
+      app.kubernetes.io/part-of: osi-platform

@@ -1,0 +1,158 @@
+# 서버: osi serve 하나가 gateway(8000)와 내부 서비스를 모두 띄운다. 여러 대가 같은 MySQL·Redis·RabbitMQ 를 쓴다.
+# 상태는 모두 바깥(MySQL·Redis·S3·DynamoDB)에 있어 어느 Pod 가 죽어도 다른 Pod 가 이어 받는다.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: osi-server
+  namespace: osi-platform
+  labels:
+    # 마이그레이션 Job 이 쓰는 것: Job 보다 먼저 적용한다 (overlays/kind/deploy.sh)
+    app.kubernetes.io/component: server-config
+  # EKS 는 overlay 에서 IRSA 역할을 붙인다 (eks.amazonaws.com/role-arn)
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: osi-server-config
+  namespace: osi-platform
+  labels:
+    app.kubernetes.io/component: server-config
+data:
+  # 비밀이 아닌 설정만. 비밀값(JWT·암호화 키, DB·MQ 비밀번호, Redis 토큰이 든 URL)은 Secret osi-server-secrets.
+  OSI_ENV: production
+  OSI_HOST: 0.0.0.0
+  # 종료 신호를 받으면 새 Run 을 받지 않고(/health 503) 진행 중 Run 을 이 시간까지 기다린다.
+  OSI_DRAIN_SECONDS: "300"
+  EXEC_RUNTIME_MODE: k8s
+  EXEC_K8S_NAMESPACE: osi-runs
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: osi-server
+  namespace: osi-platform
+spec:
+  replicas: 2
+  revisionHistoryLimit: 5
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      # 새 Pod 가 ready 가 된 뒤에 옛 Pod 를 내린다 (교체 중에도 ready 2대 이상)
+      maxUnavailable: 0
+      maxSurge: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: osi-server
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: osi-server
+    spec:
+      serviceAccountName: osi-server
+      # Service 이름으로 만드는 환경 변수(OSI_SERVER_PORT=tcp://… 등)가 OSI_ 설정과 섞이지 않게 한다
+      enableServiceLinks: false
+      # preStop 20 + 드레인 300(OSI_DRAIN_SECONDS) + 서비스 종료 여유 40. 짧으면 진행 중 Run 을 두고 SIGKILL.
+      terminationGracePeriodSeconds: 360
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      topologySpreadConstraints:
+        # 노드·가용 영역 하나가 죽어도 남도록 흩어 놓는다
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app.kubernetes.io/name: osi-server
+        - maxSkew: 1
+          topologyKey: topology.kubernetes.io/zone
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app.kubernetes.io/name: osi-server
+      containers:
+        - name: server
+          image: osi-platform/server
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: osi-server-config
+            - secretRef:
+                name: osi-server-secrets
+          # 기본 타임아웃(1초)은 짧다: 노드가 바쁠 때 /health 가 1초를 넘는 일이 있어 ready 에서 빠졌다 (kind 에서 확인).
+          startupProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 36
+          readinessProbe:
+            # 드레인 중에는 503 이라 Service·ALB 에서 빠진다 (최대 15초 안에)
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 3
+          livenessProbe:
+            # /health 로 하면 드레인 중(503)에 kubelet 이 죽인다. 프로세스가 포트를 열고 있는지만 본다.
+            tcpSocket:
+              port: http
+            periodSeconds: 20
+            failureThreshold: 3
+          lifecycle:
+            preStop:
+              # 종료가 시작되면 Endpoint·ALB 대상에서 빠지는 데 시간이 걸린다. 그동안 들어오는 요청을 받는다.
+              # (진행 중 Run 이 없으면 드레인은 바로 끝나고 프로세스가 내려간다)
+              sleep: # 이미지(distroless)에 sleep 명령이 없다
+                seconds: 20
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+            limits:
+              memory: 1Gi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir:
+            sizeLimit: 1Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: osi-server
+  namespace: osi-platform
+spec:
+  selector:
+    app.kubernetes.io/name: osi-server
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: osi-server
+  namespace: osi-platform
+spec:
+  # 노드 드레인·업그레이드 때 한 대는 남긴다
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: osi-server

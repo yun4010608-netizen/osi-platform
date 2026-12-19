@@ -1,0 +1,1113 @@
+[
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "name"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "organization_id"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "name"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "organization_id"
+      ],
+      "msg": "String should have at most 36 characters",
+      "type": "string_too_long"
+     },
+     {
+      "loc": [
+       "body",
+       "default_role_arn"
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     },
+     {
+      "loc": [
+       "body",
+       "tags"
+      ],
+      "msg": "Input should be a valid list",
+      "type": "list_type"
+     },
+     {
+      "loc": [
+       "body",
+       "team_id"
+      ],
+      "msg": "String should have at most 36 characters",
+      "type": "string_too_long"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "<pos>"
+      ],
+      "msg": "JSON decode error",
+      "type": "json_invalid"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<proj>",
+   "name": "alpha",
+   "organization_id": "org-<tag>",
+   "default_role_arn": null,
+   "tags": [
+    "t1",
+    "t2"
+   ],
+   "workspace_count": 0,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "Project 'alpha' already exists in organization",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<proj>",
+   "name": "beta",
+   "organization_id": "org-<tag>",
+   "default_role_arn": "arn:aws:iam::123456789012:role/Beta",
+   "tags": [],
+   "workspace_count": 0,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Cannot create a project gated to a team you do not belong to",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<proj>",
+   "name": "delta",
+   "organization_id": "org-<tag>",
+   "default_role_arn": null,
+   "tags": [],
+   "workspace_count": 0,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "Cannot create a project gated to a team you do not belong to",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<proj>",
+   "name": "eps",
+   "organization_id": "org-<tag>",
+   "default_role_arn": null,
+   "tags": [],
+   "workspace_count": 0,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  "gate",
+  [
+   [
+    "admin"
+   ]
+  ]
+ ],
+ [
+  "gate",
+  [
+   [
+    "admin"
+   ]
+  ]
+ ],
+ [
+  "owners",
+  [
+   [
+    "alice",
+    "admin"
+   ],
+   [
+    "bob",
+    "admin"
+   ],
+   [
+    "eve",
+    "admin"
+   ]
+  ]
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<proj>",
+     "name": "alpha",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [
+      "t1",
+      "t2"
+     ],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "beta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": "arn:aws:iam::123456789012:role/Beta",
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "delta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "eps",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 4
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<proj>",
+     "name": "alpha",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [
+      "t1",
+      "t2"
+     ],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<proj>",
+     "name": "alpha",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [
+      "t1",
+      "t2"
+     ],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "beta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": "arn:aws:iam::123456789012:role/Beta",
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "delta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "eps",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 4
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<proj>",
+     "name": "alpha",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [
+      "t1",
+      "t2"
+     ],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<proj>",
+     "name": "alpha",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [
+      "t1",
+      "t2"
+     ],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<proj>",
+     "name": "alpha",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [
+      "t1",
+      "t2"
+     ],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "beta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": "arn:aws:iam::123456789012:role/Beta",
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "delta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "eps",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 4
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<proj>",
+     "name": "beta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": "arn:aws:iam::123456789012:role/Beta",
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<proj>",
+     "name": "alpha",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [
+      "t1",
+      "t2"
+     ],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "beta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": "arn:aws:iam::123456789012:role/Beta",
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "delta",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 1,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<proj>",
+     "name": "eps",
+     "organization_id": "org-<tag>",
+     "default_role_arn": null,
+     "tags": [],
+     "workspace_count": 1,
+     "team_count": 0,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 4
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<proj>",
+   "name": "alpha",
+   "organization_id": "org-<tag>",
+   "default_role_arn": null,
+   "tags": [
+    "t1",
+    "t2"
+   ],
+   "workspace_count": 1,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<proj>",
+   "name": "alpha2",
+   "organization_id": "org-<tag>",
+   "default_role_arn": null,
+   "tags": [
+    "t1",
+    "t2"
+   ],
+   "workspace_count": 0,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "Project 'beta' already exists in organization",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<proj>",
+   "name": "alpha2",
+   "organization_id": "org-<tag>",
+   "default_role_arn": null,
+   "tags": [
+    "x"
+   ],
+   "workspace_count": 0,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "name"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "tags",
+       0
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<proj>",
+   "name": "alpha2",
+   "organization_id": "org-<tag>",
+   "default_role_arn": null,
+   "tags": [
+    "x"
+   ],
+   "workspace_count": 0,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  [
+   {
+    "id": "W1-<tag>",
+    "name": "W1-<tag>",
+    "description": "d",
+    "vcs_repo_url": "https://example.com/r.git",
+    "vcs_branch": "main",
+    "opentofu_version": "1.11.5",
+    "working_directory": "infra",
+    "tags": [
+     "a"
+    ],
+    "project_id": "<proj>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "",
+    "organization_name": "",
+    "project_name": "",
+    "oidc_role_arn": "arn:aws:iam::123456789012:role/W1",
+    "vcs_provider_id": "vcs-1",
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   }
+  ],
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "Cannot delete project: 1 workspace(s) still attached",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<proj>",
+   "name": "delta",
+   "organization_id": "org-<tag>",
+   "default_role_arn": null,
+   "tags": [],
+   "workspace_count": 0,
+   "team_count": 0,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "workspace_id": "W1-<tag>",
+   "effective_role_arn": "arn:aws:iam::123456789012:role/W1"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "workspace_id": "W3-<tag>",
+   "effective_role_arn": "arn:aws:iam::123456789012:role/Beta"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "workspace_id": "W4-<tag>",
+   "effective_role_arn": "arn:aws:iam::123456789012:role/FromVar"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "workspace_id": "W5-<tag>",
+   "effective_role_arn": null
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "workspace_id": "WD-<tag>",
+   "effective_role_arn": null
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "trigger_type": "branch",
+   "trigger_enabled": true,
+   "file_trigger_enabled": false,
+   "file_trigger_patterns": [],
+   "pr_trigger_enabled": true,
+   "auto_apply_mode": "disabled",
+   "include_submodules": false
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "VCS Provider가 연결되지 않은 워크스페이스입니다.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "워크스페이스를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "trigger_type": "tag",
+   "trigger_enabled": true,
+   "file_trigger_enabled": false,
+   "file_trigger_patterns": [
+    "a/**",
+    "*.tf"
+   ],
+   "pr_trigger_enabled": true,
+   "auto_apply_mode": "vcs",
+   "include_submodules": false
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "trigger_type"
+      ],
+      "msg": "Input should be 'branch' or 'tag'",
+      "type": "literal_error"
+     },
+     {
+      "loc": [
+       "body",
+       "file_trigger_patterns"
+      ],
+      "msg": "Value error, 패턴 길이는 최대 500자입니다: yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy...",
+      "type": "value_error"
+     },
+     {
+      "loc": [
+       "body",
+       "auto_apply_mode"
+      ],
+      "msg": "Input should be 'disabled', 'vcs' or 'all'",
+      "type": "literal_error"
+     },
+     {
+      "loc": [
+       "body",
+       "include_submodules"
+      ],
+      "msg": "Input should be a valid boolean, unable to interpret input",
+      "type": "bool_parsing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "file_trigger_patterns"
+      ],
+      "msg": "Value error, file_trigger_patterns는 최대 50개까지 허용됩니다.",
+      "type": "value_error"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "trigger_type": "tag",
+   "trigger_enabled": true,
+   "file_trigger_enabled": false,
+   "file_trigger_patterns": [
+    "a/**",
+    "*.tf"
+   ],
+   "pr_trigger_enabled": false,
+   "auto_apply_mode": "vcs",
+   "include_submodules": true
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "trigger_type": "tag",
+   "trigger_enabled": true,
+   "file_trigger_enabled": false,
+   "file_trigger_patterns": [
+    "a/**",
+    "*.tf"
+   ],
+   "pr_trigger_enabled": false,
+   "auto_apply_mode": "vcs",
+   "include_submodules": true
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "VCS Provider가 연결되지 않은 워크스페이스입니다.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "trigger_type": "tag",
+   "trigger_enabled": true,
+   "file_trigger_enabled": false,
+   "file_trigger_patterns": [
+    "a/**",
+    "*.tf"
+   ],
+   "pr_trigger_enabled": false,
+   "auto_apply_mode": "vcs",
+   "include_submodules": true
+  },
+  "",
+  false
+ ]
+]

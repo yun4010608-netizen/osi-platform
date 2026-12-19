@@ -1,0 +1,444 @@
+/*
+ * OSI 문서 사이트 토큰. 웹 앱(apps/web/src/index.css, tailwind.config.ts)의 Control Plane 과 같은 값:
+ * 어두운 콘솔 머리띠 위에 밝은 읽기 면, 액센트는 시그널 라임 하나(현재 위치에만).
+ */
+:root {
+  --osi-console: #0e1116;
+  --osi-rail-line: #262c36;
+  --osi-rail-text: #aeb6c2;
+  --osi-signal: #c5f24a;
+  --osi-signal-edge: #9bc22a;
+  --osi-ink-2: #3d4553;
+  --osi-muted: #5e6675;
+  --osi-line: #e3e6eb;
+  --osi-pending: #dde1e7;
+  --osi-table-head: #f8f9fa;
+  --osi-warning-bg: #fcf0e1;
+  --osi-warning-fg: #8a4a05;
+  --osi-info-bg: #e8eefc;
+  --osi-info-fg: #173b9e;
+
+  --ifm-font-family-base: Geist, 'Noto Sans KR', system-ui, -apple-system, 'Apple SD Gothic Neo', sans-serif;
+  --ifm-font-family-monospace: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-font-size-base: 100%;
+  --ifm-line-height-base: 1.7;
+  --ifm-heading-font-weight: 700;
+  --ifm-h1-font-size: 2.125rem;
+  --ifm-h2-font-size: 1.375rem;
+  --ifm-h3-font-size: 1.125rem;
+  --ifm-heading-line-height: 1.3;
+  --ifm-heading-margin-bottom: 0.75rem;
+
+  --ifm-color-primary: #1d4ed8;
+  --ifm-color-primary-dark: #1a46c2;
+  --ifm-color-primary-darker: #1942b8;
+  --ifm-color-primary-darkest: #143697;
+  --ifm-color-primary-light: #2b5ae6;
+  --ifm-color-primary-lighter: #3a66e8;
+  --ifm-color-primary-lightest: #6188ee;
+  --ifm-background-color: #f4f5f7;
+  --ifm-background-surface-color: #ffffff;
+  --ifm-font-color-base: #12161c;
+  --ifm-color-content-secondary: var(--osi-muted);
+  --ifm-color-emphasis-200: var(--osi-line);
+  --ifm-color-emphasis-300: var(--osi-line);
+  --ifm-toc-border-color: var(--osi-line);
+  --ifm-hr-background-color: var(--osi-line);
+  --ifm-global-radius: 8px;
+  --ifm-global-shadow-lw: none;
+
+  --ifm-navbar-height: 60px;
+  --ifm-navbar-background-color: var(--osi-console);
+  --ifm-navbar-padding-vertical: 0;
+  --ifm-navbar-padding-horizontal: 1.75rem;
+  --ifm-navbar-link-color: var(--osi-rail-text);
+  --ifm-navbar-link-hover-color: #ffffff;
+  --ifm-navbar-shadow: none;
+
+  --doc-sidebar-width: 272px !important;
+  --ifm-menu-color: var(--osi-ink-2);
+  --ifm-menu-color-active: #12161c;
+  --ifm-menu-color-background-active: #f4f5f7;
+  --ifm-menu-color-background-hover: #f4f5f7;
+  --ifm-menu-link-padding-vertical: 0.375rem;
+  --ifm-menu-link-padding-horizontal: 0.75rem;
+
+  --ifm-code-font-size: 88%;
+  --ifm-code-background: #eceef1;
+  --ifm-code-border-radius: 4px;
+  --ifm-code-padding-horizontal: 0.3rem;
+  --ifm-pre-background: var(--osi-console);
+  --ifm-pre-padding: 1.125rem;
+  --docusaurus-highlighted-code-line-bg: rgb(197 242 74 / 12%);
+
+  --ifm-table-border-color: var(--osi-line);
+  --ifm-table-head-background: var(--osi-table-head);
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-cell-padding: 0.625rem 0.875rem;
+
+  --ifm-footer-background-color: var(--osi-console);
+  --ifm-footer-padding-vertical: 1.5rem;
+  --ifm-footer-color: var(--osi-rail-text);
+}
+
+html[data-theme='dark'] {
+  --ifm-table-stripe-background: transparent;
+  --osi-ink-2: #c9ced6;
+  --osi-muted: #aeb6c2;
+  --osi-line: #262c36;
+  --osi-pending: #2a313c;
+  --osi-table-head: #1e242d;
+  --osi-warning-bg: rgb(167 90 6 / 20%);
+  --osi-warning-fg: #f5c58a;
+  --osi-info-bg: rgb(29 78 216 / 22%);
+  --osi-info-fg: #b9cbff;
+
+  --ifm-color-primary: #8fb0ff;
+  --ifm-color-primary-dark: #7a9fff;
+  --ifm-color-primary-darker: #6f97ff;
+  --ifm-color-primary-darkest: #4f80ff;
+  --ifm-color-primary-light: #a4c0ff;
+  --ifm-color-primary-lighter: #afc7ff;
+  --ifm-color-primary-lightest: #cfdcff;
+  --ifm-background-color: #0e1116;
+  --ifm-background-surface-color: #171b22;
+  --ifm-font-color-base: #e8ebef;
+  --ifm-menu-color-active: #e8ebef;
+  --ifm-menu-color-background-active: #1e242d;
+  --ifm-menu-color-background-hover: #1e242d;
+  --ifm-code-background: #1e242d;
+  --ifm-pre-background: #171b22;
+  --ifm-footer-background-color: #0b0d11;
+}
+
+/* 브라우저가 그리는 부분도 같은 팔레트로 */
+::selection {
+  background: rgb(197 242 74 / 45%);
+  color: #12161c;
+}
+:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+[data-theme='dark'] :focus-visible {
+  outline-color: #8fb0ff;
+}
+html {
+  -webkit-font-smoothing: antialiased;
+  caret-color: var(--ifm-color-primary);
+  scrollbar-color: var(--osi-pending) transparent;
+}
+
+/* 머리띠: 로고 · 네 갈래 탭(현재 탭은 라임 밑줄) · 검색 · 언어 · GitHub.
+ * infima 의 .navbar--dark 가 :root 값을 덮으므로 색은 여기서 다시 준다 (모바일 서랍도 같다) */
+.navbar--dark {
+  --ifm-navbar-background-color: var(--osi-console);
+  --ifm-navbar-link-color: var(--osi-rail-text);
+  --ifm-navbar-link-hover-color: #ffffff;
+  --ifm-menu-color: var(--osi-rail-text);
+}
+.navbar {
+  border-bottom: 1px solid var(--osi-console);
+}
+[data-theme='dark'] .navbar {
+  border-bottom-color: var(--osi-rail-line);
+}
+.navbar__brand {
+  margin-right: 2rem;
+}
+.navbar__logo {
+  height: 28px;
+  margin-right: 0.625rem;
+}
+.navbar__title {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+.navbar__title::after {
+  content: 'docs';
+  margin-left: 0.5rem;
+  font: 500 0.75rem var(--ifm-font-family-monospace);
+  letter-spacing: 0;
+  color: #8f98a6;
+}
+/* 좁은 화면에서는 Docusaurus 가 탭을 왼쪽 메뉴로 옮긴다 */
+@media (min-width: 997px) {
+  .navbar__items:not(.navbar__items--right) > .navbar__item.navbar__link {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    padding: 0 0.875rem;
+    font-size: 0.875rem;
+    box-shadow: inset 0 -3px 0 transparent;
+    transition: box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1), color 150ms;
+  }
+  .navbar__items {
+    align-self: stretch;
+  }
+}
+.navbar .navbar__link--active {
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: inset 0 -3px 0 var(--osi-signal) !important;
+}
+.navbar__items--right {
+  gap: 0.25rem;
+  font-size: 0.8125rem;
+}
+.navbar__items--right .navbar__link {
+  font-size: 0.8125rem;
+}
+.navbar .DocSearch-Button,
+.navbar [class*='searchBar'] input {
+  border: 1px solid var(--osi-rail-line);
+  background: transparent;
+  color: #e8ebef;
+}
+.navbar [class*='searchBar'] input::placeholder {
+  color: #8f98a6;
+}
+
+/* 왼쪽 목록: 흰 면, 현재 문서는 회색 칸에 잉크 굵게 */
+.theme-doc-sidebar-container {
+  background: var(--ifm-background-surface-color);
+  border-right: 1px solid var(--osi-line) !important;
+}
+.theme-doc-sidebar-menu {
+  padding-top: 1.5rem;
+  font-size: 0.875rem;
+}
+.menu__link {
+  border-radius: 7px;
+}
+.menu__link--active {
+  font-weight: 600;
+}
+.menu__link[href^='http']::after {
+  opacity: 0.5;
+}
+
+/* 읽기 칼럼 */
+.theme-doc-markdown {
+  max-width: 46rem;
+}
+/* Docusaurus 기본(.markdown > h1 3rem, h2 2rem)보다 작게: 제목은 문서 안내, 본문이 주인공 */
+.markdown h1:first-child {
+  --ifm-h1-font-size: 2.125rem;
+}
+.markdown > h2 {
+  --ifm-h2-font-size: 1.375rem;
+}
+.markdown > h3 {
+  --ifm-h3-font-size: 1.125rem;
+}
+.markdown {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.theme-doc-markdown h1 {
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.theme-doc-markdown h2,
+.theme-doc-markdown h3 {
+  letter-spacing: -0.015em;
+  margin-top: 2.25rem;
+}
+.theme-doc-markdown > header + p,
+.theme-doc-markdown h1 + p {
+  font-size: 1.0625rem;
+  color: var(--osi-ink-2);
+}
+.theme-doc-markdown a {
+  text-underline-offset: 0.2em;
+}
+.breadcrumbs__item--active .breadcrumbs__link {
+  background: transparent;
+  color: var(--ifm-font-color-base);
+}
+
+/* 표: 흰 칸, 회색 머리, 줄무늬 없이 */
+.theme-doc-markdown table {
+  font-size: 0.875rem;
+  border-radius: 10px;
+}
+.theme-doc-markdown th {
+  font-weight: 500;
+  font-size: 0.8125rem;
+  color: var(--osi-muted);
+  text-align: left;
+}
+.theme-doc-markdown td {
+  background: var(--ifm-background-surface-color);
+  vertical-align: top;
+}
+
+/* 코드: 콘솔 바탕 */
+.theme-code-block {
+  border-radius: 10px;
+  box-shadow: none;
+}
+[data-theme='dark'] .theme-code-block {
+  border: 1px solid var(--osi-rail-line);
+}
+.theme-code-block [class*='codeBlockTitle'] {
+  color: var(--osi-rail-text);
+  border-bottom-color: var(--osi-rail-line);
+}
+.theme-code-block button[class*='copyButton'],
+.theme-code-block [class*='buttonGroup'] button {
+  color: var(--osi-rail-text);
+  border-color: var(--osi-rail-line);
+  background: var(--osi-console);
+}
+
+/* 알림: 굵은 왼쪽 선 대신 바탕색. 베타 한계는 warning, 메모는 info */
+.theme-admonition {
+  border: 0;
+  border-radius: 9px;
+  box-shadow: none;
+  padding: 0.75rem 1rem;
+  font-size: 0.9375rem;
+}
+.theme-admonition-warning,
+.theme-admonition-caution {
+  --ifm-alert-background-color: var(--osi-warning-bg);
+  --ifm-alert-foreground-color: var(--osi-warning-fg);
+  background: var(--osi-warning-bg);
+  color: var(--osi-warning-fg);
+}
+.theme-admonition-note,
+.theme-admonition-info,
+.theme-admonition-tip {
+  background: var(--osi-info-bg);
+  color: var(--osi-info-fg);
+}
+.theme-admonition [class*='admonitionHeading'] {
+  text-transform: none;
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+}
+.theme-admonition [class*='admonitionHeading'] svg {
+  fill: currentColor;
+}
+.theme-admonition a {
+  color: inherit;
+}
+
+/* 번역 없는 영어 페이지 */
+.osi-notice {
+  max-width: 46rem;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 9px;
+  background: var(--osi-warning-bg);
+  color: var(--osi-warning-fg);
+  font-size: 0.9375rem;
+}
+.osi-notice a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* 이 페이지 목차 */
+.table-of-contents {
+  font-size: 0.8125rem;
+}
+.table-of-contents__link--active {
+  color: var(--ifm-font-color-base);
+  font-weight: 500;
+}
+
+/* 이전 · 다음 */
+.pagination-nav__link {
+  border-color: var(--osi-line);
+  background: var(--ifm-background-surface-color);
+  border-radius: 10px;
+}
+.pagination-nav__sublabel {
+  color: var(--osi-muted);
+}
+
+.footer {
+  font-size: 0.8125rem;
+}
+.footer--dark {
+  --ifm-footer-background-color: var(--osi-console);
+}
+/* 검색창의 ⌘ K 표시: 머리띠 위에서도 4.5:1 이상 */
+.navbar [class*='searchHint'] {
+  color: #c9ced6;
+  background: transparent;
+  border: 1px solid #3d4553;
+  box-shadow: none;
+}
+
+/* 코드 복사 버튼: 터치 화면에서도 늘 보인다. 불투명 칩이라 가로로 흐르는 코드가 비치지 않는다 */
+.theme-code-block [class*='buttonGroup'] button {
+  opacity: 1;
+  background: var(--osi-console);
+  color: #8f98a6;
+}
+.theme-code-block [class*='buttonGroup'] button:hover,
+.theme-code-block [class*='buttonGroup'] button:focus-visible {
+  color: #ffffff;
+}
+
+/* 표의 숫자는 고정폭 */
+.markdown table {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 이 페이지 목차: 지금 읽는 곳에 잉크 선 */
+.table-of-contents__link {
+  display: block;
+  margin-left: -1px;
+  padding-left: 0.75rem;
+  border-left: 1px solid transparent;
+}
+.table-of-contents__link--active {
+  border-left-color: var(--ifm-font-color-base);
+}
+.table-of-contents {
+  border-left: 1px solid var(--osi-line);
+  padding-left: 0;
+}
+.table-of-contents ul {
+  padding-left: 0.75rem;
+}
+
+/* 이전 · 다음: « » 대신 글자만 */
+.pagination-nav__link--prev .pagination-nav__label::before,
+.pagination-nav__link--next .pagination-nav__label::after {
+  content: none;
+}
+
+/* 페이지 끝에서 바닥글이 왼쪽 목록을 머리띠 밑으로 밀지 않게 */
+@media (min-width: 997px) {
+  /* 고정 영역 높이를 목록 길이에 맞춘다 (기본은 100vh 라 바닥글에 밀려 올라간다). 흰 바탕은 aside 가 칠한다 */
+  .theme-doc-sidebar-container [class*='sidebarViewport'],
+  .theme-doc-sidebar-container [class*='sidebarViewport'] > [class*='sidebar_'] {
+    height: auto;
+    max-height: 100vh;
+  }
+}
+/* 버튼 사이 틈과 오른쪽으로 흐르는 코드도 가린다 (왼쪽은 짧게 흐려진다) */
+.theme-code-block [class*='buttonGroup'] {
+  right: 0;
+  padding: 0 0.5625rem 0 0.375rem;
+  background: var(--osi-console);
+  box-shadow: -16px 0 12px -6px var(--osi-console);
+}
+html[data-theme='dark'] .theme-code-block [class*='buttonGroup'],
+html[data-theme='dark'] .theme-code-block [class*='buttonGroup'] button {
+  background: #171b22;
+  box-shadow: -16px 0 12px -6px #171b22;
+}
+html[data-theme='dark'] .theme-code-block [class*='buttonGroup'] button {
+  box-shadow: none;
+}

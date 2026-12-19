@@ -1,0 +1,256 @@
+{
+ "default": [
+  200,
+  {
+   "s3_bucket": "osi-platform-state",
+   "s3_region": "ap-northeast-2",
+   "s3_endpoint_url": null,
+   "kms_key_id": null,
+   "dynamodb_table": "osi-platform-locks",
+   "dynamodb_region": "ap-northeast-2",
+   "auth_mode": "local",
+   "aws_profile": "default",
+   "oidc_role_arn": null,
+   "oidc_issuer_url": null,
+   "assume_role_arn": null,
+   "state_retention_days": 30,
+   "auto_cleanup_enabled": false,
+   "updated_at": null,
+   "updated_by": null
+  },
+  "",
+  false
+ ],
+ "steps": [
+  [
+   200,
+   {
+    "s3_bucket": "b",
+    "s3_region": "ap-northeast-2",
+    "s3_endpoint_url": null,
+    "kms_key_id": null,
+    "dynamodb_table": "t",
+    "dynamodb_region": "ap-northeast-2",
+    "auth_mode": "local",
+    "aws_profile": "default",
+    "oidc_role_arn": null,
+    "oidc_issuer_url": null,
+    "assume_role_arn": null,
+    "state_retention_days": 30,
+    "auto_cleanup_enabled": false,
+    "updated_at": "<time>",
+    "updated_by": "alice"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Value error, oidc_role_arn is required for OIDC mode",
+       "type": "value_error"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Value error, assume_role_arn is required for assume_role mode",
+       "type": "value_error"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Value error, bad is not a valid IAM Role ARN",
+       "type": "value_error"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Value error, http://issuer must be a valid HTTPS URL",
+       "type": "value_error"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "auth_mode"
+       ],
+       "msg": "Value error, auth_mode must be 'local', 'oidc', or 'assume_role'",
+       "type": "value_error"
+      },
+      {
+       "loc": [
+        "body",
+        "state_retention_days"
+       ],
+       "msg": "Input should be greater than or equal to 1",
+       "type": "greater_than_equal"
+      },
+      {
+       "loc": [
+        "body",
+        "auto_cleanup_enabled"
+       ],
+       "msg": "Input should be a valid boolean, unable to interpret input",
+       "type": "bool_parsing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "s3_bucket": "b2",
+    "s3_region": "r",
+    "s3_endpoint_url": null,
+    "kms_key_id": "k",
+    "dynamodb_table": "t",
+    "dynamodb_region": "r",
+    "auth_mode": "assume_role",
+    "aws_profile": "default",
+    "oidc_role_arn": "arn:aws:iam::123456789012:role/Hub",
+    "oidc_issuer_url": "https://issuer",
+    "assume_role_arn": "arn:aws:iam::123456789012:role/Hub",
+    "state_retention_days": 30,
+    "auto_cleanup_enabled": false,
+    "updated_at": "<time>",
+    "updated_by": "alice"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "s3_bucket": "b2",
+    "s3_region": "r",
+    "s3_endpoint_url": null,
+    "kms_key_id": "k",
+    "dynamodb_table": "t",
+    "dynamodb_region": "r",
+    "auth_mode": "assume_role",
+    "aws_profile": "default",
+    "oidc_role_arn": "arn:aws:iam::123456789012:role/Hub",
+    "oidc_issuer_url": "https://issuer",
+    "assume_role_arn": "arn:aws:iam::123456789012:role/Hub",
+    "state_retention_days": 30,
+    "auto_cleanup_enabled": false,
+    "updated_at": "<time>",
+    "updated_by": "alice"
+   },
+   "",
+   false
+  ]
+ ]
+}

@@ -1,0 +1,59 @@
+# 공개 주소 하나에서 경로로 나눈다: API·OIDC 디스커버리·상태 확인·TFC 로그인은 서버, 나머지는 웹.
+# 웹은 같은 출처의 /api 를 부른다 (빌드 인자 VITE_API_BASE_URL=/api, 기본값).
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: osi-platform
+  namespace: osi-platform
+  annotations:
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    alb.ingress.kubernetes.io/target-type: ip
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}, {"HTTPS": 443}]'
+    alb.ingress.kubernetes.io/ssl-redirect: "443"
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-northeast-2:111122223333:certificate/REPLACE
+    alb.ingress.kubernetes.io/ssl-policy: ELBSecurityPolicy-TLS13-1-2-2021-06
+    # Run 로그 스트리밍(SSE)이 끊기지 않게
+    alb.ingress.kubernetes.io/load-balancer-attributes: idle_timeout.timeout_seconds=300
+    # 종료하는 Pod 로 가던 요청이 끝날 시간. preStop(20초) 동안 대상에서 빠진다.
+    alb.ingress.kubernetes.io/target-group-attributes: deregistration_delay.timeout_seconds=30
+spec:
+  ingressClassName: alb
+  rules:
+    - host: osi.example.com
+      http:
+        paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: osi-server
+                port:
+                  name: http
+          - path: /.well-known
+            pathType: Prefix
+            backend:
+              service:
+                name: osi-server
+                port:
+                  name: http
+          - path: /health
+            pathType: Exact
+            backend:
+              service:
+                name: osi-server
+                port:
+                  name: http
+          - path: /app/settings/tokens
+            pathType: Exact
+            backend:
+              service:
+                name: osi-server
+                port:
+                  name: http
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: osi-web
+                port:
+                  name: http

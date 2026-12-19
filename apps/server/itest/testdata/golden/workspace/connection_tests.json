@@ -1,0 +1,2095 @@
+{
+ "responses": [
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary or object to extract fields from",
+       "type": "model_attributes_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_endpoint_url"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Not Found"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "String should have at most 255 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "DynamoDB 테이블 'osi-platform-locks' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Requested resource not found: Table: no-such-table-parity not found"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary or object to extract fields from",
+       "type": "model_attributes_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_endpoint_url"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Not Found"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "String should have at most 255 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "DynamoDB 테이블 'osi-platform-locks' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Requested resource not found: Table: no-such-table-parity not found"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary or object to extract fields from",
+       "type": "model_attributes_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_endpoint_url"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Not Found"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "String should have at most 255 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "DynamoDB 테이블 'osi-platform-locks' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Requested resource not found: Table: no-such-table-parity not found"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary or object to extract fields from",
+       "type": "model_attributes_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_endpoint_url"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Not Found"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "String should have at most 255 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "DynamoDB 테이블 'osi-platform-locks' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Requested resource not found: Table: no-such-table-parity not found"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary or object to extract fields from",
+       "type": "model_attributes_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_endpoint_url"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Not Found"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "String should have at most 255 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "DynamoDB 테이블 'osi-platform-locks' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Requested resource not found: Table: no-such-table-parity not found"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary or object to extract fields from",
+       "type": "model_attributes_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_endpoint_url"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Not Found"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "String should have at most 255 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "DynamoDB 테이블 'osi-platform-locks' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Requested resource not found: Table: no-such-table-parity not found"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary or object to extract fields from",
+       "type": "model_attributes_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_endpoint_url"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Server error '500 Internal Server Error' for url 'http://127.0.0.1:18006/internal/service-token'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Server error '500 Internal Server Error' for url 'http://127.0.0.1:18006/internal/service-token'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Server error '500 Internal Server Error' for url 'http://127.0.0.1:18006/internal/service-token'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "String should have at most 255 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Server error '500 Internal Server Error' for url 'http://127.0.0.1:18006/internal/service-token'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Server error '500 Internal Server Error' for url 'http://127.0.0.1:18006/internal/service-token'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary or object to extract fields from",
+       "type": "model_attributes_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "s3_bucket"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_region"
+       ],
+       "msg": "String should have at most 50 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "s3_endpoint_url"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Not Found"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "S3 버킷 'osi-platform-state' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "dynamodb_table"
+       ],
+       "msg": "String should have at most 255 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "dynamodb_region"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "DynamoDB 테이블 'osi-platform-locks' 연결 성공"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Requested resource not found: Table: no-such-table-parity not found"
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "auth_mode"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "auth_mode"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      },
+      {
+       "loc": [
+        "body",
+        "aws_profile"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "AWS 인증 성공",
+    "account_id": "123456789012",
+    "arn": "arn:aws:sts::123456789012:user/moto",
+    "user_id": "AKIAIOSFODNN7EXAMPLE"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "The config profile (nope) could not be found",
+    "account_id": null,
+    "arn": null,
+    "user_id": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "The config profile (default) could not be found",
+    "account_id": null,
+    "arn": null,
+    "user_id": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "OIDC 모드에서는 oidc_role_arn과 oidc_issuer_url이 필수입니다.",
+    "account_id": null,
+    "arn": null,
+    "user_id": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "OIDC AWS 인증 성공",
+    "account_id": "123456789012",
+    "arn": "arn:aws:sts::123456789012:assumed-role/OsiPlatformHub/osi-platform-auth-test",
+    "user_id": "<role-id>:osi-platform-auth-test"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "OIDC Provider에 접근할 수 없습니다.",
+    "account_id": null,
+    "arn": null,
+    "user_id": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "Assume Role 모드에서는 oidc_role_arn, oidc_issuer_url, assume_role_arn이 필수입니다.",
+    "account_id": null,
+    "arn": null,
+    "user_id": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": true,
+    "message": "Assume Role 체인 인증 성공",
+    "account_id": "123456789012",
+    "arn": "arn:aws:sts::123456789012:assumed-role/OsiPlatformRunState/osi-platform-ops-auth-test",
+    "user_id": "<role-id>:osi-platform-ops-auth-test"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "OIDC Provider에 접근할 수 없습니다.",
+    "account_id": null,
+    "arn": null,
+    "user_id": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "success": false,
+    "message": "지원하지 않는 auth_mode: sso",
+    "account_id": null,
+    "arn": null,
+    "user_id": null
+   },
+   "",
+   false
+  ]
+ ],
+ "token_calls": [
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://fail"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://fail"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://fail"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://fail"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "connection-test",
+   "issuer_url": "https://fail"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "aws-auth-test",
+   "issuer_url": "https://issuer"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "aws-auth-test",
+   "issuer_url": "https://fail"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "aws-auth-test",
+   "issuer_url": "https://issuer",
+   "run_state_key": "organizations/_osi-auth-test/workspaces/_osi-auth-test/state.tfstate"
+  },
+  {
+   "service": "workspace-service",
+   "purpose": "aws-auth-test",
+   "issuer_url": "https://fail",
+   "run_state_key": "organizations/_osi-auth-test/workspaces/_osi-auth-test/state.tfstate"
+  }
+ ]
+}

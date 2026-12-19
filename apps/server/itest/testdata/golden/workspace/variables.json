@@ -1,0 +1,1340 @@
+[
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "key"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "key"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "value"
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     },
+     {
+      "loc": [
+       "body",
+       "category"
+      ],
+      "msg": "String should match pattern '^(terraform|env)$'",
+      "type": "string_pattern_mismatch"
+     },
+     {
+      "loc": [
+       "body",
+       "variable_type"
+      ],
+      "msg": "String should match pattern '^(string|number|boolean|hcl)$'",
+      "type": "string_pattern_mismatch"
+     },
+     {
+      "loc": [
+       "body",
+       "sensitive"
+      ],
+      "msg": "Input should be a valid boolean, unable to interpret input",
+      "type": "bool_parsing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body"
+      ],
+      "msg": "Value error, Terraform 변수 이름은 영문·숫자·_·- 이고 숫자로 시작하지 않아야 합니다.",
+      "type": "value_error"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body"
+      ],
+      "msg": "Value error, env 변수 이름은 영문·숫자·_ 이고 숫자로 시작하지 않아야 합니다.",
+      "type": "value_error"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "category"
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "<pos>"
+      ],
+      "msg": "JSON decode error",
+      "type": "json_invalid"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "region",
+   "value": "ap-northeast-2",
+   "category": "terraform",
+   "variable_type": "string",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "Variable 'region' already exists in this project for category 'terraform'",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "region",
+   "value": "e",
+   "category": "env",
+   "variable_type": "string",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "Variable value 'abc' is not a valid number",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "n",
+   "value": " 1e3 ",
+   "category": "terraform",
+   "variable_type": "number",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "Variable value 'yes' is not a valid boolean (expected true/false/1/0)",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "b",
+   "value": "TRUE",
+   "category": "terraform",
+   "variable_type": "boolean",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "Variable value is not valid HCL (unbalanced brackets)",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "h",
+   "value": "{ a = 1 }",
+   "category": "terraform",
+   "variable_type": "hcl",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "h2",
+   "value": "[1, 2]",
+   "category": "terraform",
+   "variable_type": "hcl",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "secret",
+   "value": null,
+   "category": "terraform",
+   "variable_type": "string",
+   "sensitive": true,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "q",
+   "value": "a\"b\\c",
+   "category": "terraform",
+   "variable_type": "string",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "none",
+   "value": null,
+   "category": "terraform",
+   "variable_type": "string",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<id>",
+     "key": "b",
+     "value": "TRUE",
+     "category": "terraform",
+     "variable_type": "boolean",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "h",
+     "value": "{ a = 1 }",
+     "category": "terraform",
+     "variable_type": "hcl",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "h2",
+     "value": "[1, 2]",
+     "category": "terraform",
+     "variable_type": "hcl",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "n",
+     "value": " 1e3 ",
+     "category": "terraform",
+     "variable_type": "number",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "none",
+     "value": null,
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "q",
+     "value": "a\"b\\c",
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "region",
+     "value": "ap-northeast-2",
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "region",
+     "value": "e",
+     "category": "env",
+     "variable_type": "string",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "secret",
+     "value": null,
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": true,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 9
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "key": "region",
+   "value": null,
+   "category": "terraform",
+   "variable_type": "string",
+   "sensitive": true,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "Variable value 'us-east-1' is not a valid number",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "key": "n",
+   "value": "",
+   "category": "terraform",
+   "variable_type": "number",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body"
+      ],
+      "msg": "Value error, Terraform 변수 이름은 영문·숫자·_·- 이고 숫자로 시작하지 않아야 합니다.",
+      "type": "value_error"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "key": "renamed",
+   "value": "",
+   "category": "env",
+   "variable_type": "number",
+   "sensitive": false,
+   "scope": "project",
+   "scope_id": "P-<tag>",
+   "project_id": "P-<tag>",
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Variable not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Variable not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<id>",
+     "key": "b",
+     "value": "TRUE",
+     "category": "terraform",
+     "variable_type": "boolean",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "h",
+     "value": "{ a = 1 }",
+     "category": "terraform",
+     "variable_type": "hcl",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "h2",
+     "value": "[1, 2]",
+     "category": "terraform",
+     "variable_type": "hcl",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "none",
+     "value": null,
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "q",
+     "value": "a\"b\\c",
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "region",
+     "value": null,
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": true,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "renamed",
+     "value": "",
+     "category": "env",
+     "variable_type": "number",
+     "sensitive": false,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "<id>",
+     "key": "secret",
+     "value": null,
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": true,
+     "scope": "project",
+     "scope_id": "P-<tag>",
+     "project_id": "P-<tag>",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 8
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [],
+   "total": 0
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "workspace not found: WD-<tag>",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "workspace not found: nope-<tag>",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "key": "ws_var",
+   "value": "w",
+   "category": "terraform",
+   "variable_type": "string",
+   "sensitive": false,
+   "scope": "workspace",
+   "scope_id": "W-<tag>",
+   "project_id": null,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "<id>",
+     "key": "ws_var",
+     "value": "w",
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": false,
+     "scope": "workspace",
+     "scope_id": "W-<tag>",
+     "project_id": null,
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Variable not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<id>",
+   "key": "ws_var",
+   "value": "w2",
+   "category": "terraform",
+   "variable_type": "string",
+   "sensitive": false,
+   "scope": "workspace",
+   "scope_id": "W-<tag>",
+   "project_id": null,
+   "created_at": "<time>",
+   "updated_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body"
+      ],
+      "msg": "Input should be a valid dictionary",
+      "type": "dict_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body"
+      ],
+      "msg": "Input should be a valid dictionary",
+      "type": "dict_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "workspace_id and project_id are required",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "workspace_id and project_id are required",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "workspace_id and project_id are required",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "tfvars_content": "a = \"ws-a\"\nb = 2\nc = true\nh = {x=1}\ns = \"sec\"",
+   "env_vars": {
+    "TF_VAR_a": "ws-a",
+    "e": "ws-e",
+    "TF_VAR_b": "2",
+    "TF_VAR_c": "TRUE",
+    "TF_VAR_h": "{x=1}",
+    "TF_VAR_s": "sec"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "tfvars_content": "a = \"ws-a\"\nb = 2\nc = true\nh = {x=1}\ns = \"sec\"",
+   "env_vars": {
+    "TF_VAR_a": "ws-a",
+    "TF_VAR_b": "2",
+    "TF_VAR_c": "TRUE",
+    "TF_VAR_h": "{x=1}",
+    "e": "ws-e",
+    "TF_VAR_s": "sec"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "policies": [
+    {
+     "id": "pol-on-<tag>",
+     "organization_id": "org-<tag>",
+     "name": "z-on-<tag>",
+     "description": "",
+     "rego": "package osi",
+     "enforcement_level": "mandatory",
+     "scope": "organization",
+     "enabled": true,
+     "created_by": "alice",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 1
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "policy_id"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "policy_id"
+      ],
+      "msg": "String should have at most 36 characters",
+      "type": "string_too_long"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Policy not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "policy_id": "pol-p1-<tag>",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "policy_id": "pol-p2-<tag>",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<id>",
+   "project_id": "P-<tag>",
+   "policy_id": "pol-on-<tag>",
+   "created_at": "<time>"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "이미 부착된 정책입니다.",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "items": [
+    {
+     "id": "pol-on-<tag>",
+     "organization_id": "org-<tag>",
+     "name": "z-on-<tag>",
+     "description": "",
+     "rego": "package osi",
+     "enforcement_level": "mandatory",
+     "scope": "organization",
+     "enabled": true,
+     "created_by": "alice",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "pol-p1-<tag>",
+     "organization_id": "org-<tag>",
+     "name": "z-p1-<tag>",
+     "description": "",
+     "rego": "package osi",
+     "enforcement_level": "mandatory",
+     "scope": "project",
+     "enabled": true,
+     "created_by": "alice",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "pol-p2-<tag>",
+     "organization_id": "org-<tag>",
+     "name": "z-p2-<tag>",
+     "description": "",
+     "rego": "package osi",
+     "enforcement_level": "mandatory",
+     "scope": "project",
+     "enabled": false,
+     "created_by": "alice",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 3
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "policies": [
+    {
+     "id": "pol-on-<tag>",
+     "organization_id": "org-<tag>",
+     "name": "z-on-<tag>",
+     "description": "",
+     "rego": "package osi",
+     "enforcement_level": "mandatory",
+     "scope": "organization",
+     "enabled": true,
+     "created_by": "alice",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    },
+    {
+     "id": "pol-p1-<tag>",
+     "organization_id": "org-<tag>",
+     "name": "z-p1-<tag>",
+     "description": "",
+     "rego": "package osi",
+     "enforcement_level": "mandatory",
+     "scope": "project",
+     "enabled": true,
+     "created_by": "alice",
+     "created_at": "<time>",
+     "updated_at": "<time>"
+    }
+   ],
+   "total": 2
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "부착된 정책을 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "부착된 정책을 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Project not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ]
+]

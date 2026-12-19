@@ -1,0 +1,995 @@
+[
+ [
+  "GET",
+  "/health",
+  200,
+  {
+   "status": "ok",
+   "service": "migration-service"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/validate-key",
+  200,
+  {
+   "valid": true,
+   "organization": null,
+   "organizations": [
+    "parity-org"
+   ],
+   "error": null,
+   "permissions": null
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/validate-key",
+  200,
+  {
+   "valid": false,
+   "organization": null,
+   "organizations": [],
+   "error": "유효하지 않거나 만료된 API 키입니다. 필요한 권한: read:workspaces, read:state-versions, read:variables, read:runs",
+   "permissions": null
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/validate-key",
+  200,
+  {
+   "valid": true,
+   "organization": "parity-org",
+   "organizations": [
+    "parity-org"
+   ],
+   "error": null,
+   "permissions": null
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/validate-key",
+  200,
+  {
+   "valid": false,
+   "organization": null,
+   "organizations": [
+    "parity-org"
+   ],
+   "error": "조직 'other-org'에 대한 접근 권한이 없습니다.",
+   "permissions": null
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/validate-key",
+  200,
+  {
+   "valid": true,
+   "organization": null,
+   "organizations": [
+    "parity-org"
+   ],
+   "error": null,
+   "permissions": null
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/validate-key",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "api_key"
+     ],
+     "msg": "Field required",
+     "input": {
+      "organization": "parity-org"
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/validate-key",
+  422,
+  {
+   "detail": [
+    {
+     "type": "model_attributes_type",
+     "loc": [
+      "body"
+     ],
+     "msg": "Input should be a valid dictionary or object to extract fields from",
+     "input": [
+      "good-key"
+     ]
+    }
+   ]
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/workspaces",
+  200,
+  {
+   "workspaces": [
+    {
+     "id": "tws-a",
+     "name": "net-a",
+     "terraform_version": "1.6.0",
+     "working_directory": "infra",
+     "vcs_repo": {
+      "identifier": "o/r",
+      "branch": "main",
+      "repository-http-url": "https://example.com/o/r"
+     },
+     "environment": null,
+     "auto_apply": true,
+     "description": "A 네트워크",
+     "execution_mode": "remote",
+     "file_triggers_enabled": true,
+     "trigger_prefixes": [
+      "modules/"
+     ],
+     "trigger_patterns": []
+    },
+    {
+     "id": "tws-b",
+     "name": "net-b",
+     "terraform_version": null,
+     "working_directory": null,
+     "vcs_repo": null,
+     "environment": null,
+     "auto_apply": false,
+     "description": null,
+     "execution_mode": null,
+     "file_triggers_enabled": false,
+     "trigger_prefixes": null,
+     "trigger_patterns": null
+    }
+   ],
+   "total": 2
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/workspaces",
+  200,
+  {
+   "workspaces": [
+    {
+     "id": "tws-c",
+     "name": "net-c",
+     "terraform_version": null,
+     "working_directory": null,
+     "vcs_repo": null,
+     "environment": null,
+     "auto_apply": false,
+     "description": null,
+     "execution_mode": null,
+     "file_triggers_enabled": true,
+     "trigger_prefixes": null,
+     "trigger_patterns": [
+      "**/*.tf"
+     ]
+    }
+   ],
+   "total": 1
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/workspaces",
+  401,
+  {
+   "detail": "TFC API 오류: 401 - {\"errors\": [{\"status\": \"401\", \"title\": \"unauthorized\"}]}"
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/workspaces",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "query",
+      "organization"
+     ],
+     "msg": "Field required",
+     "input": null
+    }
+   ]
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/workspaces",
+  422,
+  {
+   "detail": [
+    {
+     "type": "int_parsing",
+     "loc": [
+      "query",
+      "page_size"
+     ],
+     "msg": "Input should be a valid integer, unable to parse string as an integer",
+     "input": "two"
+    }
+   ]
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects",
+  200,
+  {
+   "projects": [
+    {
+     "id": "prj-1",
+     "name": "Parity Project",
+     "description": "설명",
+     "workspace_count": 2
+    },
+    {
+     "id": "prj-2",
+     "name": "Other",
+     "description": null,
+     "workspace_count": 1
+    }
+   ],
+   "total": 2
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects",
+  401,
+  {
+   "detail": "TFC API 오류: 401 - {\"errors\": [{\"status\": \"401\", \"title\": \"unauthorized\"}]}"
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects/prj-1/workspaces",
+  200,
+  {
+   "workspaces": [
+    {
+     "id": "tws-a",
+     "name": "net-a",
+     "terraform_version": "1.6.0",
+     "working_directory": "infra",
+     "vcs_repo": {
+      "identifier": "o/r",
+      "branch": "main",
+      "repository-http-url": "https://example.com/o/r"
+     },
+     "environment": null,
+     "auto_apply": true,
+     "description": "A 네트워크",
+     "execution_mode": "remote",
+     "file_triggers_enabled": true,
+     "trigger_prefixes": [
+      "modules/"
+     ],
+     "trigger_patterns": []
+    },
+    {
+     "id": "tws-b",
+     "name": "net-b",
+     "terraform_version": null,
+     "working_directory": null,
+     "vcs_repo": null,
+     "environment": null,
+     "auto_apply": false,
+     "description": null,
+     "execution_mode": null,
+     "file_triggers_enabled": false,
+     "trigger_prefixes": null,
+     "trigger_patterns": null
+    },
+    {
+     "id": "tws-c",
+     "name": "net-c",
+     "terraform_version": null,
+     "working_directory": null,
+     "vcs_repo": null,
+     "environment": null,
+     "auto_apply": false,
+     "description": null,
+     "execution_mode": null,
+     "file_triggers_enabled": true,
+     "trigger_prefixes": null,
+     "trigger_patterns": [
+      "**/*.tf"
+     ]
+    }
+   ],
+   "total": 3,
+   "pagination": null
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects/prj-1/workspaces",
+  200,
+  {
+   "workspaces": [
+    {
+     "id": "tws-a",
+     "name": "net-a",
+     "terraform_version": "1.6.0",
+     "working_directory": "infra",
+     "vcs_repo": {
+      "identifier": "o/r",
+      "branch": "main",
+      "repository-http-url": "https://example.com/o/r"
+     },
+     "environment": null,
+     "auto_apply": true,
+     "description": "A 네트워크",
+     "execution_mode": "remote",
+     "file_triggers_enabled": true,
+     "trigger_prefixes": [
+      "modules/"
+     ],
+     "trigger_patterns": []
+    },
+    {
+     "id": "tws-b",
+     "name": "net-b",
+     "terraform_version": null,
+     "working_directory": null,
+     "vcs_repo": null,
+     "environment": null,
+     "auto_apply": false,
+     "description": null,
+     "execution_mode": null,
+     "file_triggers_enabled": false,
+     "trigger_prefixes": null,
+     "trigger_patterns": null
+    },
+    {
+     "id": "tws-c",
+     "name": "net-c",
+     "terraform_version": null,
+     "working_directory": null,
+     "vcs_repo": null,
+     "environment": null,
+     "auto_apply": false,
+     "description": null,
+     "execution_mode": null,
+     "file_triggers_enabled": true,
+     "trigger_prefixes": null,
+     "trigger_patterns": [
+      "**/*.tf"
+     ]
+    }
+   ],
+   "total": 3,
+   "pagination": {
+    "page_number": 1,
+    "page_size": 100
+   }
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects/prj-2/workspaces",
+  200,
+  {
+   "workspaces": [
+    {
+     "id": "tws-c",
+     "name": "net-c",
+     "terraform_version": null,
+     "working_directory": null,
+     "vcs_repo": null,
+     "environment": null,
+     "auto_apply": false,
+     "description": null,
+     "execution_mode": null,
+     "file_triggers_enabled": true,
+     "trigger_prefixes": null,
+     "trigger_patterns": [
+      "**/*.tf"
+     ]
+    }
+   ],
+   "total": 1,
+   "pagination": {
+    "page_number": 0,
+    "page_size": 1
+   }
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects/prj-1/workspaces",
+  422,
+  {
+   "detail": [
+    {
+     "type": "bool_parsing",
+     "loc": [
+      "query",
+      "all"
+     ],
+     "msg": "Input should be a valid boolean, unable to interpret input",
+     "input": "maybe"
+    }
+   ]
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects/prj-1/match",
+  200,
+  {
+   "tfc_project": {
+    "id": "prj-1",
+    "name": "Parity Project",
+    "description": "설명",
+    "workspace_count": 2
+   },
+   "platform_project": {
+    "id": "proj-x",
+    "name": "Parity Project"
+   },
+   "matched": true
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects/prj-2/match",
+  200,
+  {
+   "tfc_project": {
+    "id": "prj-2",
+    "name": "Other",
+    "description": null,
+    "workspace_count": 1
+   },
+   "platform_project": null,
+   "matched": false
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/projects/prj-9/match",
+  404,
+  {
+   "detail": "프로젝트 'prj-9'를 찾을 수 없습니다."
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job1>",
+  404,
+  {
+   "detail": "마이그레이션 작업을 찾을 수 없습니다."
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job1>/report",
+  404,
+  {
+   "detail": "마이그레이션 작업을 찾을 수 없습니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs/<job1>/rollback",
+  404,
+  {
+   "detail": "마이그레이션 작업을 찾을 수 없습니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "tfc_api_key"
+     ],
+     "msg": "Field required",
+     "input": {
+      "tfc_organization": "parity-org"
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs",
+  422,
+  {
+   "detail": [
+    {
+     "type": "int_parsing",
+     "loc": [
+      "body",
+      "max_concurrent"
+     ],
+     "msg": "Input should be a valid integer, unable to parse string as an integer",
+     "input": "x"
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs",
+  401,
+  {
+   "detail": "TFC API 오류: 401 - {\"errors\": [{\"status\": \"401\", \"title\": \"unauthorized\"}]}"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs",
+  403,
+  {
+   "detail": "조직 'other-org'에 대한 접근 권한이 없습니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs",
+  201,
+  {
+   "id": "<job2>",
+   "tfc_organization": "parity-org",
+   "status": "pending",
+   "created_at": "<time>",
+   "updated_at": null,
+   "completed_at": null,
+   "total_workspaces": 0,
+   "completed_workspaces": 0,
+   "failed_workspaces": 0,
+   "skipped_workspaces": 0,
+   "workspace_results": []
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job2>",
+  200,
+  {
+   "id": "<job2>",
+   "tfc_organization": "parity-org",
+   "status": "completed",
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "completed_at": "<time>",
+   "total_workspaces": 3,
+   "completed_workspaces": 2,
+   "failed_workspaces": 0,
+   "skipped_workspaces": 1,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-a",
+     "workspace_name": "net-a",
+     "status": "completed",
+     "target_workspace_id": "pws-proj-<tag>-net-a",
+     "error": null,
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 1,
+     "variables_migrated": 2,
+     "runs_migrated": 2
+    },
+    {
+     "workspace_id": "tws-b",
+     "workspace_name": "net-b",
+     "status": "skipped",
+     "target_workspace_id": null,
+     "error": "TFC 워크스페이스에 tfstate가 없습니다.",
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 0,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    },
+    {
+     "workspace_id": "tws-c",
+     "workspace_name": "net-c",
+     "status": "completed",
+     "target_workspace_id": "pws-proj-<tag>-net-c",
+     "error": null,
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 1,
+     "variables_migrated": 0,
+     "runs_migrated": 2
+    }
+   ]
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job2>/report",
+  200,
+  {
+   "job_id": "<job2>",
+   "tfc_organization": "parity-org",
+   "total_workspaces": 3,
+   "successful": 2,
+   "failed": 0,
+   "skipped": 1,
+   "total_state_versions": 2,
+   "total_variables": 2,
+   "total_runs": 4,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-a",
+     "workspace_name": "net-a",
+     "status": "completed",
+     "target_workspace_id": "pws-proj-<tag>-net-a",
+     "error": null,
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 1,
+     "variables_migrated": 2,
+     "runs_migrated": 2
+    },
+    {
+     "workspace_id": "tws-b",
+     "workspace_name": "net-b",
+     "status": "skipped",
+     "target_workspace_id": null,
+     "error": "TFC 워크스페이스에 tfstate가 없습니다.",
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 0,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    },
+    {
+     "workspace_id": "tws-c",
+     "workspace_name": "net-c",
+     "status": "completed",
+     "target_workspace_id": "pws-proj-<tag>-net-c",
+     "error": null,
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 1,
+     "variables_migrated": 0,
+     "runs_migrated": 2
+    }
+   ],
+   "generated_at": "<time>"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs",
+  201,
+  {
+   "id": "<job3>",
+   "tfc_organization": "parity-org",
+   "status": "pending",
+   "created_at": "<time>",
+   "updated_at": null,
+   "completed_at": null,
+   "total_workspaces": 2,
+   "completed_workspaces": 0,
+   "failed_workspaces": 0,
+   "skipped_workspaces": 0,
+   "workspace_results": []
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job3>",
+  200,
+  {
+   "id": "<job3>",
+   "tfc_organization": "parity-org",
+   "status": "completed",
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "completed_at": "<time>",
+   "total_workspaces": 1,
+   "completed_workspaces": 1,
+   "failed_workspaces": 0,
+   "skipped_workspaces": 0,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-c",
+     "workspace_name": "net-c",
+     "status": "completed",
+     "target_workspace_id": "pws-proj-<tag>-net-c",
+     "error": null,
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 1,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    }
+   ]
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job3>/report",
+  200,
+  {
+   "job_id": "<job3>",
+   "tfc_organization": "parity-org",
+   "total_workspaces": 1,
+   "successful": 1,
+   "failed": 0,
+   "skipped": 0,
+   "total_state_versions": 1,
+   "total_variables": 0,
+   "total_runs": 0,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-c",
+     "workspace_name": "net-c",
+     "status": "completed",
+     "target_workspace_id": "pws-proj-<tag>-net-c",
+     "error": null,
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 1,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    }
+   ],
+   "generated_at": "<time>"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs",
+  201,
+  {
+   "id": "<job4>",
+   "tfc_organization": "parity-org",
+   "status": "pending",
+   "created_at": "<time>",
+   "updated_at": null,
+   "completed_at": null,
+   "total_workspaces": 1,
+   "completed_workspaces": 0,
+   "failed_workspaces": 0,
+   "skipped_workspaces": 0,
+   "workspace_results": []
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job4>",
+  200,
+  {
+   "id": "<job4>",
+   "tfc_organization": "parity-org",
+   "status": "failed",
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "completed_at": "<time>",
+   "total_workspaces": 1,
+   "completed_workspaces": 0,
+   "failed_workspaces": 1,
+   "skipped_workspaces": 0,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-a",
+     "workspace_name": "net-a",
+     "status": "failed",
+     "target_workspace_id": null,
+     "error": "target_project_id가 필요합니다.",
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 0,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    }
+   ]
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job4>/report",
+  200,
+  {
+   "job_id": "<job4>",
+   "tfc_organization": "parity-org",
+   "total_workspaces": 1,
+   "successful": 0,
+   "failed": 1,
+   "skipped": 0,
+   "total_state_versions": 0,
+   "total_variables": 0,
+   "total_runs": 0,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-a",
+     "workspace_name": "net-a",
+     "status": "failed",
+     "target_workspace_id": null,
+     "error": "target_project_id가 필요합니다.",
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 0,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    }
+   ],
+   "generated_at": "<time>"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs",
+  201,
+  {
+   "id": "<job5>",
+   "tfc_organization": "parity-org",
+   "status": "pending",
+   "created_at": "<time>",
+   "updated_at": null,
+   "completed_at": null,
+   "total_workspaces": 1,
+   "completed_workspaces": 0,
+   "failed_workspaces": 0,
+   "skipped_workspaces": 0,
+   "workspace_results": []
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job5>",
+  200,
+  {
+   "id": "<job5>",
+   "tfc_organization": "parity-org",
+   "status": "failed",
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "completed_at": "<time>",
+   "total_workspaces": 1,
+   "completed_workspaces": 0,
+   "failed_workspaces": 1,
+   "skipped_workspaces": 0,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-a",
+     "workspace_name": "net-a",
+     "status": "failed",
+     "target_workspace_id": null,
+     "error": "프로젝트 missing-x에서 organization_id를 찾을 수 없습니다.",
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 0,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    }
+   ]
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job5>/report",
+  200,
+  {
+   "job_id": "<job5>",
+   "tfc_organization": "parity-org",
+   "total_workspaces": 1,
+   "successful": 0,
+   "failed": 1,
+   "skipped": 0,
+   "total_state_versions": 0,
+   "total_variables": 0,
+   "total_runs": 0,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-a",
+     "workspace_name": "net-a",
+     "status": "failed",
+     "target_workspace_id": null,
+     "error": "프로젝트 missing-x에서 organization_id를 찾을 수 없습니다.",
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 0,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    }
+   ],
+   "generated_at": "<time>"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs/<job2>/rollback",
+  200,
+  {
+   "message": "작업 <job2> 롤백이 완료되었습니다.",
+   "status": "rolled_back"
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/migration/jobs/<job2>",
+  200,
+  {
+   "id": "<job2>",
+   "tfc_organization": "parity-org",
+   "status": "failed",
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "completed_at": "<time>",
+   "total_workspaces": 3,
+   "completed_workspaces": 2,
+   "failed_workspaces": 0,
+   "skipped_workspaces": 1,
+   "workspace_results": [
+    {
+     "workspace_id": "tws-a",
+     "workspace_name": "net-a",
+     "status": "skipped",
+     "target_workspace_id": "pws-proj-<tag>-net-a",
+     "error": null,
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 1,
+     "variables_migrated": 2,
+     "runs_migrated": 2
+    },
+    {
+     "workspace_id": "tws-b",
+     "workspace_name": "net-b",
+     "status": "skipped",
+     "target_workspace_id": null,
+     "error": "TFC 워크스페이스에 tfstate가 없습니다.",
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 0,
+     "variables_migrated": 0,
+     "runs_migrated": 0
+    },
+    {
+     "workspace_id": "tws-c",
+     "workspace_name": "net-c",
+     "status": "skipped",
+     "target_workspace_id": "pws-proj-<tag>-net-c",
+     "error": null,
+     "started_at": "<time>",
+     "completed_at": "<time>",
+     "state_versions_migrated": 1,
+     "variables_migrated": 0,
+     "runs_migrated": 2
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/migration/jobs/<job2>/rollback",
+  200,
+  {
+   "message": "작업 <job2> 롤백이 완료되었습니다.",
+   "status": "rolled_back"
+  }
+ ]
+]

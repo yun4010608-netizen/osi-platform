@@ -1,0 +1,26 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: osi-server-config
+  namespace: osi-platform
+data:
+  OSI_ENV: local
+  AUTH_MYSQL_HOST: mysql.osi-deps.svc
+  WS_MYSQL_HOST: mysql.osi-deps.svc
+  EXEC_MYSQL_HOST: mysql.osi-deps.svc
+  SECRET_MYSQL_HOST: mysql.osi-deps.svc
+  WS_RABBITMQ_HOST: rabbitmq.osi-deps.svc
+  EXEC_RABBITMQ_HOST: rabbitmq.osi-deps.svc
+  RABBITMQ_HOST: rabbitmq.osi-deps.svc
+  RABBITMQ_PORT: "5672"
+  # moto: 플랫폼의 STS·S3·DynamoDB 를 흉내 낸다. Run 의 S3 backend 주소는 관리자 backend 설정으로 같은 곳을 준다.
+  AWS_ENDPOINT_URL: http://moto.osi-deps.svc:5000
+  AWS_DEFAULT_REGION: ap-northeast-2
+  STATE_AWS_PROFILE: osi-none
+  LOCK_AWS_PROFILE: osi-none
+  AUTH_OIDC_ISSUER_URL: http://localhost:8000
+  GATEWAY_CORS_ORIGINS: http://localhost:3000
+  # 앞에 Ingress 가 없고 port-forward 로만 들어온다
+  OSI_FORWARDED_ALLOW_IPS: "*"
+  # Run 이미지는 노드가 받는다 (호스트에서 kind load 해 두면 다시 받지 않는다)
+  EXEC_OPENTOFU_IMAGE: ghcr.io/opentofu/opentofu

@@ -1,0 +1,442 @@
+{
+ "0": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "pending",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "1": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "pending",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "2": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "3": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "finished",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "4": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "finished",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "5": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "finished",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "6": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "finished",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "7": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "errored",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "8": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "canceled",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "9": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "x",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "10": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": null,
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ]
+}

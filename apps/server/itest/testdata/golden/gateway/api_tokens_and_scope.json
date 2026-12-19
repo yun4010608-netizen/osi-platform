@@ -1,0 +1,310 @@
+[
+ [
+  401,
+  {
+   "detail": "유효하지 않은 API 토큰입니다"
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "detail": "만료된 API 토큰입니다"
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/org/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <api-token>",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "operator",
+    "x-subject-teams": "",
+    "x-subject-user": "bot"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/workspaces/ws-a",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <api-token>"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  403,
+  {
+   "detail": "토큰의 접근 범위를 벗어난 리소스입니다"
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  403,
+  {
+   "detail": "토큰의 접근 범위를 벗어난 리소스입니다"
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/locks/ws-a",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <api-token>"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  403,
+  {
+   "detail": "토큰의 접근 범위를 벗어난 리소스입니다"
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  403,
+  {
+   "detail": "토큰의 접근 범위를 벗어난 리소스입니다"
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/workspaces/ws-a",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <api-token>"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/workspaces/ws-b",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <api-token>"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/state/ws-b",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <api-token>"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/locks/ws-a",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <api-token>"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/projects/prj-a",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <api-token>"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  403,
+  {
+   "detail": "토큰의 접근 범위를 벗어난 리소스입니다"
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ]
+]

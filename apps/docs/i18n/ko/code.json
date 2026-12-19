@@ -1,0 +1,41 @@
+{
+  "theme.SearchBar.label": {
+    "message": "문서 검색"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "결과 모두 보기"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "찾은 결과가 없습니다"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "\"{context}\" 안에서 결과 모두 보기"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "\"{context}\" 밖의 결과 모두 보기"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "\"{query}\" 검색 결과"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "문서 검색"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "문서 {count}개를 찾았습니다"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "찾은 결과가 없습니다"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "전체"
+  },
+  "osi.steps.label": {
+    "message": "진행 단계"
+  },
+  "osi.beta.title": {
+    "message": "베타 v0.x"
+  },
+  "osi.beta.body": {
+    "message": "로컬 Docker Compose 와 kind 에서만 검증했다. EKS 는 검증하지 않았고, 이미지는 직접 빌드한다."
+  }
+}

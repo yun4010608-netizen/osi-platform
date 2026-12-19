@@ -1,0 +1,5498 @@
+{
+ "0": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/auth/settings",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "1": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/auth/google",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "2": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/auth/saml",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "3": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/admin/auth/google",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "4": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/admin/auth/saml",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "5": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/auth/saml/service-provider",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "6": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/auth/saml/test",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "7": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/auth/local",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "8": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/auth/email-whitelist",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "9": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/auth/session-timeout",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "10": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/users",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "11": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/users/invite",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "12": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/users/username-<tag>/role",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "13": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/users/username-<tag>/deactivate",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "14": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/users/username-<tag>/activate",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "15": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/admin/users/username-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "16": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/users/username-<tag>/otp",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "17": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/users/username-<tag>/otp/reset",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "18": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/admin/users/username-<tag>/otp",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "19": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/users/username-<tag>/otp/disable",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "20": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/users/username-<tag>/otp/enable",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "21": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/teams",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "22": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/teams/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "23": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/teams",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "24": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/teams/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "25": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/admin/teams/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "26": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/teams/team_id-<tag>/members",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "27": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/admin/teams/team_id-<tag>/members/username-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "28": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/teams/team_id-<tag>/members/username-<tag>/role",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "29": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/backend-settings",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "30": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/backend-settings",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "31": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/backend-settings/test-s3",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "32": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/backend-settings/test-dynamodb",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "33": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/backend-settings/test-aws-auth",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "34": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/vcs-providers/manifest/prepare",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "35": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/vcs-providers/manifest/callback",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "36": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/vcs-providers",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "37": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/vcs-providers",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "38": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/vcs-providers/provider_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "39": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/vcs-providers/provider_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "40": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/admin/vcs-providers/provider_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "41": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/vcs-providers/provider_id-<tag>/test-connection",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "42": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/vcs-providers/provider_id-<tag>/repos",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "43": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/policies",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "44": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/admin/policies",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "45": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/policies/policy_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "46": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/policies/policy_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "47": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/admin/policies/policy_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "48": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/admin/policies/policy_id-<tag>/projects",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "49": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/admin/policies/policy_id-<tag>/projects",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "50": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/auth/providers",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "51": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/auth/google/login",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "52": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/auth/google/callback",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "53": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/auth/saml/login",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "54": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/saml/login",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "55": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/saml/acs",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "56": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/auth/saml/metadata",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "57": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/saml/metadata",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "58": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/token/refresh",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "59": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/logout",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "60": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/login",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "61": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/change-password",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "62": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/auth/me",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "63": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/auth/cli/authorize",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "64": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/cli/authorize",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "65": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/cli/token",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "66": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/otp/setup",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "67": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/otp/verify",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "68": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/auth/otp/validate",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "69": [
+  [
+   200,
+   {
+    "status": "ok",
+    "service": "api-gateway",
+    "services": {}
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "70": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/locks/workspace_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "71": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/locks/workspace_id-<tag>/force-unlock",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "72": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/migration/validate-key",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "73": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/migration/jobs",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "74": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/migration/jobs/job_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "75": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/migration/jobs/job_id-<tag>/report",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "76": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/migration/projects",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "77": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/migration/projects/project_id-<tag>/workspaces",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "78": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/migration/workspaces",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "79": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/migration/projects/match",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "80": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/migration/jobs/job_id-<tag>/rollback",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "81": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/.well-known/openid-configuration",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "82": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/.well-known/openid-configuration",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "83": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/.well-known/jwks.json",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "84": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/.well-known/jwks.json",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "85": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/oidc/config",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "86": [
+  [
+   200,
+   {
+    "method": "PATCH",
+    "path": "/api/v1/oidc/config",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "87": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/oidc/rotate-keys",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "88": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/org/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "89": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/org/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "90": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/org/members",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "91": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/org/members/invite",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "92": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/org/members/user_id-<tag>/role",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "93": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/org/members/user_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "94": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/org/runtime-settings",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "95": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/org/runtime-settings",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "96": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "97": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/projects/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "98": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "99": [
+  [
+   200,
+   {
+    "method": "PATCH",
+    "path": "/api/v1/projects/project_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "100": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/projects/project_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "101": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/workspaces",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "102": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/variables",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "103": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/projects/project_id-<tag>/variables",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "104": [
+  [
+   200,
+   {
+    "method": "PATCH",
+    "path": "/api/v1/projects/project_id-<tag>/variables/variable_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "105": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/projects/project_id-<tag>/variables/variable_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "106": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/team-access",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "107": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/projects/project_id-<tag>/team-access",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "108": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/team-access/effective",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "109": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/team-access/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "110": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/projects/project_id-<tag>/team-access/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "111": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/projects/project_id-<tag>/team-access/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "112": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/user-access",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "113": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/projects/project_id-<tag>/user-access",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "114": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/user-access/username-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "115": [
+  [
+   200,
+   {
+    "method": "PATCH",
+    "path": "/api/v1/projects/project_id-<tag>/user-access/username-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "116": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/projects/project_id-<tag>/user-access/username-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "117": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/effective-policies",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "118": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/projects/project_id-<tag>/policies",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "119": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/projects/project_id-<tag>/policies",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "120": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/projects/project_id-<tag>/policies/policy_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "121": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/runs/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "122": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "123": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/runs/run_id-<tag>/debug-plan",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "124": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/runs/queue/status",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "125": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/runs/queue/active",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "126": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/queue/cancel-all",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "127": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/runs/run_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "128": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/run_id-<tag>/cancel",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "129": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/run_id-<tag>/approve",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "130": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/runs/run_id-<tag>/approvals",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "131": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/runs/run_id-<tag>/discard",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "132": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/runs/run_id-<tag>/logs",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "133": [
+  [
+   200,
+   "data: line 0\n\ndata: line 1\n\ndata: line 2\n\n",
+   {
+    "content-type": "text/event-stream; charset=utf-8",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin",
+    "cache-control": "no-cache",
+    "x-accel-buffering": "no"
+   },
+   0
+  ]
+ ],
+ "134": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/secrets/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "135": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/secrets/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "136": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/secrets/secret_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "137": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/secrets/secret_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "138": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/secrets/secret_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "139": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/state/workspace_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "140": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/state/workspace_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "141": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/state/workspace_id-<tag>/versions",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "142": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/state/workspace_id-<tag>/resources",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "143": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/state/workspace_id-<tag>/versions/version_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "144": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/tokens",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "145": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/tokens",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "146": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/tokens/expired",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "147": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/tokens/token_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "148": [
+  [
+   200,
+   {
+    "method": "PATCH",
+    "path": "/api/v1/tokens/token_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "149": [
+  [
+   200,
+   {
+    "state.v2": "http://gateway.example/api/v2/",
+    "tfe.v2": "http://gateway.example/api/v2/",
+    "tfe.v2.1": "http://gateway.example/api/v2/",
+    "tfe.v2.2": "http://gateway.example/api/v2/"
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "150": [
+  [
+   302,
+   "",
+   {
+    "location": "http://localhost:3000/account?tab=tokens",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "151": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "152": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/workspaces/",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "name": "ws",
+     "description": "",
+     "project_id": "p-1",
+     "organization_id": "o-1",
+     "vcs_repo_url": "",
+     "vcs_branch": "",
+     "opentofu_version": "1.11.5",
+     "working_directory": "",
+     "auto_apply": false,
+     "tags": [
+      "a"
+     ],
+     "oidc_role_arn": null,
+     "vcs_provider_id": null,
+     "trigger_type": "branch",
+     "trigger_enabled": true,
+     "file_trigger_enabled": false,
+     "file_trigger_patterns": null,
+     "pr_trigger_enabled": true,
+     "auto_apply_mode": "disabled",
+     "include_submodules": false,
+     "plan_ai_summary_enabled": false
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "153": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/workspace_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "154": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/workspaces/workspace_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "name": "renamed",
+     "tags": null
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "155": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/workspaces/workspace_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "approval_required": true,
+     "required_approvals": 2
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "156": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/workspaces/workspace_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "157": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/vcs-trigger",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "158": [
+  [
+   200,
+   {
+    "method": "PATCH",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/vcs-trigger",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "159": [
+  [
+   200,
+   {
+    "workspace_id": "workspace_id-<tag>",
+    "actions": [
+     "read",
+     "plan",
+     "apply",
+     "admin"
+    ],
+    "can_manage_variables": true
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "160": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/variables",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "161": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/variables",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "key": "K",
+     "value": "v",
+     "category": "terraform",
+     "variable_type": "string",
+     "sensitive": true
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "162": [
+  [
+   200,
+   {
+    "method": "PATCH",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/variables/variable_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "sensitive": false
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "163": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/variables/variable_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "164": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/team-access",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "165": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/team-access",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "team_id": "t-1",
+     "permission": "read"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "166": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/team-access/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "167": [
+  [
+   200,
+   {
+    "method": "PUT",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/team-access/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "team_id": "t-1",
+     "permission": "read"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "168": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/team-access/team_id-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "169": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/user-access",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "170": [
+  [
+   200,
+   {
+    "method": "POST",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/user-access",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "171": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/user-access/username-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "172": [
+  [
+   200,
+   {
+    "method": "PATCH",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/user-access/username-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "173": [
+  [
+   200,
+   {
+    "method": "DELETE",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/user-access/username-<tag>",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "content-type": "application/json",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>",
+     "x-subject-admin-teams": "",
+     "x-subject-roles": "administrator",
+     "x-subject-teams": "",
+     "x-subject-user": "admin"
+    },
+    "body": {
+     "x": 1,
+     "한글": "값"
+    }
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "174": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/workspaces/workspace_id-<tag>/team-access/team_id-<tag>/effective",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "175": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/state/workspace_id-<tag>/versions",
+    "query": "q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "176": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/state/workspace_id-<tag>",
+    "query": "version_id=version_id-<tag>&q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ],
+ "177": [
+  [
+   200,
+   {
+    "method": "GET",
+    "path": "/api/v1/state/workspace_id-<tag>",
+    "query": "version_id=version_id-<tag>&q=1&z=%EA%B0%80",
+    "headers": {
+     "authorization": "Bearer <jwt>",
+     "x-custom": "kept",
+     "x-echo-id": "<tag>"
+    },
+    "body": null
+   },
+   {
+    "content-type": "application/json",
+    "x-backend": "echo",
+    "x-ratelimit-limit": "5000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ]
+ ]
+}

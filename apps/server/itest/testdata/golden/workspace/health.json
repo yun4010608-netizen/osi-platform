@@ -1,0 +1,16 @@
+[
+ 200,
+ {
+  "status": "healthy",
+  "service": "workspace-service",
+  "services": {
+   "database": {
+    "status": "ok",
+    "latency_ms": "<ms>",
+    "error": null
+   }
+  }
+ },
+ "",
+ false
+]

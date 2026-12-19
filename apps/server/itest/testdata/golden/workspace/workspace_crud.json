@@ -1,0 +1,2120 @@
+{
+ "responses": [
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "name"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "project_id"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      },
+      {
+       "loc": [
+        "body",
+        "organization_id"
+       ],
+       "msg": "Field required",
+       "type": "missing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "name"
+       ],
+       "msg": "String should match pattern '^[A-Za-z0-9_-]{1,90}$'",
+       "type": "string_pattern_mismatch"
+      },
+      {
+       "loc": [
+        "body",
+        "opentofu_version"
+       ],
+       "msg": "Value error, OpenTofu 1.10 이상만 쓸 수 있습니다 (Run 의 상태 잠금이 S3 잠금 객체다).",
+       "type": "value_error"
+      },
+      {
+       "loc": [
+        "body",
+        "working_directory"
+       ],
+       "msg": "Value error, 작업 디렉토리는 저장소 안의 상대 경로로 적습니다 (예: aws/ops/vpc, . 과 .. 은 쓸 수 없습니다).",
+       "type": "value_error"
+      },
+      {
+       "loc": [
+        "body",
+        "auto_apply"
+       ],
+       "msg": "Input should be a valid boolean, unable to interpret input",
+       "type": "bool_parsing"
+      },
+      {
+       "loc": [
+        "body",
+        "tags"
+       ],
+       "msg": "Input should be a valid list",
+       "type": "list_type"
+      },
+      {
+       "loc": [
+        "body",
+        "project_id"
+       ],
+       "msg": "String should have at least 1 character",
+       "type": "string_too_short"
+      },
+      {
+       "loc": [
+        "body",
+        "organization_id"
+       ],
+       "msg": "String should have at most 36 characters",
+       "type": "string_too_long"
+      },
+      {
+       "loc": [
+        "body",
+        "required_approvals"
+       ],
+       "msg": "Input should be greater than or equal to 1",
+       "type": "greater_than_equal"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "opentofu_version"
+       ],
+       "msg": "Value error, OpenTofu 버전은 1.10.0 처럼 적거나 latest 로 둡니다.",
+       "type": "value_error"
+      },
+      {
+       "loc": [
+        "body",
+        "working_directory"
+       ],
+       "msg": "Value error, 작업 디렉토리는 저장소 안의 상대 경로로 적습니다 (예: aws/ops/vpc, . 과 .. 은 쓸 수 없습니다).",
+       "type": "value_error"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "opentofu_version"
+       ],
+       "msg": "Value error, OpenTofu 버전은 1.10.0 처럼 적거나 latest 로 둡니다.",
+       "type": "value_error"
+      },
+      {
+       "loc": [
+        "body",
+        "required_approvals"
+       ],
+       "msg": "Input should be a valid integer",
+       "type": "int_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   404,
+   {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "Project 'nope-<tag>' not found",
+     "status": 404,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   404,
+   {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "Project 'PD-<tag>' not found",
+     "status": 404,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   403,
+   {
+    "error": {
+     "code": "FORBIDDEN",
+     "message": "Creating a workspace requires 'write' or higher per-user permission on the project",
+     "status": 403,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   403,
+   {
+    "error": {
+     "code": "FORBIDDEN",
+     "message": "Creating a workspace requires 'write' or higher per-user permission on the project",
+     "status": 403,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   201,
+   {
+    "id": "<ws>",
+    "name": "alpha",
+    "description": "",
+    "vcs_repo_url": "",
+    "vcs_branch": "dev",
+    "opentofu_version": "v1.10.2",
+    "working_directory": "infra/vpc",
+    "tags": [
+     "t1",
+     "t2"
+    ],
+    "project_id": "P1-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "",
+    "organization_name": "",
+    "project_name": "",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   201,
+   {
+    "id": "<ws>",
+    "name": "beta",
+    "description": "",
+    "vcs_repo_url": "",
+    "vcs_branch": "main",
+    "opentofu_version": "1.11.5",
+    "working_directory": "",
+    "tags": [
+     "t1"
+    ],
+    "project_id": "P1-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "",
+    "organization_name": "",
+    "project_name": "",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "all",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   201,
+   {
+    "id": "<ws>",
+    "name": "gamma",
+    "description": "",
+    "vcs_repo_url": "",
+    "vcs_branch": "",
+    "opentofu_version": "latest",
+    "working_directory": "",
+    "tags": [],
+    "project_id": "P2-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "",
+    "organization_name": "",
+    "project_name": "",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   201,
+   {
+    "id": "<ws>",
+    "name": "alpha",
+    "description": "",
+    "vcs_repo_url": "",
+    "vcs_branch": "",
+    "opentofu_version": "1.11.5",
+    "working_directory": "",
+    "tags": [],
+    "project_id": "P2-<tag>",
+    "organization_id": "org2-<tag>",
+    "organization_slug": "",
+    "organization_name": "",
+    "project_name": "",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   409,
+   {
+    "error": {
+     "code": "CONFLICT",
+     "message": "Workspace 'alpha' already exists in organization",
+     "status": 409,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "<ws>",
+    "name": "alpha",
+    "description": "",
+    "vcs_repo_url": "",
+    "vcs_branch": "dev",
+    "opentofu_version": "v1.10.2",
+    "working_directory": "infra/vpc",
+    "tags": [
+     "t1",
+     "t2"
+    ],
+    "project_id": "P1-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "slug-org-<tag>",
+    "organization_name": "name org-<tag>",
+    "project_name": "P1-<tag>",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "<ws>",
+    "name": "alpha",
+    "description": "",
+    "vcs_repo_url": "",
+    "vcs_branch": "",
+    "opentofu_version": "1.11.5",
+    "working_directory": "",
+    "tags": [],
+    "project_id": "P2-<tag>",
+    "organization_id": "org2-<tag>",
+    "organization_slug": "slug-org2-<tag>",
+    "organization_name": "name org2-<tag>",
+    "project_name": "P2-<tag>",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   404,
+   {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "Workspace not found",
+     "status": 404,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": false,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "gamma",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "",
+      "opentofu_version": "latest",
+      "working_directory": "",
+      "tags": [],
+      "project_id": "P2-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P2-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "errored",
+      "latest_run": {
+       "id": "r5-<tag>",
+       "status": "errored",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 3,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": false,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 1,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 1,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": false,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "gamma",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "",
+      "opentofu_version": "latest",
+      "working_directory": "",
+      "tags": [],
+      "project_id": "P2-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P2-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "errored",
+      "latest_run": {
+       "id": "r5-<tag>",
+       "status": "errored",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 3,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "gamma",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "",
+      "opentofu_version": "latest",
+      "working_directory": "",
+      "tags": [],
+      "project_id": "P2-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P2-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "errored",
+      "latest_run": {
+       "id": "r5-<tag>",
+       "status": "errored",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 2,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "gamma",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "",
+      "opentofu_version": "latest",
+      "working_directory": "",
+      "tags": [],
+      "project_id": "P2-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P2-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "errored",
+      "latest_run": {
+       "id": "r5-<tag>",
+       "status": "errored",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 1,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 1,
+    "status_counts": {
+     "all": 1,
+     "locked": 1,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": false,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "gamma",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "",
+      "opentofu_version": "latest",
+      "working_directory": "",
+      "tags": [],
+      "project_id": "P2-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P2-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "errored",
+      "latest_run": {
+       "id": "r5-<tag>",
+       "status": "errored",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 3,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": false,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 2,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [],
+    "total": 0,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "gamma",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "",
+      "opentofu_version": "latest",
+      "working_directory": "",
+      "tags": [],
+      "project_id": "P2-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P2-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "errored",
+      "latest_run": {
+       "id": "r5-<tag>",
+       "status": "errored",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 1,
+    "status_counts": {
+     "all": 1,
+     "errored": 1,
+     "locked": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": false,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 3,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": false,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 3,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "locked": 2,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "query",
+        "limit"
+       ],
+       "msg": "Input should be greater than or equal to 1",
+       "type": "greater_than_equal"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "query",
+        "limit"
+       ],
+       "msg": "Input should be less than or equal to 100",
+       "type": "less_than_equal"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "query",
+        "offset"
+       ],
+       "msg": "Input should be greater than or equal to 0",
+       "type": "greater_than_equal"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "query",
+        "locked"
+       ],
+       "msg": "Input should be a valid boolean, unable to interpret input",
+       "type": "bool_parsing"
+      },
+      {
+       "loc": [
+        "query",
+        "limit"
+       ],
+       "msg": "Input should be a valid integer, unable to parse string as an integer",
+       "type": "int_parsing"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": true,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": false,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 2,
+    "status_counts": {
+     "all": 2,
+     "idle": 1,
+     "locked": 1,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [],
+    "total": 0,
+    "status_counts": {
+     "all": 0
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "workspaces": [
+     {
+      "id": "<ws>",
+      "name": "alpha",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "dev",
+      "opentofu_version": "v1.10.2",
+      "working_directory": "infra/vpc",
+      "tags": [
+       "t1",
+       "t2"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "planned",
+      "latest_run": {
+       "id": "r2-<tag>",
+       "status": "planned",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": null,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "beta",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "main",
+      "opentofu_version": "1.11.5",
+      "working_directory": "",
+      "tags": [
+       "t1"
+      ],
+      "project_id": "P1-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P1-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "all",
+      "plan_ai_summary_enabled": false,
+      "current_status": null,
+      "latest_run": null,
+      "locked": null,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     },
+     {
+      "id": "<ws>",
+      "name": "gamma",
+      "description": "",
+      "vcs_repo_url": "",
+      "vcs_branch": "",
+      "opentofu_version": "latest",
+      "working_directory": "",
+      "tags": [],
+      "project_id": "P2-<tag>",
+      "organization_id": "org-<tag>",
+      "organization_slug": "slug-org-<tag>",
+      "organization_name": "name org-<tag>",
+      "project_name": "P2-<tag>",
+      "oidc_role_arn": null,
+      "vcs_provider_id": null,
+      "approval_required": false,
+      "required_approvals": 1,
+      "auto_apply_mode": "disabled",
+      "plan_ai_summary_enabled": false,
+      "current_status": "errored",
+      "latest_run": {
+       "id": "r5-<tag>",
+       "status": "errored",
+       "operation": "plan",
+       "resources_to_add": 0,
+       "resources_to_change": 1,
+       "resources_to_destroy": 0,
+       "created_at": "<time>"
+      },
+      "locked": null,
+      "created_at": "<time>",
+      "updated_at": "<time>",
+      "deleted_at": null
+     }
+    ],
+    "total": 3,
+    "status_counts": {
+     "all": 3,
+     "errored": 1,
+     "idle": 1,
+     "planned": 1
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "<ws>",
+    "name": "alpha2",
+    "description": "new",
+    "vcs_repo_url": "",
+    "vcs_branch": "dev",
+    "opentofu_version": "v1.10.2",
+    "working_directory": "infra/vpc",
+    "tags": [
+     "x"
+    ],
+    "project_id": "P1-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "slug-org-<tag>",
+    "organization_name": "name org-<tag>",
+    "project_name": "P1-<tag>",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   409,
+   {
+    "error": {
+     "code": "CONFLICT",
+     "message": "Workspace 'beta' already exists in organization",
+     "status": 409,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   502,
+   {
+    "error": {
+     "code": "BAD_GATEWAY",
+     "message": "State Manager rename failed",
+     "status": 502,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "<ws>",
+    "name": "alpha2",
+    "description": "new",
+    "vcs_repo_url": "",
+    "vcs_branch": "dev",
+    "opentofu_version": "v1.10.2",
+    "working_directory": "infra/vpc",
+    "tags": [
+     "x"
+    ],
+    "project_id": "P1-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "slug-org-<tag>",
+    "organization_name": "name org-<tag>",
+    "project_name": "P1-<tag>",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "<ws>",
+    "name": "alpha2",
+    "description": "new",
+    "vcs_repo_url": "",
+    "vcs_branch": "dev",
+    "opentofu_version": "v1.10.2",
+    "working_directory": "infra/vpc",
+    "tags": [
+     "x"
+    ],
+    "project_id": "P1-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "slug-org-<tag>",
+    "organization_name": "name org-<tag>",
+    "project_name": "P1-<tag>",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": true,
+    "required_approvals": 2,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "name"
+       ],
+       "msg": "String should match pattern '^[A-Za-z0-9_-]{1,90}$'",
+       "type": "string_pattern_mismatch"
+      },
+      {
+       "loc": [
+        "body",
+        "opentofu_version"
+       ],
+       "msg": "Value error, OpenTofu 1.10 이상만 쓸 수 있습니다 (Run 의 상태 잠금이 S3 잠금 객체다).",
+       "type": "value_error"
+      },
+      {
+       "loc": [
+        "body",
+        "working_directory"
+       ],
+       "msg": "Value error, 작업 디렉토리는 저장소 안의 상대 경로로 적습니다 (예: aws/ops/vpc, . 과 .. 은 쓸 수 없습니다).",
+       "type": "value_error"
+      },
+      {
+       "loc": [
+        "body",
+        "required_approvals"
+       ],
+       "msg": "Input should be greater than or equal to 1",
+       "type": "greater_than_equal"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "<ws>",
+    "name": "alpha2",
+    "description": "new",
+    "vcs_repo_url": "",
+    "vcs_branch": "dev",
+    "opentofu_version": "v1.10.2",
+    "working_directory": "a/b",
+    "tags": [
+     "x"
+    ],
+    "project_id": "P2-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "slug-org-<tag>",
+    "organization_name": "name org-<tag>",
+    "project_name": "P2-<tag>",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": true,
+    "required_approvals": 2,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "<ws>",
+    "name": "alpha2",
+    "description": "new",
+    "vcs_repo_url": "",
+    "vcs_branch": "dev",
+    "opentofu_version": "v1.10.2",
+    "working_directory": "a/b",
+    "tags": [
+     "x"
+    ],
+    "project_id": "P2-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "slug-org-<tag>",
+    "organization_name": "name org-<tag>",
+    "project_name": "P2-<tag>",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": true,
+    "required_approvals": 2,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   404,
+   {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "Workspace not found",
+     "status": 404,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "<ws>",
+    "name": "alpha2",
+    "description": "new",
+    "vcs_repo_url": "",
+    "vcs_branch": "dev",
+    "opentofu_version": "v1.10.2",
+    "working_directory": "a/b",
+    "tags": [
+     "x"
+    ],
+    "project_id": "P2-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "slug-org-<tag>",
+    "organization_name": "name org-<tag>",
+    "project_name": "P2-<tag>",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": true,
+    "required_approvals": 2,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ],
+  [
+   204,
+   "",
+   "",
+   false
+  ],
+  [
+   404,
+   {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "Workspace not found",
+     "status": 404,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   404,
+   {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "Workspace not found",
+     "status": 404,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   201,
+   {
+    "id": "<ws>",
+    "name": "beta",
+    "description": "",
+    "vcs_repo_url": "",
+    "vcs_branch": "",
+    "opentofu_version": "1.11.5",
+    "working_directory": "",
+    "tags": [],
+    "project_id": "P1-<tag>",
+    "organization_id": "org-<tag>",
+    "organization_slug": "",
+    "organization_name": "",
+    "project_name": "",
+    "oidc_role_arn": null,
+    "vcs_provider_id": null,
+    "approval_required": false,
+    "required_approvals": 1,
+    "auto_apply_mode": "disabled",
+    "plan_ai_summary_enabled": false,
+    "current_status": null,
+    "latest_run": null,
+    "locked": null,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "deleted_at": null
+   },
+   "",
+   false
+  ]
+ ],
+ "state_calls": [
+  {
+   "rename": {
+    "workspace_id": "<ws>",
+    "old_org_name": "name org-<tag>",
+    "old_workspace_name": "alpha",
+    "new_org_name": "name org-<tag>",
+    "new_workspace_name": "alpha2"
+   }
+  },
+  {
+   "invalidate": "<ws>"
+  },
+  {
+   "rename": {
+    "workspace_id": "<ws>",
+    "old_org_name": "name org-<tag>",
+    "old_workspace_name": "alpha2",
+    "new_org_name": "name org-<tag>",
+    "new_workspace_name": "x-fail"
+   }
+  },
+  {
+   "rename": {
+    "workspace_id": "<ws>",
+    "old_org_name": "name org-<tag>",
+    "old_workspace_name": "alpha2",
+    "new_org_name": "name org-<tag>",
+    "new_workspace_name": null
+   }
+  },
+  {
+   "invalidate": "<ws>"
+  },
+  {
+   "invalidate": "<ws>"
+  }
+ ]
+}

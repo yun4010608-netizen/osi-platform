@@ -1,0 +1,14 @@
+# Run 은 사용자 코드라 자원 상한을 클러스터에서도 건다 (플랫폼의 동시 실행 수 설정과 별도로).
+# 넘으면 Job 의 Pod 가 만들어지지 않고 Run 은 실행 제한 시간 안에 실패로 끝난다.
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: runs
+  namespace: osi-runs
+spec:
+  hard:
+    pods: "20"
+    requests.cpu: "16"
+    requests.memory: 32Gi
+    limits.memory: 64Gi
+    secrets: "40"

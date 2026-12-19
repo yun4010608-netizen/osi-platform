@@ -1,0 +1,919 @@
+{
+ "reads": [
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r2-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "needs_confirmation",
+      "triggered_by": "api",
+      "started_at": null,
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": null,
+      "duration_seconds": null,
+      "plan_output": null,
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 2,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": null,
+      "cost_delta": null,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": null,
+      "created_by": "bob-<tag>",
+      "created_at": "<time>"
+     },
+     {
+      "id": "r1-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "completed",
+      "triggered_by": "api",
+      "started_at": "<time>",
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": "<time>",
+      "duration_seconds": 119,
+      "plan_output": "plan",
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": 10.0,
+      "cost_delta": -2.5,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": {
+       "b": 1,
+       "nested": {
+        "a": [
+         1,
+         2
+        ],
+        "z": 1
+       },
+       "commit_sha": "abc"
+      },
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 2
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r1-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "completed",
+      "triggered_by": "api",
+      "started_at": "<time>",
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": "<time>",
+      "duration_seconds": 119,
+      "plan_output": "plan",
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": 10.0,
+      "cost_delta": -2.5,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": {
+       "b": 1,
+       "nested": {
+        "a": [
+         1,
+         2
+        ],
+        "z": 1
+       },
+       "commit_sha": "abc"
+      },
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 1
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r3-<tag>",
+      "workspace_id": "W2-<tag>",
+      "workspace_name": "W2-<tag>",
+      "operation": "plan",
+      "status": "failed",
+      "triggered_by": "api",
+      "started_at": null,
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": null,
+      "duration_seconds": null,
+      "plan_output": null,
+      "apply_output": null,
+      "error_message": "boom",
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "failed",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": null,
+      "cost_delta": null,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": null,
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     },
+     {
+      "id": "r1-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "completed",
+      "triggered_by": "api",
+      "started_at": "<time>",
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": "<time>",
+      "duration_seconds": 119,
+      "plan_output": "plan",
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": 10.0,
+      "cost_delta": -2.5,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": {
+       "b": 1,
+       "nested": {
+        "a": [
+         1,
+         2
+        ],
+        "z": 1
+       },
+       "commit_sha": "abc"
+      },
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 2
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r4-<tag>",
+      "workspace_id": "WD-<tag>",
+      "workspace_name": "WD-<tag>",
+      "operation": "plan",
+      "status": "running",
+      "triggered_by": "api",
+      "started_at": null,
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": null,
+      "duration_seconds": null,
+      "plan_output": null,
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": null,
+      "cost_delta": null,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": null,
+      "created_by": "bob-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 1
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r1-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "completed",
+      "triggered_by": "api",
+      "started_at": "<time>",
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": "<time>",
+      "duration_seconds": 119,
+      "plan_output": "plan",
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": 10.0,
+      "cost_delta": -2.5,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": {
+       "b": 1,
+       "nested": {
+        "a": [
+         1,
+         2
+        ],
+        "z": 1
+       },
+       "commit_sha": "abc"
+      },
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 1
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r3-<tag>",
+      "workspace_id": "W2-<tag>",
+      "workspace_name": "W2-<tag>",
+      "operation": "plan",
+      "status": "failed",
+      "triggered_by": "api",
+      "started_at": null,
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": null,
+      "duration_seconds": null,
+      "plan_output": null,
+      "apply_output": null,
+      "error_message": "boom",
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "failed",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": null,
+      "cost_delta": null,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": null,
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     },
+     {
+      "id": "r1-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "completed",
+      "triggered_by": "api",
+      "started_at": "<time>",
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": "<time>",
+      "duration_seconds": 119,
+      "plan_output": "plan",
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": 10.0,
+      "cost_delta": -2.5,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": {
+       "b": 1,
+       "nested": {
+        "a": [
+         1,
+         2
+        ],
+        "z": 1
+       },
+       "commit_sha": "abc"
+      },
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 2
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r1-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "completed",
+      "triggered_by": "api",
+      "started_at": "<time>",
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": "<time>",
+      "duration_seconds": 119,
+      "plan_output": "plan",
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": 10.0,
+      "cost_delta": -2.5,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": {
+       "b": 1,
+       "nested": {
+        "a": [
+         1,
+         2
+        ],
+        "z": 1
+       },
+       "commit_sha": "abc"
+      },
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 2
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "query",
+        "limit"
+       ],
+       "msg": "Input should be greater than or equal to 1",
+       "type": "greater_than_equal"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "query",
+        "limit"
+       ],
+       "msg": "Input should be less than or equal to 200",
+       "type": "less_than_equal"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "query",
+        "offset"
+       ],
+       "msg": "Input should be greater than or equal to 0",
+       "type": "greater_than_equal"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r3-<tag>",
+      "workspace_id": "W2-<tag>",
+      "workspace_name": "W2-<tag>",
+      "operation": "plan",
+      "status": "failed",
+      "triggered_by": "api",
+      "started_at": null,
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": null,
+      "duration_seconds": null,
+      "plan_output": null,
+      "apply_output": null,
+      "error_message": "boom",
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "failed",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": null,
+      "cost_delta": null,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": null,
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     },
+     {
+      "id": "r1-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "completed",
+      "triggered_by": "api",
+      "started_at": "<time>",
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": "<time>",
+      "duration_seconds": 119,
+      "plan_output": "plan",
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": 10.0,
+      "cost_delta": -2.5,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": {
+       "b": 1,
+       "nested": {
+        "a": [
+         1,
+         2
+        ],
+        "z": 1
+       },
+       "commit_sha": "abc"
+      },
+      "created_by": "alice-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 2
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [
+     {
+      "id": "r4-<tag>",
+      "workspace_id": "WD-<tag>",
+      "workspace_name": "WD-<tag>",
+      "operation": "plan",
+      "status": "running",
+      "triggered_by": "api",
+      "started_at": null,
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": null,
+      "duration_seconds": null,
+      "plan_output": null,
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 0,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": null,
+      "cost_delta": null,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": null,
+      "created_by": "bob-<tag>",
+      "created_at": "<time>"
+     },
+     {
+      "id": "r2-<tag>",
+      "workspace_id": "W1-<tag>",
+      "workspace_name": "W1-<tag>",
+      "operation": "plan",
+      "status": "needs_confirmation",
+      "triggered_by": "api",
+      "started_at": null,
+      "plan_finished_at": null,
+      "apply_started_at": null,
+      "completed_at": null,
+      "duration_seconds": null,
+      "plan_output": null,
+      "apply_output": null,
+      "error_message": null,
+      "plan_ai_summary": null,
+      "plan_ai_summary_status": "none",
+      "plan_ai_summary_model": null,
+      "plan_ai_summary_generated_at": null,
+      "policy_status": "none",
+      "policy_result": null,
+      "resources_to_add": 2,
+      "resources_to_change": 0,
+      "resources_to_destroy": 0,
+      "estimated_monthly_cost": null,
+      "cost_delta": null,
+      "approval_status": "pending",
+      "state_version_id": null,
+      "lock_id": null,
+      "vcs_metadata": null,
+      "created_by": "bob-<tag>",
+      "created_at": "<time>"
+     }
+    ],
+    "total": 2
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "runs": [],
+    "total": 0
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "r1-<tag>",
+    "workspace_id": "W1-<tag>",
+    "workspace_name": null,
+    "operation": "plan",
+    "status": "completed",
+    "triggered_by": "api",
+    "started_at": "<time>",
+    "plan_finished_at": null,
+    "apply_started_at": null,
+    "completed_at": "<time>",
+    "duration_seconds": 119,
+    "plan_output": "plan",
+    "apply_output": null,
+    "error_message": null,
+    "plan_ai_summary": null,
+    "plan_ai_summary_status": "none",
+    "plan_ai_summary_model": null,
+    "plan_ai_summary_generated_at": null,
+    "policy_status": "none",
+    "policy_result": null,
+    "resources_to_add": 0,
+    "resources_to_change": 0,
+    "resources_to_destroy": 0,
+    "estimated_monthly_cost": 10.0,
+    "cost_delta": -2.5,
+    "approval_status": "pending",
+    "state_version_id": null,
+    "lock_id": null,
+    "vcs_metadata": {
+     "b": 1,
+     "nested": {
+      "a": [
+       1,
+       2
+      ],
+      "z": 1
+     },
+     "commit_sha": "abc"
+    },
+    "created_by": "alice-<tag>",
+    "created_at": "<time>"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "id": "r2-<tag>",
+    "workspace_id": "W1-<tag>",
+    "workspace_name": null,
+    "operation": "plan",
+    "status": "needs_confirmation",
+    "triggered_by": "api",
+    "started_at": null,
+    "plan_finished_at": null,
+    "apply_started_at": null,
+    "completed_at": null,
+    "duration_seconds": null,
+    "plan_output": null,
+    "apply_output": null,
+    "error_message": null,
+    "plan_ai_summary": null,
+    "plan_ai_summary_status": "none",
+    "plan_ai_summary_model": null,
+    "plan_ai_summary_generated_at": null,
+    "policy_status": "none",
+    "policy_result": null,
+    "resources_to_add": 2,
+    "resources_to_change": 0,
+    "resources_to_destroy": 0,
+    "estimated_monthly_cost": null,
+    "cost_delta": null,
+    "approval_status": "pending",
+    "state_version_id": null,
+    "lock_id": null,
+    "vcs_metadata": null,
+    "created_by": "bob-<tag>",
+    "created_at": "<time>"
+   },
+   "",
+   false
+  ],
+  [
+   404,
+   {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "Run not found",
+     "status": 404,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "approvals": [
+     {
+      "id": "a1-<tag>",
+      "run_id": "r2-<tag>",
+      "approver_id": "dave",
+      "approver_email": "dave",
+      "status": "rejected",
+      "comment": null,
+      "created_at": "<time>",
+      "responded_at": "<time>"
+     },
+     {
+      "id": "a2-<tag>",
+      "run_id": "r2-<tag>",
+      "approver_id": "carol",
+      "approver_email": "carol",
+      "status": "approved",
+      "comment": null,
+      "created_at": "<time>",
+      "responded_at": "<time>"
+     }
+    ]
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "approvals": []
+   },
+   "",
+   false
+  ],
+  [
+   404,
+   {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "Run not found",
+     "status": 404,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "active_runs": [],
+    "active_count": 0,
+    "total_queued": 0,
+    "max_concurrent": 10,
+    "workspace_queues": {},
+    "pending_workspaces": {}
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "active_runs": [
+     "rA-<tag>",
+     "rB-<tag>",
+     "rC-<tag>"
+    ],
+    "active_count": 3,
+    "total_queued": 0,
+    "max_concurrent": 10,
+    "workspace_queues": {
+     "W1-<tag>": [
+      "rA-<tag>",
+      "rC-<tag>"
+     ],
+     "W2-<tag>": [
+      "rB-<tag>"
+     ]
+    },
+    "pending_workspaces": {
+     "W1-<tag>": "r2-<tag>",
+     "W2-<tag>": "rB-<tag>"
+    }
+   },
+   "",
+   false
+  ]
+ ],
+ "active_reset": [
+  [
+   200,
+   {
+    "detail": "Active runs reset",
+    "removed_count": 2
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "detail": "Active runs reset",
+    "removed_count": 0
+   },
+   "",
+   false
+  ]
+ ]
+}

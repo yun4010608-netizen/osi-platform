@@ -1,0 +1,23 @@
+{
+ "iss": "http://127.0.0.1:8000",
+ "sub": "organization:o:project:p:workspace:w",
+ "aud": "aws",
+ "organization_id": "o",
+ "project_id": "p",
+ "workspace_id": "w",
+ "run_id": "r",
+ "https://aws.amazon.com/tags": {
+  "principal_tags": {
+   "osi-kind": [
+    "run"
+   ],
+   "osi-state-key": [
+    "o/p/w"
+   ]
+  },
+  "transitive_tag_keys": [
+   "osi-kind",
+   "osi-state-key"
+  ]
+ }
+}

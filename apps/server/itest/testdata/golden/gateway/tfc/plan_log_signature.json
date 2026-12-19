@@ -1,0 +1,134 @@
+[
+ [
+  [
+   401,
+   {
+    "detail": "인증 토큰이 필요합니다."
+   },
+   {
+    "content-type": "application/json",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   401,
+   {
+    "errors": [
+     {
+      "status": "401",
+      "title": "invalid or expired log URL"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   401,
+   {
+    "detail": "인증 토큰이 필요합니다."
+   },
+   {
+    "content-type": "application/json",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   401,
+   {
+    "errors": [
+     {
+      "status": "401",
+      "title": "invalid or expired log URL"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   401,
+   {
+    "detail": "인증 토큰이 필요합니다."
+   },
+   {
+    "content-type": "application/json",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ],
+ [
+  [
+   401,
+   {
+    "errors": [
+     {
+      "status": "401",
+      "title": "invalid or expired log URL"
+     }
+    ]
+   },
+   {
+    "content-type": "application/json",
+    "x-ratelimit-limit": "1000",
+    "content-security-policy": "script-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Origin"
+   },
+   0
+  ],
+  []
+ ]
+]

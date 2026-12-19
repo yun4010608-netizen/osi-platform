@@ -1,0 +1,13 @@
+[
+ "create pws-proj-<tag>-net-a https://example.com/o/r infra",
+ "create pws-proj-<tag>-net-c  ",
+ "delete pws-proj-<tag>-net-a",
+ "delete pws-proj-<tag>-net-c",
+ "state pws-proj-<tag>-net-a 38",
+ "state pws-proj-<tag>-net-c 38",
+ "state pws-proj-<tag>-net-c 38",
+ "trigger pws-proj-<tag>-net-a {\"file_trigger_enabled\": true, \"file_trigger_patterns\": [\"modules/\"]}",
+ "trigger pws-proj-<tag>-net-c {\"file_trigger_enabled\": true, \"file_trigger_patterns\": [\"**/*.tf\"]}",
+ "var pws-proj-<tag>-net-a TOKEN= sensitive=True",
+ "var pws-proj-<tag>-net-a region=ap-northeast-2 sensitive=False"
+]

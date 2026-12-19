@@ -1,0 +1,283 @@
+[
+ [
+  200,
+  {
+   "method": "POST",
+   "path": "/api/v1/runs/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "content-type": "application/json",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "operator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": {
+    "workspace_id": "w",
+    "operation": "plan"
+   }
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "POST",
+   "path": "/api/v1/runs/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "content-type": "application/json",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "operator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": {
+    "workspace_id": "w",
+    "operation": "plan",
+    "auto_apply": true
+   }
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "POST",
+   "path": "/api/v1/runs/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "content-type": "application/json",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "operator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": {
+    "operation": "destroy"
+   }
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "POST",
+   "path": "/api/v1/runs/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "content-type": "application/json",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "operator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": {
+    "workspace_id": null
+   }
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "POST",
+   "path": "/api/v1/runs/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "content-type": "application/json",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "operator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": []
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "POST",
+   "path": "/api/v1/runs/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "content-type": "application/json",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "operator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": "x"
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  403,
+  {
+   "detail": "프로젝트 생성 권한이 없습니다."
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "POST",
+   "path": "/api/v1/projects/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "content-type": "application/json",
+    "x-subject-admin-teams": "t",
+    "x-subject-roles": "viewer",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": {
+    "name": "p"
+   }
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "POST",
+   "path": "/api/v1/projects/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "content-type": "application/json",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "operator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": {
+    "name": "p"
+   }
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  403,
+  {
+   "detail": "프로젝트 생성 권한이 없습니다."
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ]
+]

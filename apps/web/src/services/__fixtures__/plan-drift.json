@@ -1,0 +1,147 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.13.1",
+  "resource_drift": [
+    {
+      "address": "local_file.readme",
+      "mode": "managed",
+      "type": "local_file",
+      "name": "readme",
+      "provider_name": "registry.opentofu.org/hashicorp/local",
+      "change": {
+        "actions": [
+          "delete"
+        ],
+        "before": {
+          "content": "hello",
+          "filename": "./out/readme.txt",
+          "file_permission": "0777",
+          "id": "aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d"
+        },
+        "after": null,
+        "after_unknown": {
+          "id": null
+        },
+        "before_sensitive": {
+          "sensitive_content": true
+        },
+        "after_sensitive": false
+      }
+    },
+    {
+      "address": "local_sensitive_file.token",
+      "mode": "managed",
+      "type": "local_sensitive_file",
+      "name": "token",
+      "provider_name": "registry.opentofu.org/hashicorp/local",
+      "change": {
+        "actions": [
+          "delete"
+        ],
+        "before": {
+          "content": "example-token",
+          "filename": "./out/token.txt",
+          "file_permission": "0700",
+          "id": "e943e8691d63b5483f1e9d78b3493d9297fab856"
+        },
+        "after": null,
+        "after_unknown": {
+          "id": null
+        },
+        "before_sensitive": {
+          "content": true,
+          "content_base64": true
+        },
+        "after_sensitive": false
+      }
+    }
+  ],
+  "resource_changes": [
+    {
+      "address": "local_file.kept",
+      "mode": "managed",
+      "type": "local_file",
+      "name": "kept",
+      "provider_name": "registry.opentofu.org/hashicorp/local",
+      "change": {
+        "actions": [
+          "no-op"
+        ],
+        "before": {
+          "content": "same",
+          "filename": "./out/kept.txt",
+          "file_permission": "0777",
+          "id": "ff3390557335ba88d37755e41514beb03bc499ec"
+        },
+        "after": {
+          "content": "same",
+          "filename": "./out/kept.txt",
+          "file_permission": "0777",
+          "id": "ff3390557335ba88d37755e41514beb03bc499ec"
+        },
+        "after_unknown": {
+          "id": null
+        },
+        "before_sensitive": {
+          "sensitive_content": true
+        },
+        "after_sensitive": {
+          "sensitive_content": true
+        }
+      }
+    },
+    {
+      "address": "local_file.readme",
+      "mode": "managed",
+      "type": "local_file",
+      "name": "readme",
+      "provider_name": "registry.opentofu.org/hashicorp/local",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "before": null,
+        "after": {
+          "content": "hello",
+          "filename": "./out/readme.txt",
+          "file_permission": "0777",
+          "id": null
+        },
+        "after_unknown": {
+          "id": true
+        },
+        "before_sensitive": false,
+        "after_sensitive": {
+          "sensitive_content": true
+        }
+      }
+    },
+    {
+      "address": "local_sensitive_file.token",
+      "mode": "managed",
+      "type": "local_sensitive_file",
+      "name": "token",
+      "provider_name": "registry.opentofu.org/hashicorp/local",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "before": null,
+        "after": {
+          "content": "example-token",
+          "filename": "./out/token.txt",
+          "file_permission": "0700",
+          "id": null
+        },
+        "after_unknown": {
+          "id": true
+        },
+        "before_sensitive": false,
+        "after_sensitive": {
+          "content": true,
+          "content_base64": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+[
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "organization"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "callback_url"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "organization"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "account_type"
+      ],
+      "msg": "Input should be 'Organization' or 'User'",
+      "type": "literal_error"
+     },
+     {
+      "loc": [
+       "body",
+       "callback_url"
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "organization"
+      ],
+      "msg": "String should have at most 255 characters",
+      "type": "string_too_long"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "manifest": "{\"name\": \"osi-platform-acme-<tag>\", \"url\": \"https://osi.example.com\", \"hook_attributes\": {\"url\": \"https://osi.example.com/api/v1/webhooks/github\", \"active\": false}, \"redirect_url\": \"https://osi.example.com/settings/vcs/callback\", \"callback_urls\": [\"https://osi.example.com/settings/vcs/callback\"], \"public\": false, \"default_permissions\": {\"contents\": \"read\", \"metadata\": \"read\", \"pull_requests\": \"write\", \"statuses\": \"write\"}, \"default_events\": [\"push\", \"pull_request\"]}",
+   "redirect_url": "https://github.com/organizations/acme-<tag>/settings/apps/new?state=<state>",
+   "state": "<state>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "manifest": "{\"name\": \"osi-platform-user-<tag>\", \"url\": \"http://u@localhost:3000\", \"hook_attributes\": {\"url\": \"http://u@localhost:3000/api/v1/webhooks/github\", \"active\": false}, \"redirect_url\": \"HTTP://u@localhost:3000/cb?x=1#y\", \"callback_urls\": [\"HTTP://u@localhost:3000/cb?x=1#y\"], \"public\": false, \"default_permissions\": {\"contents\": \"read\", \"metadata\": \"read\", \"pull_requests\": \"write\", \"statuses\": \"write\"}, \"default_events\": [\"push\", \"pull_request\"]}",
+   "redirect_url": "https://github.com/settings/apps/new?state=<state>",
+   "state": "<state>"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "manifest": "{\"name\": \"osi-platform-\\uc544\\uc8fc\\uc544\\uc8fc\\uc544\\uc8fc\\uc544\\uc8fc\\uc544\\uc8fc\\uc544\\uc8fc\\uae34\\uc870\\uc9c1\\uc774\\ub984-mf\", \"url\": \"mailto://\", \"hook_attributes\": {\"url\": \"mailto:///api/v1/webhooks/github\", \"active\": false}, \"redirect_url\": \"mailto:x\", \"callback_urls\": [\"mailto:x\"], \"public\": false, \"default_permissions\": {\"contents\": \"read\", \"metadata\": \"read\", \"pull_requests\": \"write\", \"statuses\": \"write\"}, \"default_events\": [\"push\", \"pull_request\"]}",
+   "redirect_url": "https://github.com/organizations/아주아주아주아주아주아주긴조직이름-<tag>/settings/apps/new?state=<state>",
+   "state": "<state>"
+  },
+  "",
+  false
+ ],
+ [
+  500,
+  {
+   "error": {
+    "code": "INTERNAL_ERROR",
+    "message": "An unexpected error occurred",
+    "status": 500,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "code"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "state"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "code"
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     },
+     {
+      "loc": [
+       "body",
+       "state"
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "success": false,
+   "provider_id": null,
+   "message": "유효하지 않거나 만료된 state입니다."
+  },
+  "",
+  false
+ ]
+]

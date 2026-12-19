@@ -1,0 +1,63 @@
+[
+ 201,
+ {
+  "run_id": "<run>",
+  "workspace_id": "W-<tag>",
+  "operation": "destroy",
+  "status": "<status>",
+  "queue_position": "<pos>",
+  "triggered_by": "ui",
+  "user_id": "alice",
+  "organization_id": "org-<tag>",
+  "project_id": "P-<tag>",
+  "created_at": "<time>",
+  "started_at": null,
+  "completed_at": null,
+  "error_message": "",
+  "plan_run_id": null,
+  "apply_run_id": null,
+  "target_resources": [
+   "module.net.aws_vpc.main"
+  ],
+  "auto_apply": true,
+  "vcs_metadata": {
+   "b": [
+    1,
+    {
+     "z": 2
+    }
+   ],
+   "commit_sha": "abc"
+  }
+ },
+ [
+  [
+   "operation",
+   "destroy"
+  ],
+  [
+   "organization_id",
+   "org-<tag>"
+  ],
+  [
+   "plan_run_id",
+   ""
+  ],
+  [
+   "project_id",
+   "P-<tag>"
+  ],
+  [
+   "target_resources",
+   "[\"module.net.aws_vpc.main\"]"
+  ],
+  [
+   "user_id",
+   "alice"
+  ],
+  [
+   "workspace_id",
+   "W-<tag>"
+  ]
+ ]
+]

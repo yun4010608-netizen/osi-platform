@@ -1,0 +1,453 @@
+[
+ [
+  "GET",
+  "/health",
+  200,
+  {
+   "status": "ok",
+   "service": "lock-manager",
+   "services": {}
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  200,
+  {
+   "locked": true,
+   "lock_info": {
+    "workspace_id": "<ws>",
+    "locked_by": "u1",
+    "locked_at": "<time>",
+    "expires_at": "<time>",
+    "run_id": "r1",
+    "operation": "plan"
+   },
+   "message": "잠금 획득 성공"
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  409,
+  {
+   "detail": {
+    "locked": false,
+    "lock_info": {
+     "workspace_id": "<ws>",
+     "locked_by": "u1",
+     "locked_at": "<time>",
+     "expires_at": "<time>",
+     "run_id": "r1",
+     "operation": "plan"
+    },
+    "message": "워크스페이스가 이미 잠겨 있습니다. 잠금 보유자: u1"
+   }
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  200,
+  {
+   "locked": true,
+   "lock_info": {
+    "workspace_id": "<ws>",
+    "locked_by": "u1",
+    "locked_at": "<time>",
+    "expires_at": "<time>",
+    "run_id": "r1",
+    "operation": "apply"
+   },
+   "message": "이 Run 이 이미 잠금을 쥐고 있습니다"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/locks/{ws}",
+  200,
+  {
+   "locked": true,
+   "lock_info": {
+    "workspace_id": "<ws>",
+    "locked_by": "u1",
+    "locked_at": "<time>",
+    "expires_at": "<time>",
+    "run_id": "r1",
+    "operation": "apply"
+   },
+   "message": "잠금 상태: 잠김"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/locks",
+  200,
+  [
+   {
+    "workspace_id": "<ws>",
+    "locked_by": "u1",
+    "locked_at": "<time>",
+    "expires_at": "<time>",
+    "run_id": "r1",
+    "operation": "apply"
+   }
+  ],
+  null
+ ],
+ [
+  "DELETE",
+  "/api/v1/locks/{ws}/lock",
+  403,
+  {
+   "detail": {
+    "locked": true,
+    "lock_info": {
+     "workspace_id": "<ws>",
+     "locked_by": "u1",
+     "locked_at": "<time>",
+     "expires_at": "<time>",
+     "run_id": "r1",
+     "operation": "apply"
+    },
+    "message": "잠금 해제 권한이 없습니다. 잠금 보유자: u1"
+   }
+  },
+  null
+ ],
+ [
+  "DELETE",
+  "/api/v1/locks/{ws}/lock",
+  403,
+  {
+   "detail": {
+    "locked": true,
+    "lock_info": {
+     "workspace_id": "<ws>",
+     "locked_by": "u1",
+     "locked_at": "<time>",
+     "expires_at": "<time>",
+     "run_id": "r1",
+     "operation": "apply"
+    },
+    "message": "잠금 해제 권한이 없습니다. 잠금 보유자: u1"
+   }
+  },
+  null
+ ],
+ [
+  "DELETE",
+  "/api/v1/locks/{ws}/lock",
+  400,
+  {
+   "detail": "run_id 또는 user_id 가 필요합니다."
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock/transfer",
+  409,
+  {
+   "detail": {
+    "locked": false,
+    "lock_info": {
+     "workspace_id": "<ws>",
+     "locked_by": "u1",
+     "locked_at": "<time>",
+     "expires_at": "<time>",
+     "run_id": "r1",
+     "operation": "apply"
+    },
+    "message": "넘길 잠금이 없습니다 (그 Run 이 쥔 잠금이 아님)"
+   }
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock/transfer",
+  200,
+  {
+   "locked": true,
+   "lock_info": {
+    "workspace_id": "<ws>",
+    "locked_by": "u3",
+    "locked_at": "<time>",
+    "expires_at": "<time>",
+    "run_id": "r3",
+    "operation": "apply"
+   },
+   "message": "잠금을 넘겼습니다"
+  },
+  null
+ ],
+ [
+  "DELETE",
+  "/api/v1/locks/{ws}/lock",
+  200,
+  {
+   "locked": false,
+   "lock_info": null,
+   "message": "잠금 해제 성공"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/locks/{ws}",
+  200,
+  {
+   "locked": false,
+   "lock_info": null,
+   "message": "잠금 상태: 해제됨"
+  },
+  null
+ ],
+ [
+  "DELETE",
+  "/api/v1/locks/{ws}-none/lock",
+  200,
+  {
+   "locked": false,
+   "lock_info": null,
+   "message": "잠금이 존재하지 않습니다."
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}-none/force-unlock",
+  200,
+  {
+   "locked": false,
+   "lock_info": null,
+   "message": "잠금이 존재하지 않습니다."
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}-2/lock",
+  200,
+  {
+   "locked": true,
+   "lock_info": {
+    "workspace_id": "<ws>-2",
+    "locked_by": "u1",
+    "locked_at": "<time>",
+    "expires_at": "<time>",
+    "run_id": "r1",
+    "operation": "plan"
+   },
+   "message": "잠금 획득 성공"
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}-2/force-unlock",
+  200,
+  {
+   "locked": false,
+   "lock_info": null,
+   "message": "강제 잠금 해제 완료"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/locks/{ws}-2",
+  200,
+  {
+   "locked": false,
+   "lock_info": null,
+   "message": "잠금 상태: 해제됨"
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "user_id"
+     ],
+     "msg": "Field required",
+     "input": {
+      "run_id": "r1"
+     }
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "user_id"
+     ],
+     "msg": "Field required",
+     "input": {}
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "run_id"
+     ],
+     "msg": "Field required",
+     "input": {}
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  422,
+  {
+   "detail": [
+    {
+     "type": "string_type",
+     "loc": [
+      "body",
+      "user_id"
+     ],
+     "msg": "Input should be a valid string",
+     "input": 5
+    },
+    {
+     "type": "string_type",
+     "loc": [
+      "body",
+      "run_id"
+     ],
+     "msg": "Input should be a valid string",
+     "input": null
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body"
+     ],
+     "msg": "Field required",
+     "input": null
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  422,
+  {
+   "detail": [
+    {
+     "type": "model_attributes_type",
+     "loc": [
+      "body"
+     ],
+     "msg": "Input should be a valid dictionary or object to extract fields from",
+     "input": [
+      1
+     ]
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock",
+  422,
+  {
+   "detail": [
+    {
+     "type": "model_attributes_type",
+     "loc": [
+      "body"
+     ],
+     "msg": "Input should be a valid dictionary or object to extract fields from",
+     "input": "{\"user_id\":\"u\",\"run_id\":\"r\"}"
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "POST",
+  "/api/v1/locks/{ws}/lock/transfer",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "from_run_id"
+     ],
+     "msg": "Field required",
+     "input": {
+      "to_run_id": "y"
+     }
+    }
+   ]
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/nope",
+  404,
+  {
+   "detail": "Not Found"
+  },
+  null
+ ],
+ [
+  "PUT",
+  "/api/v1/locks/{ws}/lock",
+  405,
+  {
+   "detail": "Method Not Allowed"
+  },
+  null
+ ],
+ [
+  "GET",
+  "/api/v1/locks/",
+  307,
+  "",
+  "/api/v1/locks"
+ ]
+]

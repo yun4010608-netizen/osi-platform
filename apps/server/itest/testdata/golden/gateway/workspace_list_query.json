@@ -1,0 +1,140 @@
+[
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/workspaces/",
+   "query": "",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "administrator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "5000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/workspaces/",
+   "query": "limit=5&offset=1&locked=true",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "administrator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "5000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  422,
+  {
+   "detail": [
+    {
+     "type": "int_parsing",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be a valid integer, unable to parse string as an integer",
+     "input": "x"
+    }
+   ]
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "5000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  422,
+  {
+   "detail": [
+    {
+     "type": "bool_parsing",
+     "loc": [
+      "query",
+      "locked"
+     ],
+     "msg": "Input should be a valid boolean, unable to interpret input",
+     "input": "maybe"
+    }
+   ]
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "5000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "method": "GET",
+   "path": "/api/v1/workspaces/",
+   "query": "name=%ED%95%9C&tag=a",
+   "headers": {
+    "authorization": "Bearer <jwt>",
+    "x-subject-admin-teams": "",
+    "x-subject-roles": "administrator",
+    "x-subject-teams": "",
+    "x-subject-user": "admin"
+   },
+   "body": null
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "x-ratelimit-limit": "5000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ]
+]

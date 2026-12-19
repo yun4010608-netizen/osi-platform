@@ -1,0 +1,130 @@
+[
+ {
+  "name": "text_plan",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "text_no_changes",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n\nNo changes. Your infrastructure matches the configuration.\n"
+ },
+ {
+  "name": "text_unicode",
+  "stdout": "  #　aws_s3_bucket.a will be created\r\n Plan: ١٢ to add, 0 to change, ３ to destroy.done"
+ },
+ {
+  "name": "text_only_outputs",
+  "stdout": "Changes to Outputs:\n  ~ x = 1 -> 2\n"
+ },
+ {
+  "name": "not_plan",
+  "stdout": "Error: something failed\n  on main.tf line 1\n"
+ },
+ {
+  "name": "empty",
+  "stdout": ""
+ },
+ {
+  "name": "json_full",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\n  \"format_version\": \"1.2\",\n  \"resource_changes\": [\n    {\n      \"address\": \"aws_s3_bucket.logs\",\n      \"type\": \"aws_s3_bucket\",\n      \"name\": \"logs\",\n      \"change\": {\n        \"actions\": [\n          \"create\"\n        ],\n        \"before\": null,\n        \"after\": {\n          \"bucket\": \"logs\",\n          \"tags\": {\n            \"a\": \"1\"\n          },\n          \"arn\": null\n        },\n        \"after_unknown\": {\n          \"arn\": true,\n          \"id\": true\n        },\n        \"after_sensitive\": {\n          \"tags\": {\n            \"a\": true\n          }\n        }\n      }\n    },\n    {\n      \"address\": \"aws_instance.web\",\n      \"type\": \"aws_instance\",\n      \"name\": \"web\",\n      \"change\": {\n        \"actions\": [\n          \"update\"\n        ],\n        \"before\": {\n          \"type\": \"t3.micro\",\n          \"count\": 1,\n          \"flag\": true,\n          \"ratio\": 0.5,\n          \"big\": 12345678901234567890123,\n          \"가\": \"x\",\n          \"b\": [\n            1,\n            2\n          ]\n        },\n        \"after\": {\n          \"type\": \"t3.small\",\n          \"count\": 1.0,\n          \"flag\": 1,\n          \"ratio\": 0.5,\n          \"big\": 1.2345678901234568e+22,\n          \"가\": \"y\",\n          \"b\": [\n            1,\n            2.0\n          ]\n        },\n        \"before_sensitive\": false,\n        \"after_sensitive\": {\n          \"b\": [\n            false,\n            false\n          ]\n        }\n      }\n    },\n    {\n      \"address\": \"aws_subnet.a[\\\"k 1\\\"]\",\n      \"type\": \"aws_subnet\",\n      \"name\": \"a[\\\"k 1\\\"]\",\n      \"change\": {\n        \"actions\": [\n          \"delete\",\n          \"create\"\n        ],\n        \"before\": {\n          \"cidr\": \"10.0.0.0/24\"\n        },\n        \"after\": {\n          \"cidr\": \"10.0.1.0/24\"\n        }\n      }\n    },\n    {\n      \"address\": \"aws_subnet.b\",\n      \"type\": \"aws_subnet\",\n      \"name\": \"b\",\n      \"change\": {\n        \"actions\": [\n          \"create\",\n          \"delete\"\n        ],\n        \"before\": {\n          \"x\": 1\n        },\n        \"after\": {\n          \"x\": 1\n        },\n        \"after_unknown\": {\n          \"x\": false\n        }\n      }\n    },\n    {\n      \"address\": \"aws_iam_role.old\",\n      \"type\": \"aws_iam_role\",\n      \"name\": \"old\",\n      \"change\": {\n        \"actions\": [\n          \"delete\"\n        ],\n        \"before\": {\n          \"name\": \"old\",\n          \"secret\": \"s\"\n        },\n        \"after\": null,\n        \"before_sensitive\": true\n      }\n    },\n    {\n      \"address\": \"data.aws_ami.x\",\n      \"type\": \"data.aws_ami\",\n      \"name\": \"x\",\n      \"change\": {\n        \"actions\": [\n          \"read\"\n        ],\n        \"before\": null,\n        \"after\": {\n          \"id\": \"ami\"\n        }\n      }\n    },\n    {\n      \"address\": \"aws_vpc.main\",\n      \"type\": \"aws_vpc\",\n      \"name\": \"main\",\n      \"change\": {\n        \"actions\": [\n          \"no-op\"\n        ],\n        \"before\": {\n          \"id\": \"v\"\n        },\n        \"after\": {\n          \"id\": \"v\"\n        }\n      }\n    },\n    {\n      \"address\": \"aws_lb.weird\",\n      \"type\": \"aws_lb\",\n      \"name\": \"weird\",\n      \"change\": {\n        \"actions\": [\n          \"update\",\n          \"noop\"\n        ],\n        \"before\": {\n          \"a\": {\n            \"x\": [\n              1,\n              {\n                \"y\": null\n              }\n            ]\n          }\n        },\n        \"after\": {\n          \"a\": {\n            \"x\": [\n              1,\n              {\n                \"y\": null\n              }\n            ]\n          },\n          \"z\": 1e+16\n        }\n      }\n    }\n  ],\n  \"output_changes\": {\n    \"url\": {\n      \"actions\": [\n        \"no-op\"\n      ]\n    },\n    \"arn\": {\n      \"actions\": [\n        \"create\"\n      ]\n    }\n  }\n}\n___PLAN_JSON_END___\n"
+ },
+ {
+  "name": "json_outputs_only",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [], \"output_changes\": {\"u\": {\"actions\": [\"update\"]}}}\n___PLAN_JSON_END___\n"
+ },
+ {
+  "name": "json_all_noop",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"aws_vpc.main\", \"type\": \"aws_vpc\", \"name\": \"main\", \"change\": {\"actions\": [\"no-op\"], \"before\": null, \"after\": null}}]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_empty_object",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_broken",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{not json\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_no_end",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": []}\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_empty_block",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n \n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_marker_first",
+  "stdout": "___PLAN_JSON_START___{\"resource_changes\":[{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"create\"], \"before\": null, \"after\": null}}]}___PLAN_JSON_END___"
+ },
+ {
+  "name": "json_plan_is_list",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n[1, 2]\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_resource_changes_dict",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": {\"a\": 1}}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_resource_changes_string",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": \"ab\"}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_resource_changes_null_with_outputs",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": null, \"output_changes\": {\"u\": {\"actions\": [\"create\"]}}}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_change_null",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"change\": null}]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_before_list",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": [1], \"after\": {\"x\": 1}}}]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_before_false",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": false, \"after\": {\"x\": 1}}}]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_after_unknown_list",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": {\"x\": 1}, \"after\": {\"x\": 2}, \"after_unknown\": [1]}}]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_after_unknown_list_no_keys",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": {}, \"after\": {}, \"after_unknown\": [1]}}]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_actions_dict_replace",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": {\"delete\": 1, \"create\": 2}, \"before\": {\"x\": 1}, \"after\": {\"x\": 2}}}]}\n___PLAN_JSON_END___\n"
+ },
+ {
+  "name": "json_actions_string",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": \"create\", \"before\": {\"x\": 1}, \"after\": {\"x\": 1}}}]}\n___PLAN_JSON_END___\n"
+ },
+ {
+  "name": "json_actions_unhashable",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [[\"create\"]], \"before\": {}, \"after\": {}}}]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_actions_number",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": 5, \"before\": {}, \"after\": {}}}]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_actions_missing",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": 7, \"type\": null, \"change\": {\"before\": {\"a\": true}, \"after\": {\"a\": 1}}}]}\n___PLAN_JSON_END___\n"
+ },
+ {
+  "name": "json_outputs_list",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [], \"output_changes\": [1]}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_output_change_not_dict",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"output_changes\": {\"u\": \"x\"}}\n___PLAN_JSON_END___\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n"
+ },
+ {
+  "name": "json_duplicate_keys",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [], \"resource_changes\": [{\"address\": \"a.b\", \"change\": {\"actions\": [\"create\"], \"after\": {\"k\": 1, \"k\": 2}}}]}\n___PLAN_JSON_END___\n"
+ },
+ {
+  "name": "json_nested_sensitive",
+  "stdout": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n___PLAN_JSON_START___\n{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": {\"m\": {\"p\": \"1\"}, \"q\": [1]}, \"after\": {\"m\": {\"p\": \"2\"}, \"q\": [2]}, \"before_sensitive\": {\"m\": {\"p\": true}}, \"after_sensitive\": {\"q\": [false, [true]]}}}]}\n___PLAN_JSON_END___\n"
+ }
+]

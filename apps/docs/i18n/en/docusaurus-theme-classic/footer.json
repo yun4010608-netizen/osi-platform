@@ -1,0 +1,10 @@
+{
+  "copyright": {
+    "message": "OSI Platform · Apache-2.0 · beta v0.x",
+    "description": "The footer copyright"
+  },
+  "link.item.label.오픈소스 고지": {
+    "message": "Third-party notices",
+    "description": "The label of footer link with label=오픈소스 고지 linking to pathname:///THIRD-PARTY-NOTICES.txt"
+  }
+}

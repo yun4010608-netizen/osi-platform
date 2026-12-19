@@ -1,0 +1,187 @@
+# kind 검증용 의존 서비스. compose 와 같은 개발용 이미지·계정이고 데이터는 emptyDir 라 Pod 가 바뀌면 사라진다.
+# 운영은 RDS·ElastiCache·Amazon MQ·S3·DynamoDB 를 쓴다 (overlays/eks).
+# enableServiceLinks: false — Service 이름으로 만든 환경 변수(MOTO_PORT=tcp://…)를 moto 가 포트로 읽고 죽는다.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: osi-deps
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mysql
+  namespace: osi-deps
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: mysql
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: mysql
+    spec:
+      enableServiceLinks: false
+      containers:
+        - name: mysql
+          image: mysql:8.4.13@sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: MYSQL_ROOT_PASSWORD
+              value: password
+            - name: MYSQL_DATABASE
+              value: osi_platform
+          ports:
+            - containerPort: 3306
+          readinessProbe:
+            exec:
+              command: ["mysql", "-h", "127.0.0.1", "-uroot", "-ppassword", "-e", "select 1"]
+            periodSeconds: 5
+            failureThreshold: 60
+          volumeMounts:
+            - name: data
+              mountPath: /var/lib/mysql
+      volumes:
+        - name: data
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mysql
+  namespace: osi-deps
+spec:
+  selector:
+    app.kubernetes.io/name: mysql
+  ports:
+    - port: 3306
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: redis
+  namespace: osi-deps
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: redis
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: redis
+    spec:
+      enableServiceLinks: false
+      containers:
+        - name: redis
+          # Valkey (BSD-3-Clause, Redis 프로토콜). compose 와 같은 이미지
+          image: valkey/valkey:9.1.2-alpine3.24@sha256:48332870af354a799964c0012ae1194a0bf2bf894eb508f945810596dc2d8d11
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 6379
+          readinessProbe:
+            exec:
+              command: ["valkey-cli", "ping"]
+            periodSeconds: 5
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: redis
+  namespace: osi-deps
+spec:
+  selector:
+    app.kubernetes.io/name: redis
+  ports:
+    - port: 6379
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rabbitmq
+  namespace: osi-deps
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: rabbitmq
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: rabbitmq
+    spec:
+      enableServiceLinks: false
+      containers:
+        - name: rabbitmq
+          image: rabbitmq:3.13-management
+          imagePullPolicy: IfNotPresent
+          env:
+            # guest 는 기본적으로 localhost 에서만 된다. 개발용으로 다른 Pod 에서도 쓰게 한다.
+            - name: RABBITMQ_DEFAULT_USER
+              value: osi
+            - name: RABBITMQ_DEFAULT_PASS
+              value: osi-dev-only
+          ports:
+            - containerPort: 5672
+          readinessProbe:
+            exec:
+              # 서버가 쿠키를 만든 뒤에만: 먼저 돌면 root 소유 쿠키를 만들어 서버가 못 읽는다 (docs/troubleshooting.md T-18)
+              command: ["sh", "-c", "test -f /var/lib/rabbitmq/.erlang.cookie && rabbitmq-diagnostics -q ping"]
+            periodSeconds: 10
+            timeoutSeconds: 10
+            failureThreshold: 30
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: rabbitmq
+  namespace: osi-deps
+spec:
+  selector:
+    app.kubernetes.io/name: rabbitmq
+  ports:
+    - port: 5672
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: moto
+  namespace: osi-deps
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: moto
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: moto
+    spec:
+      enableServiceLinks: false
+      containers:
+        - name: moto
+          image: motoserver/moto:5.0.28
+          imagePullPolicy: IfNotPresent
+          env:
+            # 주소 moto.osi-deps.svc 의 첫 칸을 버킷 이름(virtual-host 방식)으로 읽지 않게 한다
+            - name: S3_IGNORE_SUBDOMAIN_BUCKETNAME
+              value: "true"
+          ports:
+            - containerPort: 5000
+          readinessProbe:
+            tcpSocket:
+              port: 5000
+            periodSeconds: 5
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: moto
+  namespace: osi-deps
+spec:
+  selector:
+    app.kubernetes.io/name: moto
+  ports:
+    - port: 5000

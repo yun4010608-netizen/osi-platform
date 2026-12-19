@@ -1,0 +1,229 @@
+# OSI Platform 로컬 실행
+#
+#   의존 서비스만:  docker compose -f deploy/compose/docker-compose.yml up -d
+#   전체(서버 2대+lb+웹):  docker compose -f deploy/compose/docker-compose.yml --profile app up -d --build
+#   서버 한 대 재시작:  docker compose -f deploy/compose/docker-compose.yml restart server-1
+#     (드레인: 새 Run 을 받지 않고 진행 중 Run 을 기다린 뒤 내린다. 그 사이 lb 가 server-2 로 보낸다.)
+#
+# AWS(S3, DynamoDB)는 moto 서버로 흉내 낸다. 실제 AWS를 쓰려면 osi.env 의 AWS_ENDPOINT_URL 을 지운다.
+#
+# 데이터(MySQL·Redis·RabbitMQ)는 호스트 디렉터리에 둔다: 컨테이너를 지우거나 docker compose down -v,
+# Docker VM 을 초기화해도 남는다. 위치는 OSI_DATA_DIR (기본 ~/.local/share/osi-platform). 처음 한 번 만든다:
+#   mkdir -p ~/.local/share/osi-platform/{mysql,redis,rabbitmq}
+# 디렉터리가 없으면 시작하지 않는다 (빈 디렉터리를 새로 만들어 빈 DB 로 뜨는 일을 막는다).
+# named volume(mysql-data)을 쓰던 설치본은 deploy/compose/move-data-to-host.sh 로 옮긴다.
+name: osi-platform
+
+x-server: &server
+  profiles: [app]
+  # 기동 실패(의존 서비스가 끝내 준비되지 않음)나 비정상 종료 뒤 다시 띄운다. docker stop · 드레인 종료에는 다시 뜨지 않는다.
+  restart: unless-stopped
+  image: osi-platform/server:dev
+  env_file: [osi.env]
+  environment:
+    # 로컬 기준으로 점검한다 (운영 기본값은 production: TLS 필수, moto 금지, k8s 런타임).
+    OSI_ENV: local
+    # 컨테이너 안에서는 의존 서비스를 서비스 이름으로 찾는다.
+    AUTH_MYSQL_HOST: mysql
+    WS_MYSQL_HOST: mysql
+    EXEC_MYSQL_HOST: mysql
+    SECRET_MYSQL_HOST: mysql
+    GATEWAY_REDIS_URL: redis://redis:6379
+    AUTH_REDIS_URL: redis://redis:6379
+    WS_REDIS_URL: redis://redis:6379/0
+    EXEC_REDIS_URL: redis://redis:6379/0
+    STATE_REDIS_URL: redis://redis:6379/0
+    WS_RABBITMQ_HOST: rabbitmq
+    EXEC_RABBITMQ_HOST: rabbitmq
+    RABBITMQ_HOST: rabbitmq
+    AWS_ENDPOINT_URL: http://aws:5000
+    # 컨테이너 안에서는 모든 인터페이스에 연다. 호스트에는 lb 만 127.0.0.1 로 연다.
+    OSI_HOST: 0.0.0.0
+    # 서버 포트는 호스트에 열지 않고 lb 만 접근하므로 lb 가 넣은 X-Forwarded-* 를 믿는다.
+    OSI_FORWARDED_ALLOW_IPS: "*"
+    # 종료 신호를 받으면 새 Run 을 받지 않고 진행 중 Run 을 이 시간까지 기다린다.
+    OSI_DRAIN_SECONDS: "300"
+  # 드레인 시간 + 서비스 종료 여유. 이보다 짧으면 docker 가 SIGKILL 로 끊는다.
+  stop_grace_period: 360s
+  healthcheck:
+    # 드레인 중에는 /health 가 503 이라 unhealthy 가 된다.
+    test: ["CMD", "osi", "healthcheck"]  # 서버 /health 가 3초 안에 2xx
+    interval: 5s
+    timeout: 5s
+    retries: 3
+    start_period: 60s
+  # 로컬에서는 EXEC_RUNTIME_MODE=docker 로 Run 컨테이너를 띄우므로 docker 소켓이 필요하다.
+  # 소켓 접근은 호스트 root 와 같은 권한이다. 이미지 기본 사용자(10001)를 여기서만 root 로 바꾼다.
+  # k8s 배포(EXEC_RUNTIME_MODE=k8s)는 소켓 없이 비특권 사용자로 실행한다.
+  user: "0:0"
+  # 운영과 같은 조건: 루트 파일시스템 읽기 전용, /tmp 만 쓰기 가능.
+  read_only: true
+  tmpfs: [/tmp]
+  volumes:
+    - /var/run/docker.sock:/var/run/docker.sock
+  depends_on:
+    mysql: {condition: service_healthy}
+    redis: {condition: service_healthy}
+    rabbitmq: {condition: service_healthy}
+    aws: {condition: service_started}
+    # 서버는 스키마를 바꾸지 않고 버전만 확인한다. 스키마는 migrate 가 먼저 올린다.
+    migrate: {condition: service_completed_successfully}
+    # moto 에 상태 버킷·잠금 테이블을 만든다 (실제 AWS 모드에서도 돌지만 moto 만 건드린다)
+    aws-init: {condition: service_completed_successfully}
+
+x-web: &web
+  profiles: [app]
+  image: osi-platform/web:dev
+  healthcheck:
+    test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/"]
+    interval: 5s
+    timeout: 3s
+    retries: 3
+    start_period: 10s
+
+services:
+  mysql:
+    # 공식 mysql 8.4 LTS 에서 쓰지 않는 부속(gosu·MySQL Shell, CRITICAL 취약점)을 뺀 이미지. mysql 사용자로 돈다.
+    # 이미지가 없으면 compose 가 빌드한다. 8.0 데이터 디렉터리는 처음 뜰 때 8.4 로 바뀐다 (되돌릴 수 없다,
+    # docs/database-migrations.md 「MySQL 8.0 → 8.4」).
+    image: osi-platform/mysql:8.4.13
+    build:
+      context: ../docker
+      dockerfile: mysql.Dockerfile
+    # lower_case_table_names 는 초기화 때만 정할 수 있다. macOS 기본 파일 시스템은 대소문자를 가리지 않아 MySQL 이
+    # 스스로 2 를 고르므로, 어느 호스트에서든 같게 1 로 둔다 (InnoDB 는 모든 플랫폼에서 1 권장, 테이블 이름은 모두 소문자).
+    command: ["--lower-case-table-names=1"]
+    environment:
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: osi_platform
+    ports: ["127.0.0.1:3306:3306"]
+    volumes:
+      - type: bind
+        source: ${OSI_DATA_DIR:-${HOME}/.local/share/osi-platform}/mysql
+        target: /var/lib/mysql
+        bind: {create_host_path: false}
+    # 기본 10초면 InnoDB 가 깨끗이 내려가기 전에 SIGKILL 된다
+    stop_grace_period: 120s
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-ppassword"]
+      interval: 5s
+      retries: 30
+
+  # Valkey (BSD-3-Clause). Redis 7.4 부터는 RSALv2/SSPLv1 이다 (docs/licenses.md). 프로토콜·명령·redis:// 주소는 같아
+  # 서비스 이름·데이터 디렉터리는 redis 그대로 둔다.
+  redis:
+    image: valkey/valkey:9.1.2-alpine3.24@sha256:48332870af354a799964c0012ae1194a0bf2bf894eb508f945810596dc2d8d11
+    # 폐기한 토큰 목록(token_blacklist)이 들어 있다. 잃으면 로그아웃·폐기한 토큰이 만료 전까지 다시 유효해진다.
+    # --rdb-version-check relaxed: Redis 7.4 가 남긴 AOF 기본 파일(RDB 형식 12)을 읽는다. 없으면
+    # "Can't handle RDB format version 12" 로 뜨지 않는다 (2026-10-26 실제 데이터로 확인, 키 121개 그대로).
+    command: ["valkey-server", "--appendonly", "yes", "--rdb-version-check", "relaxed"]
+    ports: ["127.0.0.1:6379:6379"]
+    volumes:
+      - type: bind
+        source: ${OSI_DATA_DIR:-${HOME}/.local/share/osi-platform}/redis
+        target: /data
+        bind: {create_host_path: false}
+    stop_grace_period: 30s
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      interval: 5s
+      retries: 30
+
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    # 데이터는 노드 이름(rabbit@<호스트 이름>)에 묶인다. 다시 만들어도 같은 이름이 되게 고정한다.
+    # Run 큐는 durable, 메시지는 persistent 라 재시작해도 대기 중인 Run 이 남는다.
+    hostname: rabbitmq
+    ports: ["127.0.0.1:5672:5672", "127.0.0.1:15672:15672"]
+    volumes:
+      - type: bind
+        source: ${OSI_DATA_DIR:-${HOME}/.local/share/osi-platform}/rabbitmq
+        target: /var/lib/rabbitmq
+        bind: {create_host_path: false}
+    stop_grace_period: 60s
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      retries: 30
+
+  aws:
+    image: motoserver/moto:5.0.28
+    ports: ["127.0.0.1:5050:5000"]
+
+  # moto 는 데이터를 메모리에만 둔다: compose up 할 때마다 상태 버킷·잠금 테이블을 만든다 (이미 있으면 그대로).
+  # moto 만 따로 다시 띄웠으면: docker compose -f deploy/compose/docker-compose.yml up -d aws-init
+  # 스크립트 하나가 아니라 디렉터리를 마운트한다 (VM 파일 공유에서 파일 단위 마운트는 사라질 수 있다).
+  aws-init:
+    image: motoserver/moto:5.0.28
+    entrypoint: ["python", "/scripts/seed_local_aws.py", "--endpoint", "http://aws:5000"]
+    volumes:
+      - ./aws-init:/scripts:ro
+    restart: on-failure:5
+    depends_on:
+      aws: {condition: service_started}
+
+  # 배포 단계의 스키마 마이그레이션 (한 번 돌고 끝난다). 새 버전으로 바꿀 때:
+  #   docker compose ... build server-1 && docker compose ... run --rm migrate
+  #   그다음 서버를 한 대씩 교체한다 (README).
+  migrate:
+    profiles: [app]
+    image: osi-platform/server:dev
+    pull_policy: never
+    env_file: [osi.env]
+    environment:
+      OSI_ENV: local
+      WS_MYSQL_HOST: mysql
+    command: ["osi", "db", "upgrade"]
+    read_only: true
+    tmpfs: [/tmp]
+    depends_on:
+      mysql: {condition: service_healthy}
+
+  # 서버는 운영처럼 여러 인스턴스로 띄운다. 앞의 lb(nginx)가 127.0.0.1:8000 에서 나눠 보낸다.
+  # 인스턴스 하나를 내려도(docker compose stop server-1) 서비스는 계속된다.
+  server-1:
+    <<: *server
+    build:
+      context: ../..
+      dockerfile: deploy/docker/server.Dockerfile
+      # 보안 패치는 기본 이미지(distroless) digest 로 받는다 (패키지 단계가 없다)
+
+  server-2:
+    <<: *server
+    # server-1 이 빌드한 이미지를 쓴다 (레지스트리에서 받지 않는다)
+    pull_policy: never
+
+  lb:
+    profiles: [app]
+    image: nginx:1.30.8-alpine3.24@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
+    # 호스트에 여는 것은 lb 하나다 (API 8000, 웹 3000). 서버·웹은 여러 대라 한 대씩 바꿔도 끊기지 않지만,
+    # lb 자신을 다시 만들면(이미지·설정이 바뀔 때만) 잠깐 끊긴다 (2026-10-23 실측 0.6~2초, VM 부하에 따라).
+    ports: ["127.0.0.1:8000:8000", "127.0.0.1:3000:3000"]
+    # 파일 하나가 아니라 디렉터리를 마운트한다. 호스트에서 파일을 고치면 파일 단위 마운트는
+    # 컨테이너에서 사라질 수 있다 (Docker Desktop·Rancher Desktop 의 VM 파일 공유).
+    volumes:
+      - ./nginx:/etc/nginx/conf.d:ro
+      # 시작할 때 upstream 목록을 만들고, 교체 때 인스턴스를 빼고 넣는다 (nginx-init/osi-upstreams.sh)
+      - ./nginx-init:/docker-entrypoint.d/osi:ro
+    tmpfs: [/etc/nginx/osi-upstreams]
+    depends_on:
+      server-1: {condition: service_healthy}
+      server-2: {condition: service_healthy}
+      web-1: {condition: service_healthy}
+      web-2: {condition: service_healthy}
+
+  # 웹도 서버처럼 두 대를 lb 뒤에 둔다 (한 대씩 바꿔도 화면이 끊기지 않게)
+  web-1:
+    <<: *web
+    build:
+      context: ../../apps/web
+      dockerfile: ../../deploy/docker/web.Dockerfile
+      args:
+        # 같은 주소(lb 3000)의 /api 로 부른다. 브라우저 주소가 127.0.0.1 이든 localhost 든 로그인된다
+        VITE_API_BASE_URL: /api
+        SECURITY_UPDATES: ${OSI_SECURITY_UPDATES:-}
+
+  web-2:
+    <<: *web
+    # web-1 이 빌드한 이미지를 쓴다
+    pull_policy: never

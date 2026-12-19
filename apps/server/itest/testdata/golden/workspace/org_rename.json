@@ -1,0 +1,179 @@
+{
+ "responses": [
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body",
+        "name"
+       ],
+       "msg": "Input should be a valid string",
+       "type": "string_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "조직 이름에 '/' 나 제어 문자를 쓸 수 없습니다.",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "조직 이름은 1~120자여야 합니다.",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "message": "ok",
+    "name": "Parity Default"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "message": "ok",
+    "name": "Parity Default"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "message": "ok",
+    "name": "Parity Default"
+   },
+   "",
+   false
+  ],
+  [
+   409,
+   {
+    "error": {
+     "code": "CONFLICT",
+     "message": "{'message': '실행 중이거나 승인을 기다리는 Run 이 있어 이름을 바꿀 수 없습니다: busy-rn-<tag>', 'workspaces': ['busy-rn-<tag>']}",
+     "status": 409,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   502,
+   {
+    "error": {
+     "code": "BAD_GATEWAY",
+     "message": "상태 파일을 옮기지 못해 되돌렸습니다: S3 copy failed",
+     "status": 502,
+     "request_id": "<hex>",
+     "timestamp": "<time>"
+    }
+   },
+   "",
+   false
+  ],
+  [
+   "Parity Default",
+   null
+  ],
+  [
+   200,
+   {
+    "message": "ok",
+    "name": "Renamed <tag>"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "message": "ok",
+    "name": "Renamed <tag>"
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "message": "ok",
+    "name": "Parity Default"
+   },
+   "",
+   false
+  ]
+ ],
+ "calls": [
+  {
+   "lock": "busy-rn-<tag>",
+   "run_id": "org-rename:0-parity-default",
+   "user_id": "admin",
+   "operation": "org-rename"
+  },
+  {
+   "rename_org": {
+    "organization_id": "0-parity-default",
+    "old_org_name": "Renamed <tag>",
+    "new_org_name": "Parity Default",
+    "workspaces": []
+   }
+  },
+  {
+   "rename_org": {
+    "organization_id": "0-parity-default",
+    "old_org_name": "Parity Default",
+    "new_org_name": "Renamed <tag>",
+    "workspaces": []
+   }
+  },
+  {
+   "rename_org": {
+    "organization_id": "0-parity-default",
+    "old_org_name": "Parity Default",
+    "new_org_name": "fail <tag>",
+    "workspaces": []
+   }
+  },
+  {
+   "unlock": "busy-rn-<tag>",
+   "run_id": "org-rename:0-parity-default",
+   "user_id": "admin"
+  }
+ ]
+}

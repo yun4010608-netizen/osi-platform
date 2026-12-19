@@ -1,0 +1,363 @@
+{
+ "responses": [
+  [
+   422,
+   {
+    "error": {
+     "code": "VALIDATION_ERROR",
+     "message": "Request validation failed",
+     "status": 422,
+     "request_id": "<hex>",
+     "timestamp": "<time>",
+     "details": [
+      {
+       "loc": [
+        "body"
+       ],
+       "msg": "Input should be a valid dictionary",
+       "type": "dict_type"
+      }
+     ]
+    }
+   },
+   "",
+   false
+  ],
+  [
+   200,
+   {
+    "status": "rejected",
+    "reason": "signature_verification_failed"
+   }
+  ],
+  [
+   200,
+   {
+    "status": "rejected",
+    "reason": "signature_verification_failed"
+   }
+  ],
+  [
+   200,
+   {
+    "status": "processed",
+    "event": "push",
+    "delivery_id": "d2-<tag>",
+    "created_runs": [
+     {
+      "run_id": "<run>",
+      "workspace_id": "WA-<tag>",
+      "workspace_name": "WA-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WB-<tag>",
+      "workspace_name": "WB-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WD-<tag>",
+      "workspace_name": "WD-<tag>"
+     }
+    ]
+   }
+  ],
+  [
+   200,
+   {
+    "status": "duplicate",
+    "delivery_id": "d2-<tag>"
+   }
+  ],
+  [
+   200,
+   {
+    "status": "ignored",
+    "event": "issues"
+   }
+  ],
+  [
+   200,
+   {
+    "status": "processed",
+    "event": "pull_request",
+    "delivery_id": "d4-<tag>",
+    "created_runs": [
+     {
+      "run_id": "<run>",
+      "workspace_id": "WD-<tag>",
+      "workspace_name": "WD-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WE-<tag>",
+      "workspace_name": "WE-<tag>"
+     }
+    ]
+   }
+  ],
+  [
+   200,
+   {
+    "status": "processed",
+    "event": "push",
+    "delivery_id": "d5-<tag>",
+    "created_runs": [
+     {
+      "run_id": "<run>",
+      "workspace_id": "WA-<tag>",
+      "workspace_name": "WA-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WB-<tag>",
+      "workspace_name": "WB-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WD-<tag>",
+      "workspace_name": "WD-<tag>"
+     }
+    ]
+   }
+  ]
+ ],
+ "runs": [
+  [
+   "WA-<tag>",
+   "plan",
+   "webhook",
+   "alice",
+   "alice",
+   "org-<tag>",
+   "P-<tag>",
+   null,
+   0,
+   "false",
+   0,
+   "none",
+   "none"
+  ],
+  [
+   "WA-<tag>",
+   "plan",
+   "webhook",
+   "alice",
+   "alice",
+   "org-<tag>",
+   "P-<tag>",
+   {
+    "commit_sha": "abc123",
+    "commit_date": "<time>+09:00",
+    "commit_email": "a@example.com",
+    "commit_message": "고친 것",
+    "sender_username": "alice-gh"
+   },
+   0,
+   "false",
+   0,
+   "none",
+   "none"
+  ],
+  [
+   "WB-<tag>",
+   "plan",
+   "webhook",
+   "alice",
+   "alice",
+   "org-<tag>",
+   "P-<tag>",
+   null,
+   0,
+   "false",
+   0,
+   "none",
+   "none"
+  ],
+  [
+   "WB-<tag>",
+   "plan",
+   "webhook",
+   "alice",
+   "alice",
+   "org-<tag>",
+   "P-<tag>",
+   {
+    "commit_sha": "abc123",
+    "commit_date": "<time>+09:00",
+    "commit_email": "a@example.com",
+    "commit_message": "고친 것",
+    "sender_username": "alice-gh"
+   },
+   0,
+   "false",
+   0,
+   "none",
+   "none"
+  ],
+  [
+   "WD-<tag>",
+   "plan",
+   "webhook",
+   "alice",
+   "alice",
+   "org-<tag>",
+   "P-<tag>",
+   null,
+   0,
+   "false",
+   0,
+   "none",
+   "none"
+  ],
+  [
+   "WD-<tag>",
+   "plan",
+   "webhook",
+   "alice",
+   "alice",
+   "org-<tag>",
+   "P-<tag>",
+   {
+    "commit_sha": "abc123",
+    "commit_date": "<time>+09:00",
+    "commit_email": "a@example.com",
+    "commit_message": "고친 것",
+    "sender_username": "alice-gh"
+   },
+   0,
+   "false",
+   0,
+   "none",
+   "none"
+  ],
+  [
+   "WD-<tag>",
+   "plan",
+   "webhook",
+   "bob",
+   "bob",
+   "org-<tag>",
+   "P-<tag>",
+   {
+    "commit_sha": "def456",
+    "commit_date": "",
+    "commit_email": "",
+    "commit_message": "",
+    "sender_username": "bob"
+   },
+   1,
+   "false",
+   0,
+   "none",
+   "none"
+  ],
+  [
+   "WE-<tag>",
+   "plan",
+   "webhook",
+   "bob",
+   "bob",
+   "org-<tag>",
+   "P-<tag>",
+   {
+    "commit_sha": "def456",
+    "commit_date": "",
+    "commit_email": "",
+    "commit_message": "",
+    "sender_username": "bob"
+   },
+   1,
+   "false",
+   0,
+   "none",
+   "none"
+  ]
+ ],
+ "events": [
+  [
+   "d2-<tag>",
+   "push",
+   "completed",
+   {
+    "created_runs": [
+     {
+      "run_id": "<run>",
+      "workspace_id": "WA-<tag>",
+      "workspace_name": "WA-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WB-<tag>",
+      "workspace_name": "WB-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WD-<tag>",
+      "workspace_name": "WD-<tag>"
+     }
+    ]
+   },
+   null,
+   0
+  ],
+  [
+   "d3-<tag>",
+   "issues",
+   "completed",
+   {
+    "reason": "unsupported_event",
+    "status": "ignored"
+   },
+   null,
+   0
+  ],
+  [
+   "d4-<tag>",
+   "pull_request",
+   "completed",
+   {
+    "created_runs": [
+     {
+      "run_id": "<run>",
+      "workspace_id": "WD-<tag>",
+      "workspace_name": "WD-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WE-<tag>",
+      "workspace_name": "WE-<tag>"
+     }
+    ]
+   },
+   null,
+   0
+  ],
+  [
+   "d5-<tag>",
+   "push",
+   "completed",
+   {
+    "created_runs": [
+     {
+      "run_id": "<run>",
+      "workspace_id": "WA-<tag>",
+      "workspace_name": "WA-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WB-<tag>",
+      "workspace_name": "WB-<tag>"
+     },
+     {
+      "run_id": "<run>",
+      "workspace_id": "WD-<tag>",
+      "workspace_name": "WD-<tag>"
+     }
+    ]
+   },
+   null,
+   0
+  ]
+ ]
+}

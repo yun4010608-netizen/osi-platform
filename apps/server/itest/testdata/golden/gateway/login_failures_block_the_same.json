@@ -1,0 +1,274 @@
+[
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "method": "POST",
+   "path": "/api/v1/auth/login",
+   "query": "",
+   "headers": {
+    "content-type": "application/json",
+    "x-echo-status": "401"
+   },
+   "body": {}
+  },
+  {
+   "content-type": "application/json",
+   "x-backend": "echo",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  429,
+  {
+   "detail": "요청 횟수가 제한을 초과했습니다."
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  429,
+  {
+   "detail": "요청 횟수가 제한을 초과했습니다."
+  },
+  {
+   "content-type": "application/json",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ]
+]

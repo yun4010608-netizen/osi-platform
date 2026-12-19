@@ -1,0 +1,1209 @@
+{
+ "text_plan": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n\n  # aws_s3_bucket.logs will be created\n  + resource \"aws_s3_bucket\" \"logs\" {\n      + bucket = \"logs\"\n    }\n\n  # aws_instance.web will be updated in-place\n  ~ resource \"aws_instance\" \"web\" {\n      ~ instance_type = \"t3.micro\" -> \"t3.small\"\n    }\n\n  # module.net.aws_subnet.a[\"k 1\"] must be replaced\n-/+ resource \"aws_subnet\" \"a\" {}\n\n  # aws_iam_role.old will be destroyed\n  - resource \"aws_iam_role\" \"old\" {}\n\nPlan: 2 to add, 1 to change, 2 to destroy.\n\nChanges to Outputs:\n  + url = (known after apply)\n",
+  "json_text": null,
+  "json": null,
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   2,
+   1,
+   2
+  ]
+ },
+ "text_no_changes": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.\n\nNo changes. Your infrastructure matches the configuration.\n",
+  "json_text": null,
+  "json": null,
+  "text": {
+   "additions": 0,
+   "changes": 0,
+   "destructions": 0,
+   "resources": [],
+   "has_output_changes": false
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "text_unicode": {
+  "log_text": "  #　aws_s3_bucket.a will be created\r\n Plan: ١٢ to add, 0 to change, ３ to destroy.done",
+  "json_text": null,
+  "json": null,
+  "text": {
+   "additions": 12,
+   "changes": 0,
+   "destructions": 3,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.a",
+     "type": "aws_s3_bucket",
+     "name": "a",
+     "action": "create",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": false
+  },
+  "counts": [
+   12,
+   0,
+   3
+  ]
+ },
+ "text_only_outputs": {
+  "log_text": "Changes to Outputs:\n  ~ x = 1 -> 2\n",
+  "json_text": null,
+  "json": null,
+  "text": {
+   "additions": 0,
+   "changes": 0,
+   "destructions": 0,
+   "resources": [],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "not_plan": {
+  "log_text": "Error: something failed\n  on main.tf line 1\n",
+  "json_text": null,
+  "json": null,
+  "text": null,
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "empty": {
+  "log_text": "",
+  "json_text": null,
+  "json": null,
+  "text": null,
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_full": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\n  \"format_version\": \"1.2\",\n  \"resource_changes\": [\n    {\n      \"address\": \"aws_s3_bucket.logs\",\n      \"type\": \"aws_s3_bucket\",\n      \"name\": \"logs\",\n      \"change\": {\n        \"actions\": [\n          \"create\"\n        ],\n        \"before\": null,\n        \"after\": {\n          \"bucket\": \"logs\",\n          \"tags\": {\n            \"a\": \"1\"\n          },\n          \"arn\": null\n        },\n        \"after_unknown\": {\n          \"arn\": true,\n          \"id\": true\n        },\n        \"after_sensitive\": {\n          \"tags\": {\n            \"a\": true\n          }\n        }\n      }\n    },\n    {\n      \"address\": \"aws_instance.web\",\n      \"type\": \"aws_instance\",\n      \"name\": \"web\",\n      \"change\": {\n        \"actions\": [\n          \"update\"\n        ],\n        \"before\": {\n          \"type\": \"t3.micro\",\n          \"count\": 1,\n          \"flag\": true,\n          \"ratio\": 0.5,\n          \"big\": 12345678901234567890123,\n          \"가\": \"x\",\n          \"b\": [\n            1,\n            2\n          ]\n        },\n        \"after\": {\n          \"type\": \"t3.small\",\n          \"count\": 1.0,\n          \"flag\": 1,\n          \"ratio\": 0.5,\n          \"big\": 1.2345678901234568e+22,\n          \"가\": \"y\",\n          \"b\": [\n            1,\n            2.0\n          ]\n        },\n        \"before_sensitive\": false,\n        \"after_sensitive\": {\n          \"b\": [\n            false,\n            false\n          ]\n        }\n      }\n    },\n    {\n      \"address\": \"aws_subnet.a[\\\"k 1\\\"]\",\n      \"type\": \"aws_subnet\",\n      \"name\": \"a[\\\"k 1\\\"]\",\n      \"change\": {\n        \"actions\": [\n          \"delete\",\n          \"create\"\n        ],\n        \"before\": {\n          \"cidr\": \"10.0.0.0/24\"\n        },\n        \"after\": {\n          \"cidr\": \"10.0.1.0/24\"\n        }\n      }\n    },\n    {\n      \"address\": \"aws_subnet.b\",\n      \"type\": \"aws_subnet\",\n      \"name\": \"b\",\n      \"change\": {\n        \"actions\": [\n          \"create\",\n          \"delete\"\n        ],\n        \"before\": {\n          \"x\": 1\n        },\n        \"after\": {\n          \"x\": 1\n        },\n        \"after_unknown\": {\n          \"x\": false\n        }\n      }\n    },\n    {\n      \"address\": \"aws_iam_role.old\",\n      \"type\": \"aws_iam_role\",\n      \"name\": \"old\",\n      \"change\": {\n        \"actions\": [\n          \"delete\"\n        ],\n        \"before\": {\n          \"name\": \"old\",\n          \"secret\": \"s\"\n        },\n        \"after\": null,\n        \"before_sensitive\": true\n      }\n    },\n    {\n      \"address\": \"data.aws_ami.x\",\n      \"type\": \"data.aws_ami\",\n      \"name\": \"x\",\n      \"change\": {\n        \"actions\": [\n          \"read\"\n        ],\n        \"before\": null,\n        \"after\": {\n          \"id\": \"ami\"\n        }\n      }\n    },\n    {\n      \"address\": \"aws_vpc.main\",\n      \"type\": \"aws_vpc\",\n      \"name\": \"main\",\n      \"change\": {\n        \"actions\": [\n          \"no-op\"\n        ],\n        \"before\": {\n          \"id\": \"v\"\n        },\n        \"after\": {\n          \"id\": \"v\"\n        }\n      }\n    },\n    {\n      \"address\": \"aws_lb.weird\",\n      \"type\": \"aws_lb\",\n      \"name\": \"weird\",\n      \"change\": {\n        \"actions\": [\n          \"update\",\n          \"noop\"\n        ],\n        \"before\": {\n          \"a\": {\n            \"x\": [\n              1,\n              {\n                \"y\": null\n              }\n            ]\n          }\n        },\n        \"after\": {\n          \"a\": {\n            \"x\": [\n              1,\n              {\n                \"y\": null\n              }\n            ]\n          },\n          \"z\": 1e+16\n        }\n      }\n    }\n  ],\n  \"output_changes\": {\n    \"url\": {\n      \"actions\": [\n        \"no-op\"\n      ]\n    },\n    \"arn\": {\n      \"actions\": [\n        \"create\"\n      ]\n    }\n  }\n}",
+  "json": {
+   "additions": 3,
+   "changes": 2,
+   "destructions": 3,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": [
+      {
+       "attribute": "arn",
+       "old_value": null,
+       "new_value": "(known after apply)",
+       "is_sensitive": false,
+       "is_computed": true
+      },
+      {
+       "attribute": "bucket",
+       "old_value": null,
+       "new_value": "logs",
+       "is_sensitive": false,
+       "is_computed": false
+      },
+      {
+       "attribute": "tags",
+       "old_value": null,
+       "new_value": {
+        "a": "1"
+       },
+       "is_sensitive": true,
+       "is_computed": false
+      }
+     ]
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": [
+      {
+       "attribute": "big",
+       "old_value": 12345678901234567890123,
+       "new_value": 1.2345678901234568e+22,
+       "is_sensitive": false,
+       "is_computed": false
+      },
+      {
+       "attribute": "type",
+       "old_value": "t3.micro",
+       "new_value": "t3.small",
+       "is_sensitive": false,
+       "is_computed": false
+      },
+      {
+       "attribute": "가",
+       "old_value": "x",
+       "new_value": "y",
+       "is_sensitive": false,
+       "is_computed": false
+      }
+     ]
+    },
+    {
+     "address": "aws_subnet.a[\"k 1\"]",
+     "type": "aws_subnet",
+     "name": "a[\"k 1\"]",
+     "action": "replace",
+     "attribute_changes": [
+      {
+       "attribute": "cidr",
+       "old_value": "10.0.0.0/24",
+       "new_value": "10.0.1.0/24",
+       "is_sensitive": false,
+       "is_computed": false
+      }
+     ]
+    },
+    {
+     "address": "aws_subnet.b",
+     "type": "aws_subnet",
+     "name": "b",
+     "action": "replace",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": [
+      {
+       "attribute": "name",
+       "old_value": "old",
+       "new_value": null,
+       "is_sensitive": true,
+       "is_computed": false
+      },
+      {
+       "attribute": "secret",
+       "old_value": "s",
+       "new_value": null,
+       "is_sensitive": true,
+       "is_computed": false
+      }
+     ]
+    },
+    {
+     "address": "aws_lb.weird",
+     "type": "aws_lb",
+     "name": "weird",
+     "action": "update",
+     "attribute_changes": [
+      {
+       "attribute": "z",
+       "old_value": null,
+       "new_value": 1e+16,
+       "is_sensitive": false,
+       "is_computed": false
+      }
+     ]
+    }
+   ],
+   "has_output_changes": true
+  },
+  "text": null,
+  "counts": [
+   3,
+   2,
+   3
+  ]
+ },
+ "json_outputs_only": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [], \"output_changes\": {\"u\": {\"actions\": [\"update\"]}}}",
+  "json": {
+   "additions": 0,
+   "changes": 0,
+   "destructions": 0,
+   "resources": [],
+   "has_output_changes": true
+  },
+  "text": null,
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_all_noop": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"aws_vpc.main\", \"type\": \"aws_vpc\", \"name\": \"main\", \"change\": {\"actions\": [\"no-op\"], \"before\": null, \"after\": null}}]}",
+  "json": {
+   "additions": 0,
+   "changes": 0,
+   "destructions": 0,
+   "resources": [],
+   "has_output_changes": false
+  },
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_empty_object": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{}",
+  "json": null,
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   2,
+   1,
+   2
+  ]
+ },
+ "json_broken": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{not json",
+  "json": null,
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   2,
+   1,
+   2
+  ]
+ },
+ "json_no_end": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": null,
+  "json": null,
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   2,
+   1,
+   2
+  ]
+ },
+ "json_empty_block": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "",
+  "json": null,
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   2,
+   1,
+   2
+  ]
+ },
+ "json_marker_first": {
+  "log_text": "",
+  "json_text": "{\"resource_changes\":[{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"create\"], \"before\": null, \"after\": null}}]}",
+  "json": {
+   "additions": 1,
+   "changes": 0,
+   "destructions": 0,
+   "resources": [
+    {
+     "address": "a.b",
+     "type": "a",
+     "name": "b",
+     "action": "create",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": false
+  },
+  "text": null,
+  "counts": [
+   1,
+   0,
+   0
+  ]
+ },
+ "json_plan_is_list": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "[1, 2]",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_resource_changes_dict": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": {\"a\": 1}}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_resource_changes_string": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": \"ab\"}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_resource_changes_null_with_outputs": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": null, \"output_changes\": {\"u\": {\"actions\": [\"create\"]}}}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_change_null": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"change\": null}]}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_before_list": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": [1], \"after\": {\"x\": 1}}}]}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_before_false": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": false, \"after\": {\"x\": 1}}}]}",
+  "json": {
+   "additions": 0,
+   "changes": 1,
+   "destructions": 0,
+   "resources": [
+    {
+     "address": "a.b",
+     "type": "a",
+     "name": "b",
+     "action": "update",
+     "attribute_changes": [
+      {
+       "attribute": "x",
+       "old_value": null,
+       "new_value": 1,
+       "is_sensitive": false,
+       "is_computed": false
+      }
+     ]
+    }
+   ],
+   "has_output_changes": false
+  },
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   1,
+   0
+  ]
+ },
+ "json_after_unknown_list": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": {\"x\": 1}, \"after\": {\"x\": 2}, \"after_unknown\": [1]}}]}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_after_unknown_list_no_keys": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": {}, \"after\": {}, \"after_unknown\": [1]}}]}",
+  "json": {
+   "additions": 0,
+   "changes": 1,
+   "destructions": 0,
+   "resources": [
+    {
+     "address": "a.b",
+     "type": "a",
+     "name": "b",
+     "action": "update",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": false
+  },
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   1,
+   0
+  ]
+ },
+ "json_actions_dict_replace": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": {\"delete\": 1, \"create\": 2}, \"before\": {\"x\": 1}, \"after\": {\"x\": 2}}}]}",
+  "json": {
+   "additions": 1,
+   "changes": 0,
+   "destructions": 1,
+   "resources": [
+    {
+     "address": "a.b",
+     "type": "a",
+     "name": "b",
+     "action": "replace",
+     "attribute_changes": [
+      {
+       "attribute": "x",
+       "old_value": 1,
+       "new_value": 2,
+       "is_sensitive": false,
+       "is_computed": false
+      }
+     ]
+    }
+   ],
+   "has_output_changes": false
+  },
+  "text": null,
+  "counts": [
+   1,
+   0,
+   1
+  ]
+ },
+ "json_actions_string": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": \"create\", \"before\": {\"x\": 1}, \"after\": {\"x\": 1}}}]}",
+  "json": {
+   "additions": 0,
+   "changes": 1,
+   "destructions": 0,
+   "resources": [
+    {
+     "address": "a.b",
+     "type": "a",
+     "name": "b",
+     "action": "update",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": false
+  },
+  "text": null,
+  "counts": [
+   0,
+   1,
+   0
+  ]
+ },
+ "json_actions_unhashable": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [[\"create\"]], \"before\": {}, \"after\": {}}}]}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_actions_number": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": 5, \"before\": {}, \"after\": {}}}]}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_actions_missing": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": 7, \"type\": null, \"change\": {\"before\": {\"a\": true}, \"after\": {\"a\": 1}}}]}",
+  "json": {
+   "additions": 0,
+   "changes": 1,
+   "destructions": 0,
+   "resources": [
+    {
+     "address": 7,
+     "type": null,
+     "name": "",
+     "action": "update",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": false
+  },
+  "text": null,
+  "counts": [
+   0,
+   1,
+   0
+  ]
+ },
+ "json_outputs_list": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [], \"output_changes\": [1]}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_output_change_not_dict": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"output_changes\": {\"u\": \"x\"}}",
+  "json": "error",
+  "text": {
+   "additions": 2,
+   "changes": 1,
+   "destructions": 2,
+   "resources": [
+    {
+     "address": "aws_s3_bucket.logs",
+     "type": "aws_s3_bucket",
+     "name": "logs",
+     "action": "create",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_instance.web",
+     "type": "aws_instance",
+     "name": "web",
+     "action": "update",
+     "attribute_changes": []
+    },
+    {
+     "address": "aws_iam_role.old",
+     "type": "aws_iam_role",
+     "name": "old",
+     "action": "delete",
+     "attribute_changes": []
+    }
+   ],
+   "has_output_changes": true
+  },
+  "counts": [
+   0,
+   0,
+   0
+  ]
+ },
+ "json_duplicate_keys": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [], \"resource_changes\": [{\"address\": \"a.b\", \"change\": {\"actions\": [\"create\"], \"after\": {\"k\": 1, \"k\": 2}}}]}",
+  "json": {
+   "additions": 1,
+   "changes": 0,
+   "destructions": 0,
+   "resources": [
+    {
+     "address": "a.b",
+     "type": "",
+     "name": "",
+     "action": "create",
+     "attribute_changes": [
+      {
+       "attribute": "k",
+       "old_value": null,
+       "new_value": 2,
+       "is_sensitive": false,
+       "is_computed": false
+      }
+     ]
+    }
+   ],
+   "has_output_changes": false
+  },
+  "text": null,
+  "counts": [
+   1,
+   0,
+   0
+  ]
+ },
+ "json_nested_sensitive": {
+  "log_text": "Initializing...\nOpenTofu used the selected providers to generate the following execution plan.",
+  "json_text": "{\"resource_changes\": [{\"address\": \"a.b\", \"type\": \"a\", \"name\": \"b\", \"change\": {\"actions\": [\"update\"], \"before\": {\"m\": {\"p\": \"1\"}, \"q\": [1]}, \"after\": {\"m\": {\"p\": \"2\"}, \"q\": [2]}, \"before_sensitive\": {\"m\": {\"p\": true}}, \"after_sensitive\": {\"q\": [false, [true]]}}}]}",
+  "json": {
+   "additions": 0,
+   "changes": 1,
+   "destructions": 0,
+   "resources": [
+    {
+     "address": "a.b",
+     "type": "a",
+     "name": "b",
+     "action": "update",
+     "attribute_changes": [
+      {
+       "attribute": "m",
+       "old_value": {
+        "p": "1"
+       },
+       "new_value": {
+        "p": "2"
+       },
+       "is_sensitive": true,
+       "is_computed": false
+      },
+      {
+       "attribute": "q",
+       "old_value": [
+        1
+       ],
+       "new_value": [
+        2
+       ],
+       "is_sensitive": true,
+       "is_computed": false
+      }
+     ]
+    }
+   ],
+   "has_output_changes": false
+  },
+  "text": null,
+  "counts": [
+   0,
+   1,
+   0
+  ]
+ }
+}

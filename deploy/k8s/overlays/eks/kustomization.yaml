@@ -1,0 +1,87 @@
+# 운영(EKS) overlay — 설계·문서용이다 (실제 AWS 배포는 하지 않는다, docs/deployment-k8s.md).
+# 111122223333·osi.example.com·REPLACE 는 자리표시 값이다. 쓰기 전에 실제 값으로 바꾼다.
+#
+# 클러스터에 먼저 있어야 하는 것:
+#   - AWS Load Balancer Controller (Ingress → ALB, Pod readiness gate)
+#   - External Secrets Operator + ClusterSecretStore "aws-secrets-manager" (IRSA 로 Secrets Manager 를 읽는다)
+#   - ConfigMap osi-platform/osi-rds-ca (RDS CA 묶음, docs/deployment-k8s.md)
+#   - NetworkPolicy 를 지키는 CNI (VPC CNI 의 network policy 기능)
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - ../../base
+  - ingress.yaml
+  - external-secret.yaml
+  - runs-quota.yaml
+
+images:
+  - name: osi-platform/server
+    newName: 111122223333.dkr.ecr.ap-northeast-2.amazonaws.com/osi-platform/server
+    newTag: REPLACE
+  - name: osi-platform/web
+    newName: 111122223333.dkr.ecr.ap-northeast-2.amazonaws.com/osi-platform/web
+    newTag: REPLACE
+
+patches:
+  - path: server-config.yaml
+  - path: run-egress-vpc-endpoints.yaml
+  - path: platform-ingress-alb.yaml
+  # 플랫폼 자신의 AWS 권한 (상태 S3·잠금 DynamoDB·Secrets Manager·STS): IRSA
+  - target:
+      kind: ServiceAccount
+      name: osi-server
+    patch: |-
+      - op: add
+        path: /metadata/annotations
+        value:
+          eks.amazonaws.com/role-arn: arn:aws:iam::111122223333:role/osi-platform-server
+  # ALB 대상 그룹이 healthy 가 된 뒤에 다음 Pod 로 넘어간다 (롤링 중 ALB 에서 비는 시간이 없게)
+  - target:
+      kind: Namespace
+      name: osi-platform
+    patch: |-
+      - op: add
+        path: /metadata/labels/elbv2.k8s.aws~1pod-readiness-gate-inject
+        value: enabled
+  # 서버·웹의 ALB 상태 확인 경로는 서로 다르다
+  - target:
+      kind: Service
+      name: osi-server
+    patch: |-
+      - op: add
+        path: /metadata/annotations
+        value:
+          alb.ingress.kubernetes.io/healthcheck-path: /health
+  - target:
+      kind: Service
+      name: osi-web
+    patch: |-
+      - op: add
+        path: /metadata/annotations
+        value:
+          alb.ingress.kubernetes.io/healthcheck-path: /
+  # RDS CA 묶음 (OSI_MYSQL_SSL_CA 가 가리키는 파일)
+  - target:
+      kind: Deployment
+      name: osi-server
+    patch: |-
+      - op: add
+        path: /spec/template/spec/volumes/-
+        value: {name: rds-ca, configMap: {name: osi-rds-ca}}
+      - op: add
+        path: /spec/template/spec/containers/0/volumeMounts/-
+        value: {name: rds-ca, mountPath: /etc/osi/rds, readOnly: true}
+      - op: replace
+        path: /spec/replicas
+        value: 3
+  - target:
+      kind: Job
+      name: osi-db-upgrade
+    patch: |-
+      - op: add
+        path: /spec/template/spec/volumes/-
+        value: {name: rds-ca, configMap: {name: osi-rds-ca}}
+      - op: add
+        path: /spec/template/spec/containers/0/volumeMounts/-
+        value: {name: rds-ca, mountPath: /etc/osi/rds, readOnly: true}

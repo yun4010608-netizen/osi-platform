@@ -1,0 +1,773 @@
+{
+ "0": [
+  [
+   [
+    200,
+    {
+     "data": [
+      {
+       "id": "wsout-ws-1-b",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "b",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-a",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "a",
+        "sensitive": false
+       }
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "1": [
+  [
+   [
+    200,
+    {
+     "data": [
+      {
+       "id": "wsout-ws-1-b",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "b",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-a",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "a",
+        "sensitive": false
+       }
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "2": [
+  [
+   [
+    200,
+    {
+     "data": [
+      {
+       "id": "wsout-ws-1-s",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "s",
+        "sensitive": true
+       }
+      },
+      {
+       "id": "wsout-ws-1-n",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "n",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-e",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "e",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-z",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "z",
+        "sensitive": true
+       }
+      },
+      {
+       "id": "wsout-ws-1-f",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "f",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-b",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "b",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-b ",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "b ",
+        "sensitive": false
+       }
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "3": [
+  [
+   [
+    200,
+    {
+     "data": [
+      {
+       "id": "wsout-ws-1-s",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "s",
+        "sensitive": true
+       }
+      },
+      {
+       "id": "wsout-ws-1-n",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "n",
+        "sensitive": true
+       }
+      },
+      {
+       "id": "wsout-ws-1-e",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "e",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-z",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "z",
+        "sensitive": true
+       }
+      },
+      {
+       "id": "wsout-ws-1-f",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "f",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-b",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "b",
+        "sensitive": false
+       }
+      },
+      {
+       "id": "wsout-ws-1-b ",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "b ",
+        "sensitive": false
+       }
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "4": [
+  [
+   [
+    200,
+    {
+     "data": []
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "5": [
+  [
+   [
+    200,
+    {
+     "data": []
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "6": [
+  [
+   [
+    200,
+    {
+     "data": []
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "7": [
+  [
+   [
+    200,
+    {
+     "data": [
+      {
+       "id": "wsout-ws-1-top",
+       "type": "state-version-outputs",
+       "attributes": {
+        "name": "top",
+        "sensitive": false
+       }
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "8": [
+  [
+   [
+    200,
+    {
+     "data": []
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "9": [
+  [
+   [
+    200,
+    {
+     "data": []
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "10": [
+  [
+   [
+    200,
+    {
+     "data": []
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "11": [
+  [
+   [
+    200,
+    {
+     "data": []
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "12": [
+  [
+   [
+    200,
+    {
+     "data": []
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "13": [
+  [
+   [
+    502,
+    {
+     "errors": [
+      {
+       "status": "502",
+       "title": "upstream service unavailable"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "14": [
+  [
+   [
+    409,
+    {
+     "errors": [
+      {
+       "status": "409",
+       "title": "c"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "15": [
+  [
+   [
+    400,
+    {
+     "errors": [
+      {
+       "status": "400",
+       "title": "m"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "16": [
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "17": [
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ],
+ "18": [
+  [
+   [
+    502,
+    {
+     "errors": [
+      {
+       "status": "502",
+       "title": "upstream service error"
+      }
+     ]
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/state/ws-1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ]
+ ]
+}

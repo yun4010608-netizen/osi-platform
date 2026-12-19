@@ -1,0 +1,104 @@
+[
+ [
+  401,
+  {
+   "detail": "웹훅 서명이 없습니다."
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  401,
+  {
+   "detail": "웹훅 서명 검증에 실패했습니다."
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "status": "accepted",
+   "event": "push"
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "status": "ignored",
+   "event": "issues"
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ [
+  200,
+  {
+   "status": "ignored",
+   "action": "closed"
+  },
+  {
+   "content-type": "application/json",
+   "x-ratelimit-limit": "1000",
+   "content-security-policy": "script-src 'self'",
+   "x-content-type-options": "nosniff",
+   "x-frame-options": "DENY",
+   "referrer-policy": "strict-origin-when-cross-origin",
+   "x-xss-protection": "1; mode=block",
+   "vary": "Origin"
+  },
+  0
+ ],
+ {
+  "event_type": "push",
+  "delivery_id": "d-1",
+  "payload": {
+   "ref": "refs/heads/main",
+   "repository": {
+    "full_name": "o/r"
+   },
+   "after": "abc"
+  },
+  "signature": "sha256=71fe019a9d80b76435e847c740af7b08877af82637cb1fc61ac8cd83d2f93fbe",
+  "raw_body_b64": "eyJyZWYiOiAicmVmcy9oZWFkcy9tYWluIiwgInJlcG9zaXRvcnkiOiB7ImZ1bGxfbmFtZSI6ICJvL3IifSwgImFmdGVyIjogImFiYyJ9",
+  "gateway_verified": true
+ }
+]

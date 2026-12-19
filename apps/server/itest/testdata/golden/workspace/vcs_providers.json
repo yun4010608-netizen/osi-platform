@@ -1,0 +1,436 @@
+[
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "name"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "app_id"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "app_name"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     },
+     {
+      "loc": [
+       "body",
+       "private_key_pem"
+      ],
+      "msg": "Field required",
+      "type": "missing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "name"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "app_id"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer",
+      "type": "int_parsing"
+     },
+     {
+      "loc": [
+       "body",
+       "app_name"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "private_key_pem"
+      ],
+      "msg": "Input should be a valid string",
+      "type": "string_type"
+     },
+     {
+      "loc": [
+       "body",
+       "installation_id"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer",
+      "type": "int_parsing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<uuid>",
+   "name": "gh-<tag>",
+   "provider_type": "github_app",
+   "app_id": 101,
+   "app_name": "OSI",
+   "installation_id": 7,
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "created_by": "alice"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "이미 사용 중인 이름입니다.",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  201,
+  {
+   "id": "<uuid>",
+   "name": "gh2-<tag>",
+   "provider_type": "github_app",
+   "app_id": 103,
+   "app_name": "OSI2",
+   "installation_id": 8,
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "created_by": "admin"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<uuid>",
+   "name": "gh-<tag>",
+   "provider_type": "github_app",
+   "app_id": 101,
+   "app_name": "OSI",
+   "installation_id": 7,
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "created_by": "alice"
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "VCS Provider를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "id": "<uuid>",
+   "name": "gh-new-<tag>",
+   "provider_type": "github_app",
+   "app_id": 101,
+   "app_name": "OSI",
+   "installation_id": 7,
+   "created_at": "<time>",
+   "updated_at": "<time>",
+   "created_by": "alice"
+  },
+  "",
+  false
+ ],
+ [
+  409,
+  {
+   "error": {
+    "code": "CONFLICT",
+    "message": "이미 사용 중인 이름입니다.",
+    "status": 409,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  422,
+  {
+   "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Request validation failed",
+    "status": 422,
+    "request_id": "<hex>",
+    "timestamp": "<time>",
+    "details": [
+     {
+      "loc": [
+       "body",
+       "name"
+      ],
+      "msg": "String should have at least 1 character",
+      "type": "string_too_short"
+     },
+     {
+      "loc": [
+       "body",
+       "app_id"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer",
+      "type": "int_parsing"
+     }
+    ]
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "VCS Provider를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "success": false,
+   "message": "Private Key PEM 형식이 올바르지 않습니다.",
+   "app_name": null,
+   "permissions": null,
+   "installation_verified": null
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "VCS Provider를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "VCS Provider를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "GitHub App Installation이 설정되지 않았습니다.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  500,
+  {
+   "error": {
+    "code": "INTERNAL_ERROR",
+    "message": "An unexpected error occurred",
+    "status": 500,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  [
+   {
+    "id": "<uuid>",
+    "name": "gh-new-<tag>",
+    "provider_type": "github_app",
+    "app_id": 101,
+    "app_name": "OSI",
+    "installation_id": 7,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "created_by": "alice"
+   },
+   {
+    "id": "<uuid>",
+    "name": "gh2-<tag>",
+    "provider_type": "github_app",
+    "app_id": 103,
+    "app_name": "OSI2",
+    "installation_id": 8,
+    "created_at": "<time>",
+    "updated_at": "<time>",
+    "created_by": "admin"
+   },
+   {
+    "id": "noinst-<tag>",
+    "name": "noinst-<tag>",
+    "provider_type": "github_app",
+    "app_id": 1,
+    "app_name": "x",
+    "installation_id": null,
+    "created_at": "<time>",
+    "updated_at": null,
+    "created_by": "admin"
+   }
+  ]
+ ],
+ [
+  200,
+  {
+   "vcs_repo_url": "https://example.com/r.git",
+   "vcs_branch": "main",
+   "working_directory": "infra",
+   "include_submodules": true,
+   "vcs_token": ""
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "vcs_repo_url": "https://example.com/r.git",
+   "vcs_branch": "main",
+   "working_directory": "infra",
+   "include_submodules": false,
+   "vcs_token": ""
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Workspace not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  204,
+  "",
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "VCS Provider를 찾을 수 없습니다.",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ]
+]

@@ -1,0 +1,1715 @@
+[
+ [
+  "GET",
+  "/api/v1/admin/auth/settings",
+  "",
+  200,
+  {
+   "google_oauth": null,
+   "saml": null,
+   "local_auth_enabled": true,
+   "email_whitelist": [],
+   "session_timeout_minutes": 30,
+   "refresh_token_expire_days": 7
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/google",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "bool_parsing",
+     "loc": [
+      "body",
+      "enabled"
+     ],
+     "msg": "Input should be a valid boolean, unable to interpret input",
+     "input": "maybe"
+    }
+   ]
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/google",
+  "",
+  400,
+  {
+   "detail": "Google OAuth 활성화에는 client_id와 client_secret이 필요합니다."
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/google",
+  "",
+  200,
+  {
+   "message": "Google OAuth 설정이 업데이트되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": true,
+     "client_id": "cid",
+     "client_secret": "****abcd",
+     "allowed_domains": [
+      "example.com"
+     ]
+    },
+    "saml": null,
+    "local_auth_enabled": true,
+    "email_whitelist": [],
+    "session_timeout_minutes": 30,
+    "refresh_token_expire_days": 7
+   }
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/google",
+  "가린 값 유지",
+  200,
+  {
+   "message": "Google OAuth 설정이 업데이트되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": true,
+     "client_id": "cid2",
+     "client_secret": "****abcd",
+     "allowed_domains": []
+    },
+    "saml": null,
+    "local_auth_enabled": true,
+    "email_whitelist": [],
+    "session_timeout_minutes": 30,
+    "refresh_token_expire_days": 7
+   }
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/saml",
+  "",
+  400,
+  {
+   "detail": "SAML 활성화에는 entity_id, sso_url, certificate가 필요합니다."
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/saml",
+  "",
+  200,
+  {
+   "message": "SAML 설정이 업데이트되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": true,
+     "client_id": "cid2",
+     "client_secret": "****abcd",
+     "allowed_domains": []
+    },
+    "saml": {
+     "enabled": true,
+     "entity_id": "e",
+     "sso_url": "http://127.0.0.1:9/sso",
+     "slo_url": null,
+     "certificate": "<cert>",
+     "name_id_format": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress"
+    },
+    "local_auth_enabled": true,
+    "email_whitelist": [],
+    "session_timeout_minutes": 30,
+    "refresh_token_expire_days": 7
+   }
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/auth/saml",
+  "",
+  200,
+  {
+   "message": "SAML이 비활성화되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": true,
+     "client_id": "cid2",
+     "client_secret": "****abcd",
+     "allowed_domains": []
+    },
+    "saml": {
+     "enabled": false,
+     "entity_id": "e",
+     "sso_url": "http://127.0.0.1:9/sso",
+     "slo_url": null,
+     "certificate": "<cert>",
+     "name_id_format": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress"
+    },
+    "local_auth_enabled": true,
+    "email_whitelist": [],
+    "session_timeout_minutes": 30,
+    "refresh_token_expire_days": 7
+   }
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/auth/saml/test",
+  "",
+  400,
+  {
+   "detail": "SAML이 설정되지 않았거나 비활성화 상태입니다."
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/local",
+  "",
+  200,
+  {
+   "message": "로컬 인증 설정이 업데이트되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": true,
+     "client_id": "cid2",
+     "client_secret": "****abcd",
+     "allowed_domains": []
+    },
+    "saml": {
+     "enabled": false,
+     "entity_id": "e",
+     "sso_url": "http://127.0.0.1:9/sso",
+     "slo_url": null,
+     "certificate": "<cert>",
+     "name_id_format": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress"
+    },
+    "local_auth_enabled": false,
+    "email_whitelist": [],
+    "session_timeout_minutes": 30,
+    "refresh_token_expire_days": 7
+   }
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/auth/google",
+  "로그인 수단이 없어진다",
+  400,
+  {
+   "detail": "최소 하나의 인증 방식이 활성화되어야 합니다"
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/local",
+  "",
+  200,
+  {
+   "message": "로컬 인증 설정이 업데이트되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": true,
+     "client_id": "cid2",
+     "client_secret": "****abcd",
+     "allowed_domains": []
+    },
+    "saml": {
+     "enabled": false,
+     "entity_id": "e",
+     "sso_url": "http://127.0.0.1:9/sso",
+     "slo_url": null,
+     "certificate": "<cert>",
+     "name_id_format": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress"
+    },
+    "local_auth_enabled": true,
+    "email_whitelist": [],
+    "session_timeout_minutes": 30,
+    "refresh_token_expire_days": 7
+   }
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/local",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "enabled"
+     ],
+     "msg": "Field required",
+     "input": {}
+    }
+   ]
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/auth/google",
+  "",
+  200,
+  {
+   "message": "Google OAuth가 비활성화되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": false,
+     "client_id": "cid2",
+     "client_secret": "****abcd",
+     "allowed_domains": []
+    },
+    "saml": {
+     "enabled": false,
+     "entity_id": "e",
+     "sso_url": "http://127.0.0.1:9/sso",
+     "slo_url": null,
+     "certificate": "<cert>",
+     "name_id_format": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress"
+    },
+    "local_auth_enabled": true,
+    "email_whitelist": [],
+    "session_timeout_minutes": 30,
+    "refresh_token_expire_days": 7
+   }
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/email-whitelist",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "list_type",
+     "loc": [
+      "body",
+      "email_whitelist"
+     ],
+     "msg": "Input should be a valid list",
+     "input": "x"
+    }
+   ]
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/email-whitelist",
+  "",
+  200,
+  {
+   "message": "이메일 화이트리스트가 업데이트되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": false,
+     "client_id": "cid2",
+     "client_secret": "****abcd",
+     "allowed_domains": []
+    },
+    "saml": {
+     "enabled": false,
+     "entity_id": "e",
+     "sso_url": "http://127.0.0.1:9/sso",
+     "slo_url": null,
+     "certificate": "<cert>",
+     "name_id_format": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress"
+    },
+    "local_auth_enabled": true,
+    "email_whitelist": [
+     "a@example.com",
+     "비@예.한국"
+    ],
+    "session_timeout_minutes": 30,
+    "refresh_token_expire_days": 7
+   }
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/session-timeout",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "body",
+      "session_timeout_minutes"
+     ],
+     "msg": "Input should be greater than or equal to 5",
+     "input": 4,
+     "ctx": {
+      "ge": 5
+     }
+    },
+    {
+     "type": "less_than_equal",
+     "loc": [
+      "body",
+      "refresh_token_expire_days"
+     ],
+     "msg": "Input should be less than or equal to 90",
+     "input": 91,
+     "ctx": {
+      "le": 90
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/auth/session-timeout",
+  "",
+  200,
+  {
+   "message": "세션 타임아웃 설정이 업데이트되었습니다.",
+   "settings": {
+    "google_oauth": {
+     "enabled": false,
+     "client_id": "cid2",
+     "client_secret": "****abcd",
+     "allowed_domains": []
+    },
+    "saml": {
+     "enabled": false,
+     "entity_id": "e",
+     "sso_url": "http://127.0.0.1:9/sso",
+     "slo_url": null,
+     "certificate": "<cert>",
+     "name_id_format": "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress"
+    },
+    "local_auth_enabled": true,
+    "email_whitelist": [
+     "a@example.com",
+     "비@예.한국"
+    ],
+    "session_timeout_minutes": 60,
+    "refresh_token_expire_days": 14
+   }
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/auth/providers",
+  "",
+  200,
+  {
+   "providers": [],
+   "local_auth_enabled": true
+  }
+ ],
+ [
+  "DB",
+  "auth_settings.global",
+  "",
+  0,
+  "{\"google_oauth\": {\"enabled\": false, \"client_id\": \"cid2\", \"client_secret\": \"google-secret-abcd\", \"allowed_domains\": []}, \"saml\": {\"enabled\": false, \"entity_id\": \"e\", \"sso_url\": \"http://127.0.0.1:9/sso\", \"slo_url\": null, \"certificate\": \"<cert>\", \"name_id_format\": \"urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress\"}, \"local_auth_enabled\": true, \"email_whitelist\": [\"a@example.com\", \"\\ube44@\\uc608.\\ud55c\\uad6d\"], \"session_timeout_minutes\": 60, \"refresh_token_expire_days\": 14}"
+ ],
+ [
+  "GET",
+  "/api/v1/admin/users",
+  "",
+  200,
+  [
+   {
+    "username": "alice-<tag>",
+    "email": "alice-<tag>@example.com",
+    "name": "alice <tag>",
+    "role": "operator",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": false,
+    "otp_verified": false
+   },
+   {
+    "username": "bob-<tag>",
+    "email": "bob-<tag>@example.com",
+    "name": "bob <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": true,
+    "otp_verified": true
+   },
+   {
+    "username": "carol-<tag>",
+    "email": "carol-<tag>@example.com",
+    "name": "carol <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": true,
+    "otp_verified": false
+   },
+   {
+    "username": "dave-<tag>",
+    "email": "dave-<tag>@example.com",
+    "name": "dave <tag>",
+    "role": "viewer",
+    "is_active": false,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": false,
+    "otp_verified": false
+   },
+   {
+    "username": "eve-<tag>",
+    "email": "eve-<tag>@example.com",
+    "name": "eve <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": false,
+    "otp_verified": false
+   },
+   {
+    "username": "nullie-<tag>",
+    "email": "nullie-<tag>@example.com",
+    "name": "nullie <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": false,
+    "otp_verified": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/invite",
+  "",
+  422,
+  {
+   "detail": "유효하지 않은 역할입니다. 허용: administrator, operator, viewer"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/invite",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "string_too_short",
+     "loc": [
+      "body",
+      "name"
+     ],
+     "msg": "String should have at least 1 character",
+     "input": "",
+     "ctx": {
+      "min_length": 1
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/invite",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "email"
+     ],
+     "msg": "Field required",
+     "input": {
+      "name": "x"
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/invite",
+  "",
+  201,
+  {
+   "username": "new-<tag>",
+   "email": "new-<tag>@example.com",
+   "name": "New",
+   "role": "viewer",
+   "temp_password": "<secret>"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/invite",
+  "",
+  409,
+  {
+   "detail": "이미 등록된 이메일입니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/invite",
+  "이름이 겹치면 번호",
+  201,
+  {
+   "username": "alice-<tag>1",
+   "email": "alice-<tag>@other.example",
+   "name": "Alice 2",
+   "role": "operator",
+   "temp_password": "<secret>"
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/users/alice-<tag>/role",
+  "",
+  422,
+  {
+   "detail": "유효하지 않은 역할입니다. 허용: administrator, operator, viewer"
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/users/alice-<tag>/role",
+  "",
+  200,
+  {
+   "username": "alice-<tag>",
+   "role": "viewer"
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/users/ghost-<tag>/role",
+  "",
+  404,
+  {
+   "detail": "사용자 'ghost-<tag>'을(를) 찾을 수 없습니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/bob-<tag>/deactivate",
+  "",
+  200,
+  {
+   "username": "bob-<tag>",
+   "is_active": false
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/bob-<tag>/activate",
+  "",
+  200,
+  {
+   "username": "bob-<tag>",
+   "is_active": true
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/ghost-<tag>/activate",
+  "",
+  404,
+  {
+   "detail": "사용자 'ghost-<tag>'을(를) 찾을 수 없습니다."
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/users/bob-<tag>/otp",
+  "",
+  200,
+  {
+   "otp_enabled": true,
+   "otp_verified": true,
+   "otp_created_at": null,
+   "otp_last_used_at": null,
+   "otp_failed_attempts": 0
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/users/ghost-<tag>/otp",
+  "",
+  404,
+  {
+   "detail": "사용자 'ghost-<tag>'을(를) 찾을 수 없습니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/eve-<tag>/otp",
+  "",
+  200,
+  {
+   "username": "eve-<tag>",
+   "otp": "<secret>",
+   "must_change_password": true
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/carol-<tag>/otp/enable",
+  "",
+  200,
+  {
+   "username": "carol-<tag>",
+   "otp_enabled": true
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/users/carol-<tag>/otp",
+  "",
+  200,
+  {
+   "otp_enabled": true,
+   "otp_verified": false,
+   "otp_created_at": "<time>",
+   "otp_last_used_at": null,
+   "otp_failed_attempts": 0
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/bob-<tag>/otp/disable",
+  "",
+  200,
+  {
+   "username": "bob-<tag>",
+   "otp_enabled": false
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/bob-<tag>/otp/enable",
+  "",
+  200,
+  {
+   "username": "bob-<tag>",
+   "otp_enabled": true
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/users/bob-<tag>/otp",
+  "",
+  200,
+  {
+   "otp_enabled": true,
+   "otp_verified": false,
+   "otp_created_at": "<time>",
+   "otp_last_used_at": null,
+   "otp_failed_attempts": 0
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/users/nullie-<tag>/otp/reset",
+  "",
+  200,
+  {
+   "username": "nullie-<tag>",
+   "otp_enabled": true
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/users/nullie-<tag>/otp",
+  "",
+  200,
+  {
+   "username": "nullie-<tag>",
+   "otp_enabled": false
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/users/nullie-<tag>/otp",
+  "",
+  200,
+  {
+   "otp_enabled": false,
+   "otp_verified": false,
+   "otp_created_at": null,
+   "otp_last_used_at": null,
+   "otp_failed_attempts": 0
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/users",
+  "",
+  200,
+  [
+   {
+    "username": "alice-<tag>",
+    "email": "alice-<tag>@example.com",
+    "name": "alice <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": false,
+    "otp_verified": false
+   },
+   {
+    "username": "alice-<tag>1",
+    "email": "alice-<tag>@other.example",
+    "name": "Alice 2",
+    "role": "operator",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": true,
+    "otp_verified": false
+   },
+   {
+    "username": "bob-<tag>",
+    "email": "bob-<tag>@example.com",
+    "name": "bob <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": true,
+    "otp_verified": false
+   },
+   {
+    "username": "carol-<tag>",
+    "email": "carol-<tag>@example.com",
+    "name": "carol <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": true,
+    "otp_verified": false
+   },
+   {
+    "username": "dave-<tag>",
+    "email": "dave-<tag>@example.com",
+    "name": "dave <tag>",
+    "role": "viewer",
+    "is_active": false,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": false,
+    "otp_verified": false
+   },
+   {
+    "username": "eve-<tag>",
+    "email": "eve-<tag>@example.com",
+    "name": "eve <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": false,
+    "otp_verified": false
+   },
+   {
+    "username": "new-<tag>",
+    "email": "new-<tag>@example.com",
+    "name": "New",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": true,
+    "otp_verified": false
+   },
+   {
+    "username": "nullie-<tag>",
+    "email": "nullie-<tag>@example.com",
+    "name": "nullie <tag>",
+    "role": "viewer",
+    "is_active": true,
+    "created_at": "<time>",
+    "last_login_at": null,
+    "otp_enabled": false,
+    "otp_verified": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "string_too_short",
+     "loc": [
+      "body",
+      "name"
+     ],
+     "msg": "String should have at least 1 character",
+     "input": "",
+     "ctx": {
+      "min_length": 1
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams",
+  "",
+  403,
+  {
+   "detail": "팀 생성은 조직 관리자만 수행할 수 있습니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams",
+  "",
+  201,
+  {
+   "id": "<id1>",
+   "name": "t-<tag>",
+   "description": "설명",
+   "members": [
+    {
+     "username": "bob-<tag>",
+     "name": "bob <tag>",
+     "email": "bob-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    }
+   ],
+   "created_at": "<time>"
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/teams",
+  "",
+  200,
+  [
+   {
+    "id": "<id1>",
+    "name": "t-<tag>",
+    "description": "설명",
+    "members": [
+     {
+      "username": "bob-<tag>",
+      "name": "bob <tag>",
+      "email": "bob-<tag>@example.com",
+      "role": "viewer",
+      "team_role": "admin"
+     }
+    ],
+    "created_at": "<time>"
+   },
+   {
+    "id": "<id2>",
+    "name": "team1-<tag>",
+    "description": "",
+    "members": [
+     {
+      "username": "alice-<tag>",
+      "name": "alice <tag>",
+      "email": "alice-<tag>@example.com",
+      "role": "viewer",
+      "team_role": "member"
+     },
+     {
+      "username": "bob-<tag>",
+      "name": "bob <tag>",
+      "email": "bob-<tag>@example.com",
+      "role": "viewer",
+      "team_role": "admin"
+     }
+    ],
+    "created_at": "<time>"
+   },
+   {
+    "id": "<id3>",
+    "name": "team2-<tag>",
+    "description": "",
+    "members": [
+     {
+      "username": "alice-<tag>@example.com",
+      "name": "",
+      "email": "",
+      "role": "viewer",
+      "team_role": "admin"
+     }
+    ],
+    "created_at": "<time>"
+   }
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/admin/teams",
+  "팀 관리자",
+  200,
+  [
+   {
+    "id": "<id1>",
+    "name": "t-<tag>",
+    "description": "설명",
+    "members": [
+     {
+      "username": "bob-<tag>",
+      "name": "bob <tag>",
+      "email": "bob-<tag>@example.com",
+      "role": "viewer",
+      "team_role": "admin"
+     }
+    ],
+    "created_at": "<time>"
+   },
+   {
+    "id": "<id2>",
+    "name": "team1-<tag>",
+    "description": "",
+    "members": [
+     {
+      "username": "alice-<tag>",
+      "name": "alice <tag>",
+      "email": "alice-<tag>@example.com",
+      "role": "viewer",
+      "team_role": "member"
+     },
+     {
+      "username": "bob-<tag>",
+      "name": "bob <tag>",
+      "email": "bob-<tag>@example.com",
+      "role": "viewer",
+      "team_role": "admin"
+     }
+    ],
+    "created_at": "<time>"
+   }
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/admin/teams",
+  "",
+  200,
+  []
+ ],
+ [
+  "GET",
+  "/api/v1/admin/teams/<uuid>",
+  "",
+  200,
+  {
+   "id": "<id1>",
+   "name": "t-<tag>",
+   "description": "설명",
+   "members": [
+    {
+     "username": "bob-<tag>",
+     "name": "bob <tag>",
+     "email": "bob-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    }
+   ],
+   "created_at": "<time>"
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/teams/<uuid>",
+  "",
+  403,
+  {
+   "detail": "해당 팀을 관리할 권한이 없습니다."
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/admin/teams/<uuid>",
+  "",
+  404,
+  {
+   "detail": "팀 '<id4>'을(를) 찾을 수 없습니다."
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/teams/<uuid>",
+  "#78",
+  403,
+  {
+   "detail": "해당 팀을 관리할 권한이 없습니다."
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/teams/<uuid>",
+  "",
+  200,
+  {
+   "id": "<id1>",
+   "name": "t-<tag>",
+   "description": "바꿈",
+   "members": [
+    {
+     "username": "bob-<tag>",
+     "name": "bob <tag>",
+     "email": "bob-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    }
+   ],
+   "created_at": "<time>"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams/<uuid>/members",
+  "이메일 → username",
+  200,
+  {
+   "id": "<id1>",
+   "name": "t-<tag>",
+   "members": [
+    {
+     "username": "bob-<tag>",
+     "name": "bob <tag>",
+     "email": "bob-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    },
+    {
+     "username": "carol-<tag>",
+     "name": "carol <tag>",
+     "email": "carol-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "member"
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams/<uuid>/members",
+  "이미 멤버",
+  200,
+  {
+   "id": "<id1>",
+   "name": "t-<tag>",
+   "members": [
+    {
+     "username": "bob-<tag>",
+     "name": "bob <tag>",
+     "email": "bob-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    },
+    {
+     "username": "carol-<tag>",
+     "name": "carol <tag>",
+     "email": "carol-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "member"
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams/<uuid>/members",
+  "",
+  200,
+  {
+   "id": "<id1>",
+   "name": "t-<tag>",
+   "members": [
+    {
+     "username": "bob-<tag>",
+     "name": "bob <tag>",
+     "email": "bob-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    },
+    {
+     "username": "carol-<tag>",
+     "name": "carol <tag>",
+     "email": "carol-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "member"
+    },
+    {
+     "username": "outsider-<tag>",
+     "name": "",
+     "email": "",
+     "role": "viewer",
+     "team_role": "admin"
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams/<uuid>/members",
+  "",
+  422,
+  {
+   "detail": "유효하지 않은 팀 역할입니다. 허용: admin, member"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams/<uuid>/members",
+  "",
+  403,
+  {
+   "detail": "해당 팀을 관리할 권한이 없습니다."
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/teams/<uuid>/members/carol-<tag>/role",
+  "",
+  200,
+  {
+   "id": "<id1>",
+   "name": "t-<tag>",
+   "members": [
+    {
+     "username": "bob-<tag>",
+     "name": "bob <tag>",
+     "email": "bob-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    },
+    {
+     "username": "carol-<tag>",
+     "name": "carol <tag>",
+     "email": "carol-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    },
+    {
+     "username": "outsider-<tag>",
+     "name": "",
+     "email": "",
+     "role": "viewer",
+     "team_role": "admin"
+    }
+   ]
+  }
+ ],
+ [
+  "PUT",
+  "/api/v1/admin/teams/<uuid>/members/nobody/role",
+  "",
+  404,
+  {
+   "detail": "사용자 'nobody'은(는) 팀 멤버가 아닙니다."
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/teams/<uuid>/members/outsider-<tag>",
+  "",
+  200,
+  {
+   "id": "<id1>",
+   "name": "t-<tag>",
+   "members": [
+    {
+     "username": "bob-<tag>",
+     "name": "bob <tag>",
+     "email": "bob-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    },
+    {
+     "username": "carol-<tag>",
+     "name": "carol <tag>",
+     "email": "carol-<tag>@example.com",
+     "role": "viewer",
+     "team_role": "admin"
+    }
+   ]
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/teams/<uuid>/members/outsider-<tag>",
+  "",
+  404,
+  {
+   "detail": "사용자 'outsider-<tag>'은(는) 팀 멤버가 아닙니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/admin/teams",
+  "같은 이름",
+  500,
+  {
+   "detail": "내부 서버 오류가 발생했습니다."
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/teams/<uuid>",
+  "",
+  204,
+  ""
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/teams/<uuid>",
+  "",
+  404,
+  {
+   "detail": "팀 '<id1>'을(를) 찾을 수 없습니다."
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/users/alice-<tag>",
+  "",
+  400,
+  {
+   "detail": "본인 계정은 삭제할 수 없습니다."
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/users/alice-<tag>",
+  "",
+  200,
+  {
+   "username": "alice-<tag>",
+   "teams_updated": 2,
+   "tokens_deleted": 4
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/admin/users/alice-<tag>",
+  "",
+  404,
+  {
+   "detail": "사용자 'alice-<tag>'을(를) 찾을 수 없습니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/tokens",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "literal_error",
+     "loc": [
+      "body",
+      "scope_type"
+     ],
+     "msg": "Input should be 'organization', 'project' or 'workspace'",
+     "input": "x",
+     "ctx": {
+      "expected": "'organization', 'project' or 'workspace'"
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/tokens",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "string_too_short",
+     "loc": [
+      "body",
+      "description"
+     ],
+     "msg": "String should have at least 1 character",
+     "input": "",
+     "ctx": {
+      "min_length": 1
+     }
+    },
+    {
+     "type": "datetime_from_date_parsing",
+     "loc": [
+      "body",
+      "expires_at"
+     ],
+     "msg": "Input should be a valid datetime or date, input is too short",
+     "input": "nope",
+     "ctx": {
+      "error": "input is too short"
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/tokens",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "string_too_long",
+     "loc": [
+      "body",
+      "description"
+     ],
+     "msg": "String should have at most 255 characters",
+     "input": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+     "ctx": {
+      "max_length": 255
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/tokens",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "value_error",
+     "loc": [
+      "body"
+     ],
+     "msg": "Value error, Workspace 스코프는 하나 이상의 Workspace ID가 필요합니다",
+     "input": {
+      "description": "d",
+      "scope_type": "workspace"
+     },
+     "ctx": {
+      "error": {}
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/tokens",
+  "",
+  401,
+  {
+   "detail": "인증이 필요합니다."
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/tokens",
+  "",
+  400,
+  {
+   "detail": "허용 기간 초과: 최대 90일까지 설정 가능합니다"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/tokens",
+  "",
+  201,
+  {
+   "id": "<id5>",
+   "token": "<api-token>",
+   "description": "org-<tag>",
+   "scope_type": "organization",
+   "scope_resources": [],
+   "created_at": "<time>",
+   "expires_at": "<time>"
+  }
+ ],
+ [
+  "POST",
+  "/api/v1/tokens",
+  "",
+  201,
+  {
+   "id": "<id6>",
+   "token": "<api-token>",
+   "description": "ws-<tag>",
+   "scope_type": "workspace",
+   "scope_resources": [
+    "w1"
+   ],
+   "created_at": "<time>",
+   "expires_at": "<time>"
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/tokens",
+  "",
+  200,
+  [
+   {
+    "id": "<id5>",
+    "description": "org-<tag>",
+    "scope_type": "organization",
+    "scope_resources": [],
+    "created_at": "<time>",
+    "expires_at": "<time>",
+    "last_used_at": null,
+    "is_active": true
+   },
+   {
+    "id": "<id6>",
+    "description": "ws-<tag>",
+    "scope_type": "workspace",
+    "scope_resources": [
+     "w1"
+    ],
+    "created_at": "<time>",
+    "expires_at": "<time>",
+    "last_used_at": null,
+    "is_active": true
+   }
+  ]
+ ],
+ [
+  "PATCH",
+  "/api/v1/tokens/<uuid>",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "value_error",
+     "loc": [
+      "body"
+     ],
+     "msg": "Value error, 수정할 항목이 하나 이상 필요합니다",
+     "input": {},
+     "ctx": {
+      "error": {}
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "PATCH",
+  "/api/v1/tokens/<uuid>",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "value_error",
+     "loc": [
+      "body"
+     ],
+     "msg": "Value error, Organization 스코프는 리소스를 지정할 수 없습니다",
+     "input": {
+      "scope_type": "organization",
+      "scope_resources": [
+       "a"
+      ]
+     },
+     "ctx": {
+      "error": {}
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "PATCH",
+  "/api/v1/tokens/<uuid>",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "literal_error",
+     "loc": [
+      "body",
+      "scope_type"
+     ],
+     "msg": "Input should be 'organization', 'project' or 'workspace'",
+     "input": "team",
+     "ctx": {
+      "expected": "'organization', 'project' or 'workspace'"
+     }
+    }
+   ]
+  }
+ ],
+ [
+  "PATCH",
+  "/api/v1/tokens/<uuid>",
+  "",
+  200,
+  {
+   "id": "<id5>",
+   "description": "renamed",
+   "scope_type": "organization",
+   "scope_resources": [],
+   "created_at": "<time>",
+   "expires_at": "<time>",
+   "last_used_at": null,
+   "is_active": true
+  }
+ ],
+ [
+  "PATCH",
+  "/api/v1/tokens/<uuid>",
+  "",
+  200,
+  {
+   "id": "<id5>",
+   "description": "renamed",
+   "scope_type": "organization",
+   "scope_resources": [],
+   "created_at": "<time>",
+   "expires_at": "<time>",
+   "last_used_at": null,
+   "is_active": true
+  }
+ ],
+ [
+  "PATCH",
+  "/api/v1/tokens/<uuid>",
+  "",
+  400,
+  {
+   "detail": "workspace 스코프는 하나 이상의 Workspace가 필요합니다"
+  }
+ ],
+ [
+  "PATCH",
+  "/api/v1/tokens/<uuid>",
+  "",
+  200,
+  {
+   "id": "<id6>",
+   "description": "ws-<tag>",
+   "scope_type": "project",
+   "scope_resources": [
+    "p9"
+   ],
+   "created_at": "<time>",
+   "expires_at": "<time>",
+   "last_used_at": null,
+   "is_active": true
+  }
+ ],
+ [
+  "PATCH",
+  "/api/v1/tokens/<uuid>",
+  "",
+  404,
+  {
+   "detail": "토큰을 찾을 수 없습니다"
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/tokens/<uuid>",
+  "",
+  204,
+  ""
+ ],
+ [
+  "GET",
+  "/api/v1/tokens",
+  "",
+  200,
+  [
+   {
+    "id": "<id5>",
+    "description": "renamed",
+    "scope_type": "organization",
+    "scope_resources": [],
+    "created_at": "<time>",
+    "expires_at": "<time>",
+    "last_used_at": null,
+    "is_active": true
+   },
+   {
+    "id": "<id6>",
+    "description": "ws-<tag>",
+    "scope_type": "project",
+    "scope_resources": [
+     "p9"
+    ],
+    "created_at": "<time>",
+    "expires_at": "<time>",
+    "last_used_at": null,
+    "is_active": false
+   }
+  ]
+ ],
+ [
+  "DELETE",
+  "/api/v1/tokens/<uuid>",
+  "",
+  204,
+  ""
+ ],
+ [
+  "DELETE",
+  "/api/v1/tokens/<uuid>",
+  "",
+  404,
+  {
+   "detail": "토큰을 찾을 수 없습니다"
+  }
+ ],
+ [
+  "DELETE",
+  "/api/v1/tokens/expired",
+  "",
+  200,
+  {
+   "revoked_count": 1
+  }
+ ],
+ [
+  "GET",
+  "/api/v1/tokens",
+  "",
+  200,
+  []
+ ],
+ [
+  "GET",
+  "/api/v1/tokens",
+  "",
+  401,
+  {
+   "detail": "인증이 필요합니다."
+  }
+ ]
+]

@@ -1,0 +1,3458 @@
+{
+ "0": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "line1\nline2 한글\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "line1\nline2 한글\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "e1\nline2 한글\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "�\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "li",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "1\nline2 한글\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    200,
+    "line1\nline2 한글\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "line1\nline2 한글\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "e1\nline2 한글\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "�\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "li",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "1\nline2 한글\n",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ],
+ "1": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "out",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "out",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "ut",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "ou",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    200,
+    "out",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "out",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "ut",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "ou",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ],
+ "2": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    200,
+    "",
+    {
+     "content-type": "text/plain; charset=utf-8",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ],
+ "3": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    404,
+    "nope 한글",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ],
+ "4": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    "{\"detail\": \"x\"}",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ],
+ "5": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ],
+ "6": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ],
+ "7": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ],
+ "8": [
+  [
+   [
+    200,
+    {
+     "data": {
+      "id": "plan-run_1",
+      "type": "plans",
+      "attributes": {
+       "status": "running",
+       "log-read-url": "https://gateway.example/api/v2/plans/plan-run_1/log/<sig>",
+       "has-changes": true
+      }
+     }
+    },
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1",
+     "query": "",
+     "body": "",
+     "headers": {
+      "authorization": "Bearer <jwt>"
+     }
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    502,
+    "upstream service error",
+    {
+     "content-type": "application/json",
+     "x-ratelimit-limit": "1000",
+     "content-security-policy": "script-src 'self'",
+     "x-content-type-options": "nosniff",
+     "x-frame-options": "DENY",
+     "referrer-policy": "strict-origin-when-cross-origin",
+     "x-xss-protection": "1; mode=block",
+     "vary": "Origin"
+    },
+    0
+   ],
+   [
+    {
+     "method": "GET",
+     "path": "/api/v1/runs/run_1/logs",
+     "query": "",
+     "body": "",
+     "headers": {}
+    }
+   ]
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ],
+  [
+   [
+    500,
+    {
+     "detail": "내부 서버 오류가 발생했습니다."
+    },
+    {
+     "content-type": "application/json"
+    },
+    0
+   ],
+   []
+  ]
+ ]
+}

@@ -1,0 +1,345 @@
+[
+ [
+  200,
+  {
+   "detail": "Run cancelled",
+   "run_id": "q-<tag>",
+   "status": "cancelled"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "detail": "Run cancelled",
+   "run_id": "r-<tag>",
+   "status": "cancelled"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "detail": "Run cancelled",
+   "run_id": "n-<tag>",
+   "status": "cancelled"
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "detail": "Run cancelled",
+   "run_id": "a-<tag>",
+   "status": "cancelled"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "이미 종료된 Run은 취소할 수 없습니다: completed",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "이미 종료된 Run은 취소할 수 없습니다: cancelled",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Run not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  "cancel marks",
+  [
+   true,
+   true,
+   true,
+   true
+  ],
+  false,
+  false
+ ],
+ [
+  403,
+  {
+   "error": {
+    "code": "FORBIDDEN",
+    "message": "승인자를 알 수 없습니다.",
+    "status": 403,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "plan 이 24시간보다 오래되었습니다. plan 을 다시 실행하세요.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "plan 이 24시간보다 오래되었습니다. plan 을 다시 실행하세요.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "plan 이 24시간보다 오래되었습니다. plan 을 다시 실행하세요.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "plan 이 24시간보다 오래되었습니다. plan 을 다시 실행하세요.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "plan 이 24시간보다 오래되었습니다. plan 을 다시 실행하세요.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "approvals": []
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "run_id": "s1-<tag>",
+   "status": "applying",
+   "approved": true
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "approvals": [
+    {
+     "id": "<appr>",
+     "run_id": "s1-<tag>",
+     "approver_id": "alice",
+     "approver_email": "alice",
+     "status": "approved",
+     "comment": null,
+     "created_at": "<time>",
+     "responded_at": "<time>"
+    }
+   ]
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "plan 또는 destroy Run만 승인할 수 있습니다.",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  404,
+  {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "Run not found",
+    "status": 404,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "detail": "Run discarded",
+   "run_id": "x-<tag>",
+   "status": "cancelled"
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "승인 대기 상태가 아닙니다: cancelled",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  200,
+  {
+   "approvals": [
+    {
+     "id": "<appr>",
+     "run_id": "x-<tag>",
+     "approver_id": "bob",
+     "approver_email": "bob",
+     "status": "rejected",
+     "comment": null,
+     "created_at": "<time>",
+     "responded_at": "<time>"
+    }
+   ]
+  },
+  "",
+  false
+ ],
+ [
+  400,
+  {
+   "error": {
+    "code": "BAD_REQUEST",
+    "message": "승인 대기 상태가 아닙니다: completed",
+    "status": 400,
+    "request_id": "<hex>",
+    "timestamp": "<time>"
+   }
+  },
+  "",
+  false
+ ],
+ [
+  "rows",
+  [
+   [
+    "cancelled",
+    null,
+    0,
+    1
+   ],
+   [
+    "cancelled",
+    null,
+    0,
+    1
+   ],
+   [
+    "cancelled",
+    null,
+    0,
+    1
+   ],
+   [
+    "cancelled",
+    null,
+    0,
+    1
+   ],
+   [
+    "cancelled",
+    null,
+    0,
+    1
+   ]
+  ]
+ ],
+ [
+  "approved",
+  [
+   [
+    null,
+    0
+   ]
+  ]
+ ]
+]

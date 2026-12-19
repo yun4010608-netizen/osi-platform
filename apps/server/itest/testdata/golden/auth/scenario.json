@@ -1,0 +1,1569 @@
+[
+ [
+  "GET",
+  "/health",
+  "",
+  200,
+  {
+   "status": "ok",
+   "service": "auth-service",
+   "services": {}
+  },
+  []
+ ],
+ [
+  "GET",
+  "/api/v1/auth/providers",
+  "",
+  200,
+  {
+   "providers": [],
+   "local_auth_enabled": true
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "username"
+     ],
+     "msg": "Field required",
+     "input": {}
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "password"
+     ],
+     "msg": "Field required",
+     "input": {}
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "string_type",
+     "loc": [
+      "body",
+      "username"
+     ],
+     "msg": "Input should be a valid string",
+     "input": 1
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "alice",
+  401,
+  {
+   "detail": "잘못된 사용자명 또는 비밀번호입니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "dave",
+  401,
+  {
+   "detail": "잘못된 사용자명 또는 비밀번호입니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "alice",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "alice-<tag>@example.com",
+      "email": "alice-<tag>@example.com",
+      "name": "alice <tag>",
+      "roles": [
+       "operator"
+      ],
+      "teams": [
+       "<id1>",
+       "<id2>"
+      ],
+      "admin_teams": [
+       "<id2>"
+      ],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "alice-<tag>"
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800,
+   "must_change_password": false,
+   "user": {
+    "username": "alice-<tag>",
+    "name": "alice <tag>",
+    "email": "alice-<tag>@example.com",
+    "role": "operator"
+   }
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "bob",
+  200,
+  {
+   "otp_required": true,
+   "otp_setup_required": false,
+   "otp_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "bob-<tag>@example.com",
+      "email": "bob-<tag>@example.com",
+      "name": "bob <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "provider": "local",
+      "type": "otp_pending",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+300>",
+      "username": "bob-<tag>"
+     }
+    }
+   },
+   "user": {
+    "username": "bob-<tag>",
+    "name": "bob <tag>",
+    "email": "bob-<tag>@example.com"
+   }
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "carol",
+  200,
+  {
+   "otp_required": true,
+   "otp_setup_required": true,
+   "otp_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "carol-<tag>@example.com",
+      "email": "carol-<tag>@example.com",
+      "name": "carol <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "provider": "local",
+      "type": "otp_pending",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+300>",
+      "username": "carol-<tag>"
+     }
+    }
+   },
+   "user": {
+    "username": "carol-<tag>",
+    "name": "carol <tag>",
+    "email": "carol-<tag>@example.com"
+   }
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "eve",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "eve-<tag>@example.com",
+      "email": "eve-<tag>@example.com",
+      "name": "eve <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "teams": [],
+      "admin_teams": [],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "eve-<tag>",
+      "pwd_change_required": true
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800,
+   "must_change_password": true,
+   "user": {
+    "username": "eve-<tag>",
+    "name": "eve <tag>",
+    "email": "eve-<tag>@example.com",
+    "role": "viewer"
+   }
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "nullie",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "nullie-<tag>@example.com",
+      "email": "nullie-<tag>@example.com",
+      "name": "nullie <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "teams": [],
+      "admin_teams": [],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "nullie-<tag>"
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800,
+   "must_change_password": null,
+   "user": {
+    "username": "nullie-<tag>",
+    "name": "nullie <tag>",
+    "email": "nullie-<tag>@example.com",
+    "role": "viewer"
+   }
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/auth/me",
+  "",
+  401,
+  {
+   "detail": "인증이 필요합니다."
+  },
+  []
+ ],
+ [
+  "GET",
+  "/api/v1/auth/me",
+  "",
+  401,
+  {
+   "detail": "유효하지 않은 토큰입니다."
+  },
+  []
+ ],
+ [
+  "GET",
+  "/api/v1/auth/me",
+  "alice",
+  200,
+  {
+   "username": "alice-<tag>",
+   "name": "alice <tag>",
+   "email": "alice-<tag>@example.com",
+   "role": "operator",
+   "must_change_password": false,
+   "teams": [
+    {
+     "id": "<id1>",
+     "name": "team1-<tag>",
+     "team_role": "member"
+    },
+    {
+     "id": "<id2>",
+     "name": "team2-<tag>",
+     "team_role": "admin"
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "GET",
+  "/api/v1/auth/me",
+  "otp 토큰",
+  401,
+  {
+   "detail": "유효하지 않은 토큰입니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/setup",
+  "",
+  401,
+  {
+   "detail": "인증이 필요합니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/setup",
+  "확인된 OTP",
+  409,
+  {
+   "detail": "이미 OTP가 등록되어 있습니다. 바꾸려면 관리자에게 재발급을 요청하세요."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/setup",
+  "carol",
+  200,
+  {
+   "secret": "<otp-secret>",
+   "provisioning_uri": "otpauth://totp/OSI%20Platform:carol-<tag>%40example.com?secret=<otp-secret>&issuer=OSI%20Platform",
+   "qr_data": "otpauth://totp/OSI%20Platform:carol-<tag>%40example.com?secret=<otp-secret>&issuer=OSI%20Platform"
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/verify",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "code"
+     ],
+     "msg": "Field required",
+     "input": {
+      "otp_token": {
+       "<jwt>": {
+        "header": {
+         "alg": "HS256",
+         "typ": "JWT"
+        },
+        "claims": {
+         "sub": "carol-<tag>@example.com",
+         "email": "carol-<tag>@example.com",
+         "name": "carol <tag>",
+         "roles": [
+          "viewer"
+         ],
+         "provider": "local",
+         "type": "otp_pending",
+         "jti": "<jti>",
+         "iat": "<iat>",
+         "exp": "<iat+300>",
+         "username": "carol-<tag>"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/verify",
+  "",
+  401,
+  {
+   "detail": "잘못된 OTP 코드입니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/verify",
+  "carol",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "carol-<tag>@example.com",
+      "email": "carol-<tag>@example.com",
+      "name": "carol <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "teams": [],
+      "admin_teams": [],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "carol-<tag>"
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800,
+   "must_change_password": false,
+   "user": {
+    "username": "carol-<tag>",
+    "name": "carol <tag>",
+    "email": "carol-<tag>@example.com",
+    "role": "viewer"
+   }
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/validate",
+  "",
+  401,
+  {
+   "detail": "잘못된 OTP 코드입니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/validate",
+  "bob",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "bob-<tag>@example.com",
+      "email": "bob-<tag>@example.com",
+      "name": "bob <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "teams": [
+       "<id1>"
+      ],
+      "admin_teams": [
+       "<id1>"
+      ],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "bob-<tag>"
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800,
+   "must_change_password": false,
+   "user": {
+    "username": "bob-<tag>",
+    "name": "bob <tag>",
+    "email": "bob-<tag>@example.com",
+    "role": "viewer"
+   }
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/validate",
+  "carol",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "carol-<tag>@example.com",
+      "email": "carol-<tag>@example.com",
+      "name": "carol <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "teams": [],
+      "admin_teams": [],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "carol-<tag>"
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800,
+   "must_change_password": false,
+   "user": {
+    "username": "carol-<tag>",
+    "name": "carol <tag>",
+    "email": "carol-<tag>@example.com",
+    "role": "viewer"
+   }
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/auth/otp/validate",
+  "",
+  401,
+  {
+   "detail": "유효하지 않은 OTP 토큰입니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/change-password",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "string_too_short",
+     "loc": [
+      "body",
+      "new_password"
+     ],
+     "msg": "String should have at least 8 characters",
+     "input": "short",
+     "ctx": {
+      "min_length": 8
+     }
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/change-password",
+  "",
+  401,
+  {
+   "detail": "인증이 필요합니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/change-password",
+  "",
+  400,
+  {
+   "detail": "현재 비밀번호가 올바르지 않습니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/change-password",
+  "eve",
+  200,
+  {
+   "message": "비밀번호가 변경되었습니다.",
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "eve-<tag>@example.com",
+      "email": "eve-<tag>@example.com",
+      "name": "eve <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "teams": [],
+      "admin_teams": [],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "eve-<tag>",
+      "tv": 1
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "GET",
+  "/api/v1/auth/me",
+  "eve",
+  200,
+  {
+   "username": "eve-<tag>",
+   "name": "eve <tag>",
+   "email": "eve-<tag>@example.com",
+   "role": "viewer",
+   "must_change_password": false,
+   "teams": []
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/login",
+  "eve",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "eve-<tag>@example.com",
+      "email": "eve-<tag>@example.com",
+      "name": "eve <tag>",
+      "roles": [
+       "viewer"
+      ],
+      "teams": [],
+      "admin_teams": [],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "eve-<tag>",
+      "tv": 1
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800,
+   "must_change_password": false,
+   "user": {
+    "username": "eve-<tag>",
+    "name": "eve <tag>",
+    "email": "eve-<tag>@example.com",
+    "role": "viewer"
+   }
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/auth/token/refresh",
+  "",
+  401,
+  {
+   "detail": "유효하지 않거나 만료된 리프레시 토큰입니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/token/refresh",
+  "CSRF 없음",
+  403,
+  {
+   "detail": "CSRF 검증 실패"
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/token/refresh",
+  "CSRF 다름",
+  403,
+  {
+   "detail": "CSRF 검증 실패"
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/token/refresh",
+  "회전",
+  200,
+  {
+   "access_token": {
+    "<jwt>": {
+     "header": {
+      "alg": "HS256",
+      "typ": "JWT"
+     },
+     "claims": {
+      "sub": "alice-<tag>@example.com",
+      "email": "alice-<tag>@example.com",
+      "name": "",
+      "roles": [
+       "operator"
+      ],
+      "teams": [
+       "<id1>",
+       "<id2>"
+      ],
+      "admin_teams": [
+       "<id2>"
+      ],
+      "provider": "local",
+      "type": "access",
+      "jti": "<jti>",
+      "iat": "<iat>",
+      "exp": "<iat+1800>",
+      "username": "alice-<tag>"
+     }
+    }
+   },
+   "token_type": "bearer",
+   "expires_in": 1800
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<random>",
+    "httponly": false,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<jwt>",
+    "httponly": true,
+    "secure": true,
+    "samesite": "none",
+    "path": "/",
+    "deleted": false
+   }
+  ]
+ ],
+ [
+  "POST",
+  "refresh again",
+  "유예 안",
+  200,
+  true,
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/logout",
+  "",
+  200,
+  {
+   "message": "로그아웃되었습니다."
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<empty>",
+    "httponly": false,
+    "secure": false,
+    "samesite": "lax",
+    "path": "/",
+    "deleted": true
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<empty>",
+    "httponly": false,
+    "secure": false,
+    "samesite": "lax",
+    "path": "/",
+    "deleted": true
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/api/v1/auth/token/refresh",
+  "로그아웃한 토큰",
+  401,
+  {
+   "detail": "유효하지 않거나 만료된 리프레시 토큰입니다."
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/auth/logout",
+  "토큰 없음",
+  200,
+  {
+   "message": "로그아웃되었습니다."
+  },
+  [
+   {
+    "name": "osi_csrf_token",
+    "value": "<empty>",
+    "httponly": false,
+    "secure": false,
+    "samesite": "lax",
+    "path": "/",
+    "deleted": true
+   },
+   {
+    "name": "osi_refresh_token",
+    "value": "<empty>",
+    "httponly": false,
+    "secure": false,
+    "samesite": "lax",
+    "path": "/",
+    "deleted": true
+   }
+  ]
+ ],
+ [
+  "POST",
+  "/internal/users/batch",
+  "",
+  200,
+  [
+   {
+    "id": "<id3>",
+    "username": "alice-<tag>",
+    "email": "alice-<tag>@example.com",
+    "name": "alice <tag>"
+   },
+   {
+    "id": "<id4>",
+    "username": "bob-<tag>",
+    "email": "bob-<tag>@example.com",
+    "name": "bob <tag>"
+   }
+  ],
+  []
+ ],
+ [
+  "POST",
+  "/internal/users/batch",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "list_type",
+     "loc": [
+      "body",
+      "user_ids"
+     ],
+     "msg": "Input should be a valid list",
+     "input": "x"
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/token/verify",
+  "org",
+  200,
+  {
+   "user_id": "<id3>",
+   "username": "alice-<tag>",
+   "email": "alice-<tag>@example.com",
+   "name": "alice <tag>",
+   "roles": [
+    "operator"
+   ],
+   "scope_type": "organization",
+   "scope_resources": [
+    "org-1"
+   ],
+   "teams": [
+    "<id1>",
+    "<id2>"
+   ],
+   "admin_teams": [
+    "<id2>"
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/token/verify",
+  "team",
+  200,
+  {
+   "user_id": "<id3>",
+   "username": "alice-<tag>",
+   "email": "alice-<tag>@example.com",
+   "name": "alice <tag>",
+   "roles": [
+    "operator"
+   ],
+   "scope_type": "team",
+   "scope_resources": [
+    "<id2>",
+    "team-x"
+   ],
+   "teams": [
+    "<id2>",
+    "team-x"
+   ],
+   "admin_teams": [
+    "<id2>"
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/token/verify",
+  "expired",
+  401,
+  {
+   "detail": "유효하지 않은 API 토큰입니다"
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/token/verify",
+  "revoked",
+  401,
+  {
+   "detail": "유효하지 않은 API 토큰입니다"
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/token/verify",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "token_hash"
+     ],
+     "msg": "Field required",
+     "input": {}
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/service-token",
+  "",
+  200,
+  {
+   "token": {
+    "<jwt>": {
+     "header": {
+      "alg": "RS256",
+      "kid": "<key5>",
+      "typ": "JWT"
+     },
+     "claims": {
+      "iss": "http://127.0.0.1:8000",
+      "sub": "organization:system:project:internal:workspace:lock-service",
+      "aud": "aws",
+      "iat": "<iat>",
+      "exp": "<iat+7200>",
+      "organization_id": "system",
+      "project_id": "internal",
+      "workspace_id": "lock-service",
+      "run_id": "aws-auth-test",
+      "https://aws.amazon.com/tags": {
+       "principal_tags": {
+        "osi-kind": [
+         "service"
+        ]
+       },
+       "transitive_tag_keys": [
+        "osi-kind"
+       ]
+      }
+     }
+    }
+   }
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/service-token",
+  "run 태그",
+  200,
+  {
+   "token": {
+    "<jwt>": {
+     "header": {
+      "alg": "RS256",
+      "kid": "<key5>",
+      "typ": "JWT"
+     },
+     "claims": {
+      "iss": "http://127.0.0.1:8000",
+      "sub": "organization:system:project:internal:workspace:x",
+      "aud": "aws",
+      "iat": "<iat>",
+      "exp": "<iat+7200>",
+      "organization_id": "system",
+      "project_id": "internal",
+      "workspace_id": "x",
+      "run_id": "aws-auth-test",
+      "https://aws.amazon.com/tags": {
+       "principal_tags": {
+        "osi-kind": [
+         "run"
+        ],
+        "osi-state-key": [
+         "ws/a=b"
+        ]
+       },
+       "transitive_tag_keys": [
+        "osi-kind",
+        "osi-state-key"
+       ]
+      }
+     }
+    }
+   }
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/service-token",
+  "",
+  400,
+  {
+   "detail": "세션 태그 osi-state-key 에 AWS 태그로 쓸 수 없는 문자가 있습니다: 'bad;key'"
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/service-token",
+  "",
+  200,
+  {
+   "token": {
+    "<jwt>": {
+     "header": {
+      "alg": "RS256",
+      "kid": "<key5>",
+      "typ": "JWT"
+     },
+     "claims": {
+      "iss": "https://issuer.example.com",
+      "sub": "organization:system:project:internal:workspace:x",
+      "aud": "aws",
+      "iat": "<iat>",
+      "exp": "<iat+7200>",
+      "organization_id": "system",
+      "project_id": "internal",
+      "workspace_id": "x",
+      "run_id": "aws-auth-test",
+      "https://aws.amazon.com/tags": {
+       "principal_tags": {
+        "osi-kind": [
+         "service"
+        ]
+       },
+       "transitive_tag_keys": [
+        "osi-kind"
+       ]
+      }
+     }
+    }
+   }
+  },
+  []
+ ],
+ [
+  "POST",
+  "/internal/service-token",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "service"
+     ],
+     "msg": "Field required",
+     "input": {}
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "GET",
+  "/.well-known/openid-configuration",
+  "",
+  200,
+  {
+   "issuer": "http://127.0.0.1:8000",
+   "jwks_uri": "http://127.0.0.1:8000/.well-known/jwks.json",
+   "response_types_supported": [
+    "id_token"
+   ],
+   "subject_types_supported": [
+    "public"
+   ],
+   "id_token_signing_alg_values_supported": [
+    "RS256"
+   ],
+   "claims_supported": [
+    "sub",
+    "aud",
+    "iss",
+    "iat",
+    "exp",
+    "organization_id",
+    "project_id",
+    "workspace_id",
+    "run_id"
+   ]
+  },
+  []
+ ],
+ [
+  "GET",
+  "/.well-known/jwks.json",
+  "",
+  200,
+  {
+   "keys": [
+    {
+     "kty": "RSA",
+     "use": "sig",
+     "alg": "RS256",
+     "kid": "<key5>",
+     "n": "<n>",
+     "e": "AQAB"
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/oidc/token",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "organization_id"
+     ],
+     "msg": "Field required",
+     "input": {}
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "project_id"
+     ],
+     "msg": "Field required",
+     "input": {}
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "workspace_id"
+     ],
+     "msg": "Field required",
+     "input": {}
+    },
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "run_id"
+     ],
+     "msg": "Field required",
+     "input": {}
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/oidc/token",
+  "",
+  200,
+  {
+   "token": {
+    "<jwt>": {
+     "header": {
+      "alg": "RS256",
+      "kid": "<key5>",
+      "typ": "JWT"
+     },
+     "claims": {
+      "iss": "http://127.0.0.1:8000",
+      "sub": "organization:o:project:p:workspace:w",
+      "aud": "aws",
+      "iat": "<iat>",
+      "exp": "<iat+7200>",
+      "organization_id": "o",
+      "project_id": "p",
+      "workspace_id": "w",
+      "run_id": "r",
+      "https://aws.amazon.com/tags": {
+       "principal_tags": {
+        "osi-kind": [
+         "run"
+        ],
+        "osi-state-key": [
+         "o/p/w.tfstate"
+        ]
+       },
+       "transitive_tag_keys": [
+        "osi-kind",
+        "osi-state-key"
+       ]
+      }
+     }
+    }
+   },
+   "expires_in": 7200,
+   "token_type": "Bearer"
+  },
+  []
+ ],
+ [
+  "POST",
+  "/api/v1/oidc/token",
+  "",
+  400,
+  {
+   "detail": "세션 태그 osi-state-key 에 AWS 태그로 쓸 수 없는 문자가 있습니다: \"bad'key\""
+  },
+  []
+ ],
+ [
+  "GET",
+  "/api/v1/oidc/config",
+  "",
+  200,
+  {
+   "issuer_url": "http://127.0.0.1:8000",
+   "signing_algorithm": "RS256",
+   "token_expiration_minutes": 120,
+   "key_rotation_interval_hours": 24,
+   "current_key_id": "<key5>",
+   "previous_key_id": null,
+   "previous_key_expires_at": null,
+   "updated_at": "<time>"
+  },
+  []
+ ],
+ [
+  "PATCH",
+  "/api/v1/oidc/config",
+  "",
+  422,
+  {
+   "detail": [
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "body",
+      "token_expiration_minutes"
+     ],
+     "msg": "Input should be greater than or equal to 1",
+     "input": 0,
+     "ctx": {
+      "ge": 1
+     }
+    },
+    {
+     "type": "less_than_equal",
+     "loc": [
+      "body",
+      "key_rotation_interval_hours"
+     ],
+     "msg": "Input should be less than or equal to 8760",
+     "input": 9000,
+     "ctx": {
+      "le": 8760
+     }
+    }
+   ]
+  },
+  []
+ ],
+ [
+  "PATCH",
+  "/api/v1/oidc/config",
+  "",
+  422,
+  {
+   "detail": "Issuer URL must use http or https scheme, got 'ftp'"
+  },
+  []
+ ],
+ [
+  "GET",
+  "/nope",
+  "",
+  404,
+  {
+   "detail": "Not Found"
+  },
+  []
+ ],
+ [
+  "GET",
+  "/api/v1/auth/login",
+  "",
+  405,
+  {
+   "detail": "Method Not Allowed"
+  },
+  []
+ ]
+]
