@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ko" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-state-lock-access" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">Run 의 상태·잠금 접근 범위 | OSI Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://yun4010608-netizen.github.io/osi-platform/state-lock-access"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" property="og:locale:alternate" content="en"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Run 의 상태·잠금 접근 범위 | OSI Platform"><meta data-rh="true" name="description" content="&quot;잠금 테이블을 OpenTofu 상태 잠금과 같이 쓴다&quot; 는 백로그 항목을 따져 보고 권장안(B+C)으로"><meta data-rh="true" property="og:description" content="&quot;잠금 테이블을 OpenTofu 상태 잠금과 같이 쓴다&quot; 는 백로그 항목을 따져 보고 권장안(B+C)으로"><link data-rh="true" rel="icon" href="/osi-platform/img/osi-mark.svg"><link data-rh="true" rel="canonical" href="https://yun4010608-netizen.github.io/osi-platform/state-lock-access"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/state-lock-access" hreflang="ko"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/en/state-lock-access" hreflang="en"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/state-lock-access" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Run 의 상태·잠금 접근 범위","item":"https://yun4010608-netizen.github.io/osi-platform/state-lock-access"}]}</script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="/osi-platform/assets/css/styles.27f2a3f8.css">
+<script src="/osi-platform/assets/js/runtime~main.58f6ee70.js" defer="defer"></script>
+<script src="/osi-platform/assets/js/main.dd758833.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="본문으로 건너뛰기"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">본문으로 건너뛰기</a></div><nav aria-label="메인" class="theme-layout-navbar navbar navbar--fixed-top navbar--dark"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="사이드바 펼치거나 접기" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/osi-platform/"><div class="navbar__logo"><img src="/osi-platform/img/osi-mark.svg" alt="OSI Platform" class="themedComponent_mlkZ themedComponent--light_NVdE" height="28" width="28"><img src="/osi-platform/img/osi-mark.svg" alt="OSI Platform" class="themedComponent_mlkZ themedComponent--dark_xIcU" height="28" width="28"></div><b class="navbar__title text--truncate">osi platform</b></a><a class="navbar__item navbar__link" href="/osi-platform/">시작하기</a><a class="navbar__item navbar__link" href="/osi-platform/environments">가이드</a><a class="navbar__item navbar__link" href="/osi-platform/licenses">참조</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/osi-platform/comparison">설계 근거</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbarSearchContainer_Bca1"><div class="navbar__search searchBarContainer_NW3z" dir="ltr"><svg aria-hidden="true" class="searchIcon_T3tP" focusable="false" viewBox="0 0 16 16"><path fill="currentColor" d="M6.02945 10.20327a4.17382 4.17382 0 1 1 4.17382-4.17382 4.15609 4.15609 0 0 1-4.17382 4.17382Zm9.69195 4.2199-4.8225-4.82338A5.88021 5.88021 0 0 0 12.058 6.02856 6.00467 6.00467 0 1 0 9.59979 10.8989l4.82338 4.82338a.89729.89729 0 0 0 1.29912 0 .89749.89749 0 0 0-.00087-1.29909Z"></path></svg><input placeholder="문서 검색" aria-label="Search" class="navbar__search-input searchInput_YFbd" value=""><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href="#" aria-haspopup="true" aria-expanded="false" role="button" class="navbar__link"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" class="iconLanguage_nlXk"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"></path></svg>한국어</a><ul class="dropdown__menu"><li><a href="/osi-platform/state-lock-access" target="_self" rel="noopener noreferrer" class="dropdown__link dropdown__link--active" lang="ko">한국어</a></li><li><a href="/osi-platform/en/state-lock-access" target="_self" rel="noopener noreferrer" class="dropdown__link" lang="en">English</a></li></ul></div><a href="https://github.com/yun4010608-netizen/osi-platform" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS darkNavbarColorModeToggle_X3D1" type="button" disabled="" title="system mode" aria-label="어두운 모드와 밝은 모드 전환하기 (현재 system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="맨 위로 스크롤하기" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="문서 사이드바" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/osi-platform/comparison"><span class="linkLabel_WmDU">다른 OpenTofu 플랫폼과 비교</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/osi-platform/tool-choices"><span class="linkLabel_WmDU">도구를 고른 근거</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/osi-platform/state-lock-access"><span class="linkLabel_WmDU">Run 의 상태·잠금 접근 범위</span></a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="탐색 경로"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="홈" class="breadcrumbs__link" href="/osi-platform/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Run 의 상태·잠금 접근 범위</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">이 페이지에서</button></div><div class="theme-doc-markdown markdown"><header><h1>Run 의 상태·잠금 접근 범위</h1></header>
+<p>&quot;잠금 테이블을 OpenTofu 상태 잠금과 같이 쓴다&quot; 는 백로그 항목을 따져 보고 권장안(B+C)으로
+바꿨다 (2026-10-18, 아래 「진행」). 바뀐 뒤:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>누가</th><th>자격 증명 (Hub 세션 태그)</th><th>닿는 곳</th></tr></thead><tbody><tr><td>플랫폼 state·lock 서비스</td><td>Hub(<code>osi-kind=service</code>) → <code>OsiPlatformService</code></td><td>상태 버킷 전체, 잠금 테이블</td></tr><tr><td>Run 의 S3 backend (OpenTofu)</td><td>Hub(<code>osi-kind=run</code>, <code>osi-state-key</code>) → <code>OsiPlatformRunState</code></td><td>자기 상태 파일과 <code>.tflock</code>, 버킷 키 목록</td></tr><tr><td>Run 의 provider (사용자 코드)</td><td>Hub(같은 태그) → 계정별 <code>OsiPlatformTarget</code></td><td>대상 계정</td></tr></tbody></table>
+<p>Run 세션은 Service 를 맡지 못하고, 다른 워크스페이스 상태를 읽거나 쓰지 못하며, 잠금 테이블에 닿지 않는다.
+OpenTofu 상태 잠금은 S3 객체(<code>&lt;key&gt;.tflock</code>)이고, 워크스페이스 OpenTofu 버전은 1.10 이상만 받는다.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="바꾸기-전-2026-10-18">바꾸기 전 (2026-10-18)<a href="#바꾸기-전-2026-10-18" class="hash-link" aria-label="바꾸기 전 (2026-10-18)에 대한 직접 링크" title="바꾸기 전 (2026-10-18)에 대한 직접 링크" translate="no">​</a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>누가</th><th>자격 증명</th><th>닿는 곳</th></tr></thead><tbody><tr><td>플랫폼 state·lock 서비스</td><td>Hub → <code>OsiPlatformService</code>(ops)</td><td>상태 버킷 전체, 잠금 테이블 <code>osi-platform-locks</code> 전체</td></tr><tr><td>Run 의 S3 backend (OpenTofu)</td><td>Run 자격 증명(Hub) → backend <code>assume_role</code> 로 <code>OsiPlatformService</code></td><td>위와 같다</td></tr><tr><td>Run 의 provider (사용자 코드)</td><td>Hub → 계정별 <code>OsiPlatformTarget</code></td><td>대상 계정</td></tr></tbody></table>
+<p>같은 테이블에 두 종류가 있다:</p>
+<ul>
+<li class="">플랫폼 워크스페이스 잠금: <code>LockID = &lt;workspace_id&gt;</code> (또는 <code>org-rename:…</code>, <code>cli:…</code>)</li>
+<li class="">OpenTofu 상태 잠금·digest: <code>LockID = &lt;bucket&gt;/&lt;key&gt;</code>, <code>&lt;bucket&gt;/&lt;key&gt;-md5</code></li>
+</ul>
+<p>문제는 테이블을 같이 쓰는 것보다 <strong>Run 이 쓰는 역할의 범위</strong>다. Run 은 사용자 코드(provider·모듈·<code>local-exec</code>)를 돌리고
+그 프로세스는 Hub 자격 증명을 가진다. Hub 는 <code>OsiPlatformService</code> 를 맡을 수 있으므로, 한 워크스페이스의 Run 이</p>
+<ul>
+<li class="">다른 워크스페이스의 상태 파일을 읽고 바꿀 수 있고,</li>
+<li class="">플랫폼 잠금 항목(다른 워크스페이스의 Run 잠금)을 지우거나 만들 수 있다.</li>
+</ul>
+<p>1인용(포트폴리오·로컬)에서는 모든 워크스페이스가 같은 사람 것이라 감수할 수 있다. 여러 팀이 쓰면 막아야 한다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="선택지">선택지<a href="#선택지" class="hash-link" aria-label="선택지에 대한 직접 링크" title="선택지에 대한 직접 링크" translate="no">​</a></h2>
+<p><strong>A. 테이블만 나눈다</strong> (<code>osi-platform-locks</code> 는 플랫폼만, OpenTofu 는 <code>osi-platform-tf-locks</code>)</p>
+<ul>
+<li class="">관리자 backend 설정의 <code>dynamodb_table</code> 만 바꾸면 된다. 옛 digest 항목은 옮기지 않아도 된다 (없으면 OpenTofu 가 다시 만든다).</li>
+<li class="">하지만 Run 이 여전히 <code>OsiPlatformService</code> 를 맡으면 두 테이블 모두에 닿는다. 범위 문제는 그대로다.</li>
+</ul>
+<p><strong>B. OpenTofu 의 S3 자체 잠금으로 바꾼다</strong> (<code>use_lockfile = true</code>, OpenTofu 1.10+)</p>
+<ul>
+<li class="">잠금이 상태 키 옆의 <code>&lt;key&gt;.tflock</code> 객체(조건부 쓰기)가 된다. Run 은 DynamoDB 가 필요 없다.</li>
+<li class="">지금 워크스페이스는 모두 1.11 이상이다 (1.13.1 11개, 1.11.5 5개). 1.10 미만은 DynamoDB 를 그대로 쓰게 둔다.</li>
+<li class="">옮기는 동안은 <code>use_lockfile</code> 과 <code>dynamodb_table</code> 을 함께 켤 수 있다 (둘 다 잡는다). 진행 중인 Run 이 없을 때 끈다.</li>
+</ul>
+<p><strong>C. Run 전용 backend 역할을 워크스페이스 키로 좁힌다</strong> (B 와 함께)</p>
+<ul>
+<li class="">새 역할 <code>OsiPlatformRunState</code>: 상태 버킷의 <code>organizations/&lt;org&gt;/workspaces/&lt;ws&gt;/*</code> 만, DynamoDB 없음.</li>
+<li class="">워크스페이스는 세션 태그로 넘긴다: 플랫폼이 Run 자격 증명을 만들 때 <code>osi-workspace=&lt;이름&gt;</code> 태그,
+정책은 <code>${aws:PrincipalTag/osi-workspace}</code> 로 키 접두어를 제한 (<code>sts:TagSession</code> 은 이미 신뢰 정책에 있다).</li>
+<li class=""><code>terraform_remote_state</code> 로 다른 워크스페이스 상태를 읽는 코드는 읽기 전용 예외가 필요하다 (지금 executor 가 remote 를
+s3 로 바꿔 준다).</li>
+<li class=""><code>OsiPlatformService</code> 는 플랫폼 서비스만 맡게 Hub 쪽 정책에서 Run 경로를 뺀다 (Run 자격 증명과 서비스 자격 증명을
+같은 Hub 세션이 아니라 다른 세션 이름·태그로 구분).</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="권장">권장<a href="#권장" class="hash-link" aria-label="권장에 대한 직접 링크" title="권장에 대한 직접 링크" translate="no">​</a></h2>
+<p>B + C. B 만으로 플랫폼 잠금은 Run 에게서 떼어지고(테이블을 나눌 필요가 없다), C 로 워크스페이스끼리도 나뉜다.
+A 는 범위 문제를 풀지 못해 하지 않는다.</p>
+<p>순서 (각 단계에서 옛 서버·진행 중 Run 이 깨지지 않게):</p>
+<ol>
+<li class="">executor: OpenTofu 버전이 1.10 이상이면 backend 에 <code>use_lockfile = true</code> 를 더한다 (<code>dynamodb_table</code> 은 둔다).</li>
+<li class="">모든 Run 이 새 버전으로 돈 뒤 <code>dynamodb_table</code> 을 뺀다. 남은 <code>&lt;bucket&gt;/&lt;key&gt;</code> 항목은 지운다.</li>
+<li class="">tf-owen-ops: <code>OsiPlatformRunState</code> 역할과 정책 → plan·검토·apply.</li>
+<li class="">관리자 backend 설정의 <code>assume_role_arn</code> 을 새 역할로. Run 자격 증명에 세션 태그.</li>
+<li class="">Hub 정책에서 Run 이 <code>OsiPlatformService</code> 를 맡지 못하게 (서비스 세션 이름 조건).</li>
+</ol>
+<p>결정할 것: C 를 할  지(다중 사용자 전제), <code>terraform_remote_state</code> 를 어디까지 허용할지.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="진행-2026-10-18-결정-b--c">진행 (2026-10-18 결정: B + C)<a href="#진행-2026-10-18-결정-b--c" class="hash-link" aria-label="진행 (2026-10-18 결정: B + C)에 대한 직접 링크" title="진행 (2026-10-18 결정: B + C)에 대한 직접 링크" translate="no">​</a></h2>
+<p><code>terraform_remote_state</code> 는 다른 워크스페이스 상태를 읽지 못하게 한다 (tf-owen-ops 는 쓰지 않는다. 필요해지면
+읽기 전용 예외를 따로 둔다).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>단계</th><th>내용</th><th>상태</th></tr></thead><tbody><tr><td>1</td><td>executor: OpenTofu 1.10+ 는 <code>use_lockfile</code> 을 DynamoDB 와 함께</td><td>완료 (#34). 11개 plan, plan 중 <code>.tflock</code> 생성·해제 확인</td></tr><tr><td>2</td><td>tf-owen-ops: Hub 신뢰 정책이 세션 태그를 받게, <code>OsiPlatformRunState</code> 역할</td><td>완료 (tf-owen-ops #6, 적용 뒤 plan 변경 없음)</td></tr><tr><td>3</td><td>플랫폼 토큰에 세션 태그 (<code>osi-kind</code>, <code>osi-state-key</code>, transitive), 1.10+ 는 S3 잠금만</td><td>완료 (#35)</td></tr><tr><td>4</td><td>backend 설정의 <code>assume_role_arn</code> → <code>OsiPlatformRunState</code></td><td>완료. 11개 plan, backend 연결 테스트 성공</td></tr><tr><td>5</td><td>tf-owen-ops: <code>OsiPlatformService</code> 가 <code>osi-kind=service</code> 를 요구</td><td>완료 (tf-owen-ops #7)</td></tr><tr><td>정리</td><td>잠금 테이블의 OpenTofu digest 4개 삭제, 긴급 로컬 실행은 <code>use_lockfile</code> 만 (tf-owen-ops #8)</td><td>완료</td></tr></tbody></table>
+<p>실제 STS 로 시험 (서버 안에서, 읽기만, 5단계 뒤):</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>시험</th><th>결과</th></tr></thead><tbody><tr><td>Run 세션 → RunState</td><td>성공</td></tr><tr><td>그 세션으로 자기 상태 파일 / 다른 워크스페이스 상태 / 잠금 테이블</td><td>읽힘 / 403 / 거부</td></tr><tr><td><code>osi-state-key</code> 를 다른 키로 넣어 RunState 맡기</td><td><code>InvalidParameterValue</code> (transitive 태그는 못 바꾼다)</td></tr><tr><td>Run 세션 → Service</td><td><code>AccessDenied</code></td></tr><tr><td>서비스 세션 → Service / → RunState</td><td>성공 / <code>AccessDenied</code></td></tr><tr><td>플랫폼 state·lock API, 11개 plan</td><td>그대로</td></tr></tbody></table>
+<p>되돌리기: backend 설정의 <code>assume_role_arn</code> 을 Service 로 돌리고 tf-owen-ops #7 을 되돌리면 예전 경로가 된다
+(그때는 Run 이 다시 모든 상태에 닿는다).</p>
+<p>세션 태그 (3단계):</p>
+<ul>
+<li class="">Run 토큰: <code>osi-kind=run</code>, <code>osi-state-key=organizations/&lt;조직&gt;/workspaces/&lt;워크스페이스&gt;/state.tfstate</code>. 실행 엔진이 backend
+override 와 같은 키를 넘긴다 (<code>run_state_key</code>). apply 직전 재발급도 같은 키.</li>
+<li class="">서비스 토큰(state·lock 서비스): <code>osi-kind=service</code>. 관리 화면의 backend 연결 테스트는 Run 처럼 시험용 키로 태그한다.</li>
+<li class="">태그 값은 AWS 태그 문자(문자·숫자·공백과 <code>_ . : / = + - @</code>, 256자)만. 그래서 조직 이름도 그 문자만, 120자까지 받는다.</li>
+<li class="">토큰은 서버 안(127.0.0.1)에서만 발급되고, Run 컨테이너·Pod 는 그 주소에 닿지 않는다.</li>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/osi-platform/tool-choices"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">도구를 고른 근거</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#바꾸기-전-2026-10-18" class="table-of-contents__link toc-highlight">바꾸기 전 (2026-10-18)</a></li><li><a href="#선택지" class="table-of-contents__link toc-highlight">선택지</a></li><li><a href="#권장" class="table-of-contents__link toc-highlight">권장</a></li><li><a href="#진행-2026-10-18-결정-b--c" class="table-of-contents__link toc-highlight">진행 (2026-10-18 결정: B + C)</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__links text--center"><div class="footer__links"><a href="/osi-platform/THIRD-PARTY-NOTICES.txt" target="_blank" rel="noopener noreferrer" class="footer__link-item">오픈소스 고지</a></div></div><div class="footer__bottom text--center"><div class="footer__copyright">OSI Platform · Apache-2.0 · 베타 v0.x</div></div></div></footer></div>
+</body>
+</html>

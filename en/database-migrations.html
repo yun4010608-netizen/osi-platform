@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-database-migrations" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">DB 스키마 마이그레이션 | OSI Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://yun4010608-netizen.github.io/osi-platform/en/database-migrations"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" property="og:locale:alternate" content="ko"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="DB 스키마 마이그레이션 | OSI Platform"><meta data-rh="true" name="description" content="모든 서비스가 MySQL DB 하나를 같이 쓴다. 스키마는 버전을 매긴 마이그레이션이 관리하고, osi db upgrade 가 올린다."><meta data-rh="true" property="og:description" content="모든 서비스가 MySQL DB 하나를 같이 쓴다. 스키마는 버전을 매긴 마이그레이션이 관리하고, osi db upgrade 가 올린다."><link data-rh="true" rel="icon" href="/osi-platform/en/img/osi-mark.svg"><link data-rh="true" rel="canonical" href="https://yun4010608-netizen.github.io/osi-platform/en/database-migrations"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/database-migrations" hreflang="ko"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/en/database-migrations" hreflang="en"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/database-migrations" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Database migrations","item":"https://yun4010608-netizen.github.io/osi-platform/en/database-migrations"}]}</script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="/osi-platform/en/assets/css/styles.27f2a3f8.css">
+<script src="/osi-platform/en/assets/js/runtime~main.a3fcbf71.js" defer="defer"></script>
+<script src="/osi-platform/en/assets/js/main.b44789b5.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top navbar--dark"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/osi-platform/en/"><div class="navbar__logo"><img src="/osi-platform/en/img/osi-mark.svg" alt="OSI Platform" class="themedComponent_mlkZ themedComponent--light_NVdE" height="28" width="28"><img src="/osi-platform/en/img/osi-mark.svg" alt="OSI Platform" class="themedComponent_mlkZ themedComponent--dark_xIcU" height="28" width="28"></div><b class="navbar__title text--truncate">osi platform</b></a><a class="navbar__item navbar__link" href="/osi-platform/en/">Get started</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/osi-platform/en/environments">Guides</a><a class="navbar__item navbar__link" href="/osi-platform/en/licenses">Reference</a><a class="navbar__item navbar__link" href="/osi-platform/en/comparison">Design notes</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbarSearchContainer_Bca1"><div class="navbar__search searchBarContainer_NW3z" dir="ltr"><svg aria-hidden="true" class="searchIcon_T3tP" focusable="false" viewBox="0 0 16 16"><path fill="currentColor" d="M6.02945 10.20327a4.17382 4.17382 0 1 1 4.17382-4.17382 4.15609 4.15609 0 0 1-4.17382 4.17382Zm9.69195 4.2199-4.8225-4.82338A5.88021 5.88021 0 0 0 12.058 6.02856 6.00467 6.00467 0 1 0 9.59979 10.8989l4.82338 4.82338a.89729.89729 0 0 0 1.29912 0 .89749.89749 0 0 0-.00087-1.29909Z"></path></svg><input placeholder="Search" aria-label="Search" class="navbar__search-input searchInput_YFbd" value=""><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href="#" aria-haspopup="true" aria-expanded="false" role="button" class="navbar__link"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" class="iconLanguage_nlXk"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"></path></svg>English</a><ul class="dropdown__menu"><li><a href="/osi-platform/database-migrations" target="_self" rel="noopener noreferrer" class="dropdown__link" lang="ko">한국어</a></li><li><a href="/osi-platform/en/database-migrations" target="_self" rel="noopener noreferrer" class="dropdown__link dropdown__link--active" lang="en">English</a></li></ul></div><a href="https://github.com/yun4010608-netizen/osi-platform" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS darkNavbarColorModeToggle_X3D1" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/osi-platform/en/environments"><span class="linkLabel_WmDU">Local vs. production (AWS)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/osi-platform/en/guide/updates"><span class="linkLabel_WmDU">Updating without downtime</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/osi-platform/en/database-migrations"><span class="linkLabel_WmDU">Database migrations</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/osi-platform/en/guide/planned"><span class="linkLabel_WmDU">Planned pages</span></a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/osi-platform/en/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Database migrations</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="osi-notice" role="note">This page is not translated yet. You are reading the Korean original.<!-- --> <a href="/osi-platform/database-migrations">Open it on the Korean site</a></div><div class="theme-doc-markdown markdown"><header><h1>DB 스키마 마이그레이션</h1></header>
+<p>모든 서비스가 MySQL DB 하나를 같이 쓴다. 스키마는 버전을 매긴 마이그레이션이 관리하고, <code>osi db upgrade</code> 가 올린다.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="누가-언제-바꾸나">누가 언제 바꾸나<a href="#누가-언제-바꾸나" class="hash-link" aria-label="Direct link to 누가 언제 바꾸나" title="Direct link to 누가 언제 바꾸나" translate="no">​</a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>단계</th><th>하는 일</th></tr></thead><tbody><tr><td>배포 전 한 번</td><td><code>osi db upgrade</code> — DB 를 이 버전의 head 로 올린다. 여러 곳에서 동시에 돌려도 MySQL <code>GET_LOCK</code> 으로 하나씩</td></tr><tr><td>서버 시작</td><td>스키마를 바꾸지 않는다. 리비전만 확인한다</td></tr></tbody></table>
+<p>서버 시작 시 확인 결과:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>DB 리비전</th><th>결과</th></tr></thead><tbody><tr><td>head 와 같음</td><td>시작</td></tr><tr><td>없음 / 뒤처짐</td><td>시작하지 않음 — &quot;<code>osi db upgrade</code> 를 먼저 실행하세요&quot;</td></tr><tr><td>이 버전이 모르는 더 새 리비전</td><td>시작 (롤링 배포 중 새 버전이 먼저 마이그레이션한 경우, 또는 앱만 롤백한 경우)</td></tr></tbody></table>
+<p>한 대만 띄우는 로컬 실험에서는 <code>OSI_DB_UPGRADE_ON_START=true</code> 로 시작할 때 upgrade 를 돌릴 수 있다.
+여러 인스턴스 배포에서는 쓰지 않는다.</p>
+<p>배포 순서:</p>
+<ol>
+<li class="">새 이미지를 빌드한다.</li>
+<li class=""><code>osi db upgrade</code> 를 실행한다 (compose: <code>docker compose ... run --rm migrate</code>, k8s: Job).
+이때 옛 버전 인스턴스는 계속 요청을 처리한다.</li>
+<li class="">인스턴스를 한 대씩 교체한다 (드레인 → 종료 → 새 버전 시작).</li>
+</ol>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="규칙-옛-코드가-계속-동작하는-변경만-한-번에">규칙: 옛 코드가 계속 동작하는 변경만 한 번에<a href="#규칙-옛-코드가-계속-동작하는-변경만-한-번에" class="hash-link" aria-label="Direct link to 규칙: 옛 코드가 계속 동작하는 변경만 한 번에" title="Direct link to 규칙: 옛 코드가 계속 동작하는 변경만 한 번에" translate="no">​</a></h2>
+<p>2·3 단계 사이와 롤링 교체 동안 옛 코드와 새 코드가 같은 스키마를 함께 쓴다. 앱만 롤백할 때도 마찬가지다.
+그래서 한 마이그레이션에는 옛 코드를 깨지 않는 변경(확장)만 넣는다.</p>
+<p>괜찮은 것:</p>
+<ul>
+<li class="">새 테이블, 새 인덱스</li>
+<li class="">nullable 컬럼 추가</li>
+<li class="">NOT NULL 컬럼 추가는 <strong><code>server_default</code> 를 함께</strong> (옛 코드의 INSERT 는 그 컬럼을 모른다)</li>
+<li class="">타입 넓히기 (VARCHAR(36) → VARCHAR(64) 등)</li>
+</ul>
+<p>한 번에 하면 안 되는 것 (단계로 나눈다):</p>
+<ul>
+<li class="">컬럼·테이블 삭제, 이름 바꾸기</li>
+<li class="">타입 좁히기, nullable → NOT NULL</li>
+<li class="">기존 데이터의 의미 바꾸기</li>
+</ul>
+<p>단계 나누기 (예: 컬럼 이름 <code>a</code> → <code>b</code>):</p>
+<ol>
+<li class="">릴리스 N: <code>b</code> 추가 (nullable 또는 server_default), 코드는 <code>a</code>·<code>b</code> 둘 다 쓰고 <code>a</code> 를 읽는다.</li>
+<li class="">릴리스 N (같은 마이그레이션 또는 다음): 기존 행을 <code>b</code> 로 채운다.</li>
+<li class="">릴리스 N+1: 코드가 <code>b</code> 만 읽고 쓴다.</li>
+<li class="">릴리스 N+2: N+1 이 모든 인스턴스에 배포된 뒤 <code>a</code> 를 지운다.</li>
+</ol>
+<p>추가하는 마이그레이션은 <strong>이미 있으면 건너뛴다</strong> (테이블·컬럼·인덱스가 있는지 먼저 본다). 버전 기록 이전 DB 넘겨받기가
+현재 모델 기준으로 빠진 컬럼·인덱스를 먼저 더한 뒤 head 까지 올리고, MySQL DDL 은 트랜잭션이 아니라 중간에 끊긴
+upgrade 를 다시 돌릴 수도 있기 때문이다 (예: <code>0002_org_pending_name</code>).</p>
+<p>큰 테이블(runs, run_logs)의 인덱스·컬럼 추가는 MySQL 온라인 DDL(<code>ALGORITHM=INPLACE, LOCK=NONE</code>)이
+되는지 확인한다. 테이블을 다시 쓰는 변경은 잠금 시간이 길다.</p>
+<p><code>downgrade()</code> 도 쓰되, 운영에서 되돌릴 때는 앱만 이전 버전으로 돌리고 스키마는 그대로 둔다 (위 규칙 덕분에 동작한다).
+고칠 것은 새 마이그레이션으로 앞으로 고친다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="데이터-정리">데이터 정리<a href="#데이터-정리" class="hash-link" aria-label="Direct link to 데이터 정리" title="Direct link to 데이터 정리" translate="no">​</a></h2>
+<p>스키마는 그대로 두고 저장된 값을 고치는 마이그레이션도 같은 규칙을 따른다: 여러 번 돌려도 결과가 같고, 옛 코드가
+고친 값을 읽어도 동작해야 한다. 마이그레이션은 배포 전에 돌므로, 롤링 교체 중인 옛 인스턴스가 그 뒤에 쓴 행은 고쳐지지
+않는다. 그래서 같은 정리를 명령으로도 둔다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>마이그레이션</th><th>하는 일</th><th>교체가 끝난 뒤</th></tr></thead><tbody><tr><td><code>0007</code></td><td>runs 의 output·plan_output·apply_output 에 저장된 plan JSON 에서 민감 값을 가린다. 가린 값은 되돌릴 수 없다</td><td><code>osi db redact-plans</code> (compose: <code>docker compose ... run --rm migrate osi db redact-plans</code>)</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="mysql-80--84">MySQL 8.0 → 8.4<a href="#mysql-80--84" class="hash-link" aria-label="Direct link to MySQL 8.0 → 8.4" title="Direct link to MySQL 8.0 → 8.4" translate="no">​</a></h2>
+<p>MySQL 8.0 은 2026-04-30 에 지원이 끝났다. 8.4 LTS 는 2032-04-30 까지다 (<a href="https://endoflife.date/mysql" target="_blank" rel="noopener noreferrer" class="">endoflife.date/mysql</a>).
+LTS 계열은 건너뛸 수 없어 8.0 에서 9.x 로 바로 가지 않는다 (<a href="https://dev.mysql.com/doc/refman/8.4/en/upgrade-paths.html" target="_blank" rel="noopener noreferrer" class="">Upgrade Paths</a>).
+로컬 compose 는 공식 8.4 이미지에서 gosu·MySQL Shell 을 뺀 이미지(<code>deploy/docker/mysql.Dockerfile</code>)를 mysql 사용자로 돌린다.
+공식 이미지(8.0.46·8.4.11·8.4.13 모두)에는 이 둘에 CRITICAL 취약점이 있고 고친 이미지가 없다.</p>
+<p>8.0 데이터 디렉터리는 8.4 가 처음 뜰 때 바뀌어 8.0 으로 다시 열 수 없다. 그래서 멈춘 상태에서 통째로 복사해 두고 올린다.
+MySQL 이 한 대라 그동안 DB 가 끊긴다. 모든 계정이 <code>caching_sha2_password</code> 라 8.4 에서 기본으로 꺼진 <code>mysql_native_password</code> 와는 상관없다.</p>
+<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#D7DCE3;--prism-background-color:#0E1116"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#D7DCE3;background-color:#0E1116"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#D7DCE3"><span class="token comment" style="color:#7D8694"># 1. 논리 백업 (저장소 밖, 본인만 읽게)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token punctuation" style="color:#AEB6C2">(</span><span class="token plain">umask 077</span><span class="token punctuation" style="color:#AEB6C2">;</span><span class="token plain"> </span><span class="token function" style="color:#C5F24A">docker</span><span class="token plain"> </span><span class="token builtin class-name" style="color:#C5F24A">exec</span><span class="token plain"> osi-platform-mysql-1 </span><span class="token function" style="color:#C5F24A">sh</span><span class="token plain"> </span><span class="token parameter variable" style="color:#E8EBEF">-c</span><span class="token plain"> </span><span class="token string" style="color:#A9C7FF">&#x27;mysqldump -uroot -p&quot;$MYSQL_ROOT_PASSWORD&quot; --single-transaction \</span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token string" style="color:#A9C7FF">  --routines --events --triggers --all-databases&#x27;</span><span class="token plain"> </span><span class="token operator" style="color:#AEB6C2">|</span><span class="token plain"> </span><span class="token function" style="color:#C5F24A">gzip</span><span class="token plain"> </span><span class="token operator" style="color:#AEB6C2">&gt;</span><span class="token plain"> ~/.local/share/osi-platform/backups/mysql-8.0-</span><span class="token variable" style="color:#E8EBEF">$(</span><span class="token variable function" style="color:#C5F24A">date</span><span class="token variable" style="color:#E8EBEF"> +%Y%m%d-%H%M%S</span><span class="token variable" style="color:#E8EBEF">)</span><span class="token plain">.sql.gz</span><span class="token punctuation" style="color:#AEB6C2">)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token comment" style="color:#7D8694"># 2. 진행 중 Run 확인 → 이미지 빌드 → 정상 종료 → 데이터 디렉터리 복사 → 8.4 (실서비스는 OSI_COMPOSE_EXTRA 를 같이 준다)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token assign-left variable" style="color:#E8EBEF">OSI_COMPOSE_EXTRA</span><span class="token operator" style="color:#AEB6C2">=</span><span class="token plain">docker-compose.aws.yml deploy/compose/upgrade-mysql-84.sh</span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token comment" style="color:#7D8694"># 되돌리기: 8.4 디렉터리를 옆으로 옮기고 복사본을 8.0.46 으로 띄운다 (8.4 로 뜬 뒤 쓴 데이터는 잃는다)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token assign-left variable" style="color:#E8EBEF">OSI_COMPOSE_EXTRA</span><span class="token operator" style="color:#AEB6C2">=</span><span class="token plain">docker-compose.aws.yml deploy/compose/upgrade-mysql-84.sh rollback ~/.local/share/osi-platform/mysql-8.0-</span><span class="token operator" style="color:#AEB6C2">&lt;</span><span class="token plain">시각</span><span class="token operator" style="color:#AEB6C2">&gt;</span><br></div></code></pre></div></div>
+<p>2026-11-26 시험 (실서비스 덤프로 만든 8.0.46 데이터, 스키마 0007, 서버 2대·웹 2대, 실서비스와 같은 서버 이미지):</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>시험</th><th>결과</th></tr></thead><tbody><tr><td>DB 끊김</td><td>10.6초·11초 (정상 종료 4초, 복사 0.4초, 8.4 기동·업그레이드 7초, 데이터 247MB)</td></tr><tr><td>DB 를 읽는 요청 (workspace 목록)</td><td>7.7초 동안 500, 그 뒤 서버 재시작 없이 200. 모든 서비스가 다시 붙는다</td></tr><tr><td>lb <code>/health</code>·웹</td><td>실패 0 (<code>/health</code> 는 DB 를 보지 않는다)</td></tr><tr><td>데이터</td><td>31개 테이블 행 수가 모두 같다. <code>osi db check</code> 결과가 8.0 실서비스와 같다</td></tr><tr><td>되돌리기</td><td>11초, 8.0.46 으로 돌아와 DB 읽기 200</td></tr><tr><td>진행 중 Run(queued·running·applying)이 있을 때</td><td>아무것도 바꾸지 않고 멈춘다</td></tr><tr><td>빈 디렉터리에서 새로 설치</td><td>mysql 사용자로 초기화된다 (<code>lower_case_table_names=1</code>)</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="마이그레이션-만들기">마이그레이션 만들기<a href="#마이그레이션-만들기" class="hash-link" aria-label="Direct link to 마이그레이션 만들기" title="Direct link to 마이그레이션 만들기" translate="no">​</a></h2>
+<p>판은 <code>alembic_version</code> 표 한 줄에 적힌다 (<code>0007</code> 이 기준선). 빈 DB 에는 기준선 스키마
+(<code>apps/server/internal/migrate/sql/0007_baseline.sql</code>)를 만들고, 그 뒤 판은 같은 디렉터리의 <code>NNNN_이름.sql</code> 을
+번호 순서로 적용한다. 판은 파일의 마지막 문장까지 성공해야 적힌다.</p>
+<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#D7DCE3;--prism-background-color:#0E1116"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#D7DCE3;background-color:#0E1116"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#D7DCE3"><span class="token comment" style="color:#7D8694"># 1. 다음 번호로 SQL 파일을 더한다 (예: 0008_workspace_xxx.sql). 위 규칙을 지킨다 (기본값, 단계 나누기).</span><span class="token plain"></span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token comment" style="color:#7D8694">#    문장마다 줄 끝에 ; 를 둔다. MySQL DDL 은 되돌려지지 않으니 한 판을 작게 나눈다.</span><span class="token plain"></span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token comment" style="color:#7D8694"># 2. 빈 DB 에 올려 본다 (로컬 compose MySQL)</span><span class="token plain"></span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token builtin class-name" style="color:#C5F24A">export</span><span class="token plain"> </span><span class="token assign-left variable" style="color:#E8EBEF">WS_MYSQL_HOST</span><span class="token operator" style="color:#AEB6C2">=</span><span class="token number" style="color:#F2C894">127.0</span><span class="token plain">.0.1 </span><span class="token assign-left variable" style="color:#E8EBEF">WS_MYSQL_DATABASE</span><span class="token operator" style="color:#AEB6C2">=</span><span class="token plain">osi_migration_dev</span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain">osi db upgrade </span><span class="token operator" style="color:#AEB6C2">&amp;&amp;</span><span class="token plain"> osi db current</span><br></div></code></pre></div></div>
+<p>CI 가 빈 MySQL 에 upgrade 를 동시에 여러 번 돌리고(한 번만 적용되는지), 기준선이 만든 스키마가 기록해 둔 0007 스키마
+(<code>internal/migrate/testdata/schema_0007.txt</code>)와 같은지 본다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="넘겨받지-않는-db">넘겨받지 않는 DB<a href="#넘겨받지-않는-db" class="hash-link" aria-label="Direct link to 넘겨받지 않는 DB" title="Direct link to 넘겨받지 않는 DB" translate="no">​</a></h2>
+<p>판 기록 없이 표만 있는 DB, 판이 기준선(<code>0007</code>)보다 낮은 DB 는 바꾸지 않고 멈춘다 (&quot;먼저 넘겨받으세요&quot;). 이 버전보다
+새 판이 적힌 DB(롤백한 이미지로 다시 돈 경우)는 그대로 둔다.</p></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/osi-platform/en/guide/updates"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">무중단으로 갱신하기</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/osi-platform/en/guide/planned"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">준비 중인 문서</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#누가-언제-바꾸나" class="table-of-contents__link toc-highlight">누가 언제 바꾸나</a></li><li><a href="#규칙-옛-코드가-계속-동작하는-변경만-한-번에" class="table-of-contents__link toc-highlight">규칙: 옛 코드가 계속 동작하는 변경만 한 번에</a></li><li><a href="#데이터-정리" class="table-of-contents__link toc-highlight">데이터 정리</a></li><li><a href="#mysql-80--84" class="table-of-contents__link toc-highlight">MySQL 8.0 → 8.4</a></li><li><a href="#마이그레이션-만들기" class="table-of-contents__link toc-highlight">마이그레이션 만들기</a></li><li><a href="#넘겨받지-않는-db" class="table-of-contents__link toc-highlight">넘겨받지 않는 DB</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__links text--center"><div class="footer__links"><a href="/osi-platform/en/THIRD-PARTY-NOTICES.txt" target="_blank" rel="noopener noreferrer" class="footer__link-item">Third-party notices</a></div></div><div class="footer__bottom text--center"><div class="footer__copyright">OSI Platform · Apache-2.0 · beta v0.x</div></div></div></footer></div>
+</body>
+</html>

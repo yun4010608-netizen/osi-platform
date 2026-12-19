@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-environments" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">실행 환경: 로컬과 운영(AWS) | OSI Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://yun4010608-netizen.github.io/osi-platform/en/environments"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" property="og:locale:alternate" content="ko"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="실행 환경: 로컬과 운영(AWS) | OSI Platform"><meta data-rh="true" name="description" content="OSI_ENV 로 나눈다."><meta data-rh="true" property="og:description" content="OSI_ENV 로 나눈다."><link data-rh="true" rel="icon" href="/osi-platform/en/img/osi-mark.svg"><link data-rh="true" rel="canonical" href="https://yun4010608-netizen.github.io/osi-platform/en/environments"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/environments" hreflang="ko"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/en/environments" hreflang="en"><link data-rh="true" rel="alternate" href="https://yun4010608-netizen.github.io/osi-platform/environments" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Local vs. production (AWS)","item":"https://yun4010608-netizen.github.io/osi-platform/en/environments"}]}</script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="/osi-platform/en/assets/css/styles.27f2a3f8.css">
+<script src="/osi-platform/en/assets/js/runtime~main.a3fcbf71.js" defer="defer"></script>
+<script src="/osi-platform/en/assets/js/main.b44789b5.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top navbar--dark"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/osi-platform/en/"><div class="navbar__logo"><img src="/osi-platform/en/img/osi-mark.svg" alt="OSI Platform" class="themedComponent_mlkZ themedComponent--light_NVdE" height="28" width="28"><img src="/osi-platform/en/img/osi-mark.svg" alt="OSI Platform" class="themedComponent_mlkZ themedComponent--dark_xIcU" height="28" width="28"></div><b class="navbar__title text--truncate">osi platform</b></a><a class="navbar__item navbar__link" href="/osi-platform/en/">Get started</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/osi-platform/en/environments">Guides</a><a class="navbar__item navbar__link" href="/osi-platform/en/licenses">Reference</a><a class="navbar__item navbar__link" href="/osi-platform/en/comparison">Design notes</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbarSearchContainer_Bca1"><div class="navbar__search searchBarContainer_NW3z" dir="ltr"><svg aria-hidden="true" class="searchIcon_T3tP" focusable="false" viewBox="0 0 16 16"><path fill="currentColor" d="M6.02945 10.20327a4.17382 4.17382 0 1 1 4.17382-4.17382 4.15609 4.15609 0 0 1-4.17382 4.17382Zm9.69195 4.2199-4.8225-4.82338A5.88021 5.88021 0 0 0 12.058 6.02856 6.00467 6.00467 0 1 0 9.59979 10.8989l4.82338 4.82338a.89729.89729 0 0 0 1.29912 0 .89749.89749 0 0 0-.00087-1.29909Z"></path></svg><input placeholder="Search" aria-label="Search" class="navbar__search-input searchInput_YFbd" value=""><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div><div class="navbar__item dropdown dropdown--hoverable dropdown--right"><a href="#" aria-haspopup="true" aria-expanded="false" role="button" class="navbar__link"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" class="iconLanguage_nlXk"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"></path></svg>English</a><ul class="dropdown__menu"><li><a href="/osi-platform/environments" target="_self" rel="noopener noreferrer" class="dropdown__link" lang="ko">한국어</a></li><li><a href="/osi-platform/en/environments" target="_self" rel="noopener noreferrer" class="dropdown__link dropdown__link--active" lang="en">English</a></li></ul></div><a href="https://github.com/yun4010608-netizen/osi-platform" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS darkNavbarColorModeToggle_X3D1" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/osi-platform/en/environments"><span class="linkLabel_WmDU">Local vs. production (AWS)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/osi-platform/en/guide/updates"><span class="linkLabel_WmDU">Updating without downtime</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/osi-platform/en/database-migrations"><span class="linkLabel_WmDU">Database migrations</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/osi-platform/en/guide/planned"><span class="linkLabel_WmDU">Planned pages</span></a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/osi-platform/en/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Local vs. production (AWS)</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="osi-notice" role="note">This page is not translated yet. You are reading the Korean original.<!-- --> <a href="/osi-platform/environments">Open it on the Korean site</a></div><div class="theme-doc-markdown markdown"><header><h1>실행 환경: 로컬과 운영(AWS)</h1></header>
+<p><code>OSI_ENV</code> 로 나눈다.</p>
+<ul>
+<li class=""><code>production</code> (기본): AWS 관리형 서비스를 전제로 엄격하게 점검한다. 운영에 올리면서 값을 빠뜨려도 이쪽으로 돈다.</li>
+<li class=""><code>local</code>: compose·kind·호스트 실행. <code>deploy/compose/osi.env</code> 와 compose 가 이 값을 둔다.</li>
+</ul>
+<p>서버(<code>osi serve</code>)는 시작하기 전에 환경에 맞춰 설정을 점검하고, 운영 기준에 어긋나면 시작하지 않는다.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="구성-요소">구성 요소<a href="#구성-요소" class="hash-link" aria-label="Direct link to 구성 요소" title="Direct link to 구성 요소" translate="no">​</a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>로컬</th><th>운영 (AWS)</th></tr></thead><tbody><tr><td>서버</td><td>compose 서버 2대 + nginx lb, 또는 호스트 <code>osi serve</code></td><td>EKS Deployment (레플리카 2개 이상), ALB Ingress</td></tr><tr><td>서버 안 서비스</td><td>같음: Go 서버 <code>osi serve</code> 한 프로세스가 서비스 8개(gateway·auth·workspace·execution·state·lock·secret·migration)를 각자의 루프백 포트로 열고, 밖으로는 gateway 만 연다. 인스턴스를 늘려 수평 확장한다</td><td>같음</td></tr><tr><td>MySQL</td><td>compose <code>osi-platform/mysql:8.4.13</code> (공식 8.4 LTS 에서 gosu·MySQL Shell 을 뺀 이미지), TLS 없음</td><td>RDS/Aurora MySQL 8, TLS 인증서 확인 (<code>verify_identity</code>)</td></tr><tr><td>Redis 프로토콜 저장소</td><td>compose Valkey 9.1 (BSD-3-Clause)</td><td>ElastiCache, 전송 중 암호화 (<code>rediss://</code>)</td></tr><tr><td>RabbitMQ</td><td>compose <code>rabbitmq:3.13</code> 평문</td><td>Amazon MQ (amqps 5671)</td></tr><tr><td>S3·DynamoDB</td><td>moto (<code>AWS_ENDPOINT_URL</code>)</td><td>실제 S3·DynamoDB</td></tr><tr><td>플랫폼 자신의 AWS 권한</td><td>moto 가짜 키</td><td>IRSA 또는 EKS Pod Identity (기본 자격증명 체인)</td></tr><tr><td>Run 실행</td><td>docker 소켓 (<code>EXEC_RUNTIME_MODE=docker</code>)</td><td>k8s Job (<code>EXEC_RUNTIME_MODE=k8s</code>), 서버 서비스 계정에 Job·Pod·exec 권한</td></tr><tr><td>Run 의 대상 계정 권한</td><td>moto STS (토큰을 검증하지 않음)</td><td>플랫폼 OIDC 토큰으로 <code>AssumeRoleWithWebIdentity</code>. issuer 는 플랫폼 공개 https 주소</td></tr><tr><td>시크릿 값</td><td><code>local</code> 백엔드 (MySQL 에 암호화)</td><td><code>aws</code>(Secrets Manager) 또는 <code>vault</code> 권장</td></tr><tr><td>비밀값 주입</td><td><code>osi.env</code> (git 제외)</td><td>k8s Secret (tf-owen-ops 또는 External Secrets)</td></tr><tr><td>스키마</td><td>compose <code>migrate</code>, <code>osi db upgrade</code></td><td>배포 전 Job 으로 <code>osi db upgrade</code> (<a class="" href="/osi-platform/en/database-migrations">database-migrations.md</a>)</td></tr><tr><td>데이터 위치</td><td>호스트 디렉터리 <code>OSI_DATA_DIR</code> (기본 <code>~/.local/share/osi-platform</code>) — MySQL·Valkey(AOF)·RabbitMQ</td><td>RDS·ElastiCache·Amazon MQ (관리형 백업)</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="로컬--실제-aws">로컬 + 실제 AWS<a href="#로컬--실제-aws" class="hash-link" aria-label="Direct link to 로컬 + 실제 AWS" title="Direct link to 로컬 + 실제 AWS" translate="no">​</a></h2>
+<p>로컬 플랫폼의 Run 이 실제 AWS 계정을 다루는 모드. 상태 파일과 잠금도 실제 S3·DynamoDB 에 둔다 (moto 를 쓰지 않는다).</p>
+<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#D7DCE3;--prism-background-color:#0E1116"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#D7DCE3;background-color:#0E1116"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#D7DCE3"><span class="token function" style="color:#C5F24A">cp</span><span class="token plain"> deploy/compose/osi.aws.env.example deploy/compose/osi.aws.env    </span><span class="token comment" style="color:#7D8694"># 역할 ARN 을 채운다</span><span class="token plain"></span><br></div><div class="token-line" style="color:#D7DCE3"><span class="token plain"></span><span class="token function" style="color:#C5F24A">docker</span><span class="token plain"> compose </span><span class="token parameter variable" style="color:#E8EBEF">-f</span><span class="token plain"> deploy/compose/docker-compose.yml </span><span class="token parameter variable" style="color:#E8EBEF">-f</span><span class="token plain"> deploy/compose/docker-compose.aws.yml </span><span class="token parameter variable" style="color:#E8EBEF">--profile</span><span class="token plain"> app up </span><span class="token parameter variable" style="color:#E8EBEF">-d</span><br></div></code></pre></div></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>OIDC issuer</td><td>공개 S3 <code>osi-platform-oidc-111122223333</code> (로컬 플랫폼은 인터넷에서 닿지 않아 STS 가 직접 못 읽는다)</td></tr><tr><td>JWKS</td><td>플랫폼이 키를 처음 만들 때·관리자가 교체할 때 <code>curl http://127.0.0.1:8000/.well-known/jwks.json</code> 결과를 올린다</td></tr><tr><td>상태 파일·잠금</td><td><code>osi-platform-state-111122223333</code>, 플랫폼 잠금 <code>osi-platform-locks</code>. Run(OpenTofu 1.10+)은 S3 잠금 객체(<code>&lt;key&gt;.tflock</code>) — <a class="" href="/osi-platform/en/state-lock-access">state-lock-access.md</a></td></tr><tr><td>권한 구조</td><td>플랫폼 OIDC 토큰 → root <code>OsiPlatformHub</code> → 계정마다 <code>OsiPlatformTarget</code>, ops <code>OsiPlatformService</code></td></tr><tr><td>플랫폼 서비스 권한</td><td>state·lock 서비스가 서비스 토큰으로 Hub → <code>OsiPlatformService</code> (상태 버킷·잠금 테이블만, 자동 갱신)</td></tr><tr><td>Run 권한</td><td>워크스페이스·프로젝트 role ARN = Hub. 플랫폼은 Hub 만 맡고(실행 제한 + 여유), OpenTofu provider 가 <code>assume_role</code> 로 대상 계정 Target 을 맡는다</td></tr><tr><td>백엔드 설정 (관리 화면)</td><td>s3_bucket·dynamodb_table 은 위 값, s3_endpoint_url 은 비운다</td></tr></tbody></table>
+<p>Target 은 역할 체이닝이라 세션이 1시간이지만, provider 가 Hub 자격 증명으로 만료 전에 다시 맡으므로 긴 apply 도
+끊기지 않는다. Hub 의 최대 세션은 실행 제한 + 여유(7800초)로 둔다. 관리 계정 테라폼은 root 의 Target 으로 돌린다.</p>
+<p>AWS 리소스는 개인 인프라 저장소(tf-owen-ops)가 만든다. moto 모드(<code>docker-compose.yml</code> 만)는 오프라인 데모와 CI 용으로 그대로 둔다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="로컬-데이터">로컬 데이터<a href="#로컬-데이터" class="hash-link" aria-label="Direct link to 로컬 데이터" title="Direct link to 로컬 데이터" translate="no">​</a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>저장소</th><th>호스트 디렉터리</th><th>남기는 이유</th></tr></thead><tbody><tr><td>MySQL</td><td><code>$OSI_DATA_DIR/mysql</code></td><td>플랫폼의 모든 데이터</td></tr><tr><td>Valkey</td><td><code>$OSI_DATA_DIR/redis</code> (AOF)</td><td>폐기한 토큰 목록(<code>token_blacklist</code>)과 사용자 토큰 버전(<code>user_token_version</code> — 비밀번호 변경·비활성화·삭제·역할·팀 변경 때 올려 그 사용자의 세션을 끊는다) — 잃으면 로그아웃·폐기한 토큰·끊은 세션이 만료 전까지 다시 유효해진다. 생존 신호·잠금은 다시 만들어진다</td></tr><tr><td>RabbitMQ</td><td><code>$OSI_DATA_DIR/rabbitmq</code> (호스트 이름 <code>rabbitmq</code> 고정)</td><td>대기 중인 Run (큐 durable, 메시지 persistent)</td></tr></tbody></table>
+<ul>
+<li class="">MySQL 은 <code>--lower-case-table-names=1</code> 로 초기화한다. 이 값은 초기화 때만 정할 수 있고, macOS 기본 파일 시스템은
+대소문자를 가리지 않아 MySQL 이 스스로 2 를 고른다(VM 의 ext4 에서 0 으로 만든 데이터는 그대로 옮기면 시작을 거부 한다).
+MySQL 문서는 InnoDB 에 모든 플랫폼 1 을 권한다 (<a href="https://dev.mysql.com/doc/refman/8.0/en/identifier-case-sensitivity.html" target="_blank" rel="noopener noreferrer" class="">Identifier Case Sensitivity</a>).
+테이블 이름은 모두 소문자라 동작은 같다.</li>
+<li class="">Rancher Desktop(vz) 은 홈 디렉터리를 virtiofs 로 VM 에 공유한다. 세 저장소 모두 그 위에서 시작·재시작·컨테이너 삭제 뒤
+재생성을 확인했다. 파일 소유자는 호스트 사용자로 보인다.</li>
+<li class="">종료 유예: MySQL 120초, RabbitMQ 60초, Valkey 30초 (기본 10초면 MySQL 이 SIGKILL 로 끊긴다).</li>
+</ul>
+<p>named volume 에서 옮기기 (<code>deploy/compose/move-data-to-host.sh</code>, 서버는 그대로 둔다):</p>
+<ol>
+<li class="">MySQL: 새 인스턴스를 지금 DB 의 복제본으로 따라오게 한 뒤 옛 MySQL 을 내리고, 옛 볼륨과 새 데이터의 테이블 체크섬이
+같을 때만 새 설정으로 띄운다. 그 전에 실패하면 옛 MySQL 을 다시 켠다.</li>
+<li class="">Redis: 종료 스냅샷을 AOF 로 옮긴다 (<code>appendonly yes</code> 로 바로 띄우면 AOF 가 없어 스냅샷을 읽지 않는다).</li>
+<li class="">RabbitMQ: 대기 메시지가 0 일 때 새 노드로 바꾼다. exchange·큐는 서버가 다시 선언한다.</li>
+</ol>
+<p>다시 돌려도 된다(끝난 저장소는 건너뛴다). 옛 named volume 은 남기므로 확인한 뒤 직접 지운다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="redis-74-에서-valkey-로-이미-설치한-곳">Redis 7.4 에서 Valkey 로 (이미 설치한 곳)<a href="#redis-74-에서-valkey-로-이미-설치한-곳" class="hash-link" aria-label="Direct link to Redis 7.4 에서 Valkey 로 (이미 설치한 곳)" title="Direct link to Redis 7.4 에서 Valkey 로 (이미 설치한 곳)" translate="no">​</a></h3>
+<p>compose 의 <code>redis</code> 서비스가 Redis 7.4(<code>redis:7-alpine</code>)에서 Valkey 9.1 로 바뀌었다 (라이 선스: Redis 7.4 는
+RSALv2/SSPLv1, Valkey 는 BSD-3-Clause — <a class="" href="/osi-platform/en/licenses">licenses.md</a>). 데이터 디렉터리는 그대로 쓴다.</p>
+<ol>
+<li class="">되돌릴 일에 대비해 <code>$OSI_DATA_DIR/redis</code> 를 복사해 둔다. Valkey 가 AOF 를 다시 쓰면(자동 또는 <code>BGREWRITEAOF</code>)
+기본 파일이 Valkey 형식(RDB 80)이 되어 Redis 7.4 가 읽지 못한다.</li>
+<li class=""><code>docker compose -f deploy/compose/docker-compose.yml --profile app up -d --no-deps redis</code>
+— 컨테이너를 다시 만드는 몇 초 동안 Redis 가 없다. 서버는 그동안 토큰 폐기 확인을 건너뛰고(가용성 우선, 기존 동작)
+실시간 로그는 Run 이 끝날 때 다시 모은다. Valkey 는 <code>--rdb-version-check relaxed</code> 로 Redis 7.4 의 AOF(RDB 형식 12)를 읽는다.</li>
+<li class=""><code>docker exec osi-platform-redis-1 valkey-cli dbsize</code> 가 바꾸기 전과 같은지 본다.</li>
+</ol>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="운영-필수-설정">운영 필수 설정<a href="#운영-필수-설정" class="hash-link" aria-label="Direct link to 운영 필수 설정" title="Direct link to 운영 필수 설정" translate="no">​</a></h2>
+<p>점검이 운영(<code>production</code>)에서 시작을 막는 조건과 넣어야 할 값:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>설정</th><th>운영 값</th><th>막는 조건</th></tr></thead><tbody><tr><td><code>AWS_ENDPOINT_URL</code></td><td>비움</td><td>값이 있음 (moto 같은 가짜 AWS)</td></tr><tr><td><code>OSI_MYSQL_SSL_MODE</code></td><td><code>verify_identity</code> (기본)</td><td><code>disabled</code>/<code>required</code></td></tr><tr><td><code>OSI_MYSQL_SSL_CA</code></td><td>RDS CA 묶음 파일 경로 (예: <code>/etc/osi/rds-global-bundle.pem</code>, ConfigMap 마운트)</td><td>경로에 파일이 없음 (어느 환경이든)</td></tr><tr><td><code>GATEWAY_/AUTH_/WS_/EXEC_/STATE_REDIS_URL</code></td><td><code>rediss://:&lt;auth-token&gt;@&lt;endpoint&gt;:6379/0</code></td><td><code>rediss://</code> 가 아님</td></tr><tr><td><code>WS_/EXEC_RABBITMQ_USE_SSL</code>, <code>RABBITMQ_USE_SSL</code>(migration)</td><td><code>true</code> (포트 5671)</td><td><code>false</code></td></tr><tr><td><code>EXEC_RUNTIME_MODE</code></td><td><code>k8s</code></td><td>그 밖의 값</td></tr><tr><td><code>AUTH_OIDC_ISSUER_URL</code></td><td><code>https://...</code> (JWKS 를 공개하는 주소)</td><td>https 가 아님</td></tr><tr><td><code>*_MYSQL_PASSWORD</code>, <code>*_RABBITMQ_PASSWORD</code></td><td>무작위 값</td><td><code>password</code>, <code>guest</code></td></tr><tr><td><code>OSI_DB_UPGRADE_ON_START</code></td><td>비움</td><td><code>true</code> (마이그레이션은 배포 Job 에서)</td></tr><tr><td>JWT·암호화 키</td><td><code>osi gen-secrets</code> 로 만든 값</td><td>기본값·자리표시값·형식 오류 (어느 환경이든)</td></tr><tr><td><code>AUTH_OIDC_KEY_ENCRYPTION_VERSION</code></td><td><code>2</code> (HKDF). 1 에서 바꿀 때는 1·2 를 모두 읽는 버전을 먼저 다 배포한 뒤</td><td>— (값이 1·2 가 아니면 시작 실패)</td></tr></tbody></table>
+<p>경고만 하는 것 (운영): CORS 에 localhost·<code>*</code>, <code>OSI_FORWARDED_ALLOW_IPS=*</code>, 시크릿 <code>local</code> 백엔드.</p>
+<p>DB 접속 URL 은 비밀번호를 이어 붙이지 않고 만든다 (<code>common.database.mysql_url</code>). RDS 가 만든 비밀번호에
+<code>@ : / %</code> 가 있어도 된다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="oidc-issuer-와-jwks">OIDC issuer 와 JWKS<a href="#oidc-issuer-와-jwks" class="hash-link" aria-label="Direct link to OIDC issuer 와 JWKS" title="Direct link to OIDC issuer 와 JWKS" translate="no">​</a></h2>
+<p>운영 플랫폼은 인터넷에 공개한다. issuer(<code>AUTH_OIDC_ISSUER_URL</code>)를 플랫폼 공개 주소로 두면 auth 가
+<code>/.well-known/openid-configuration</code>·<code>/.well-known/jwks.json</code> 을 직접 제공하고, AWS STS 가 거기서 키를 가져간다.
+따로 게시할 것이 없다. AWS IAM 의 OIDC 공급자는 이 issuer 로 한 번 만든다.</p>
+<p>JWKS 가 바뀌는 때는 처음 키를 만들 때(새 DB)와 관리자가 키 교체 API 를 부를 때뿐이다 (자동 교체 없음).
+교체해도 이전 키를 유예 기간 동안 JWKS 에 함께 실으므로 이미 발급한 토큰은 그동안 검증된다.</p>
+<p>로컬 플랫폼은 인터넷에서 닿지 않으므로 실제 AWS STS 가 토큰을 검증할 수 없다. 로컬 Run 이 실제 AWS 계정을
+다뤄야 하면 issuer 를 공개 S3 에 두고 두 파일을 한 번 올려야 한다 (moto 만 쓰면 필요 없다).</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="운영-전에-남은-일-운영은-설계문서까지-실제-배포는-하지-않는다">운영 전에 남은 일 (운영은 설계·문서까지, 실제 배포는 하지 않는다)<a href="#운영-전에-남은-일-운영은-설계문서까지-실제-배포는-하지-않는다" class="hash-link" aria-label="Direct link to 운영 전에 남은 일 (운영은 설계·문서까지, 실제 배포는 하지 않는다)" title="Direct link to 운영 전에 남은 일 (운영은 설계·문서까지, 실제 배포는 하지 않는다)" translate="no">​</a></h2>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled="" checked=""> EKS 매니페스트: 서비스 계정(IRSA)과 RBAC, ALB Ingress, readiness <code>/health</code>, <code>terminationGracePeriodSeconds</code>,
+PodDisruptionBudget, <code>osi db upgrade</code> Job. 로컬 kind 는 같은 base 에 overlay 만 다르게 → <a class="" href="/osi-platform/en/deployment-k8s">deployment-k8s.md</a>
+(kind 에서 롤링·드레인·서버 Pod 강제 종료·실제 Run 확인).</li>
+<li class="">실제 AWS 계정에서 끝까지 확인 (RDS·ElastiCache·Amazon MQ·S3·DynamoDB·STS) — 지금 목적(포트폴리오·로컬)에서는 하지   않는다.</li>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--next" href="/osi-platform/en/guide/updates"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">무중단으로 갱신하기</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#구성-요소" class="table-of-contents__link toc-highlight">구성 요소</a></li><li><a href="#로컬--실제-aws" class="table-of-contents__link toc-highlight">로컬 + 실제 AWS</a></li><li><a href="#로컬-데이터" class="table-of-contents__link toc-highlight">로컬 데이터</a><ul><li><a href="#redis-74-에서-valkey-로-이미-설치한-곳" class="table-of-contents__link toc-highlight">Redis 7.4 에서 Valkey 로 (이미 설치한 곳)</a></li></ul></li><li><a href="#운영-필수-설정" class="table-of-contents__link toc-highlight">운영 필수 설정</a></li><li><a href="#oidc-issuer-와-jwks" class="table-of-contents__link toc-highlight">OIDC issuer 와 JWKS</a></li><li><a href="#운영-전에-남은-일-운영은-설계문서까지-실제-배포는-하지-않는다" class="table-of-contents__link toc-highlight">운영 전에 남은 일 (운영은 설계·문서까지, 실제 배포는 하지 않는다)</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__links text--center"><div class="footer__links"><a href="/osi-platform/en/THIRD-PARTY-NOTICES.txt" target="_blank" rel="noopener noreferrer" class="footer__link-item">Third-party notices</a></div></div><div class="footer__bottom text--center"><div class="footer__copyright">OSI Platform · Apache-2.0 · beta v0.x</div></div></div></footer></div>
+</body>
+</html>
